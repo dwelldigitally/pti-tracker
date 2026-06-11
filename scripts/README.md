@@ -5,7 +5,7 @@ newsletter is the **diff between two snapshots**. The pieces:
 
 | Stage | Script | Status | What it does |
 |-------|--------|--------|--------------|
-| 1. Scan PTIRU | `scan.py` | TO BUILD | Pull PTIRU (institution-load → details → program-search → tuition). Write JSON to `snapshots/<today>/`. |
+| 1. Scan PTIRU | `scan.py` | **DONE** | Pull PTIRU (institution-load → details → program-search → tuition). Write JSON to `snapshots/<today>/`. |
 | 2. Load | `load_supabase.py` | **DONE** | Load a folder of JSON pulls into the **Supabase** DB as one dated snapshot. |
 | 2b. Segments | `load_segments.py` | **DONE** | Load the segment taxonomy + derive institution→segment links. |
 | 3. Diff | `diff.py` | **DONE** | Compare two snapshots → material, director-safe change list. |
@@ -90,6 +90,26 @@ Both loaders are idempotent — re-running for the same `--date` replaces that
 snapshot's rows (the snapshot DELETE cascades to child tables). They find dataset
 files by suffix (`*registry-raw.json`, `*tuition-raw.json`, …), so weekly scans
 only need to reuse the same suffixes.
+
+## Weekly PTIRU scan (`scan.py`)
+
+All five PTIRU endpoints are **plain HTTP JSON** — no Playwright/browser needed
+(the handover overestimated this). `scan.py` pulls them and writes a dated
+snapshot of `bc-pti-*-raw.json` files matching the baseline shapes, so the
+loaders pick them up automatically.
+
+```bash
+python scripts/scan.py                       # full weekly scan -> snapshots/<today>/
+python scripts/scan.py --limit 3             # enrich only 3 institutions (testing)
+python scripts/scan.py --skip-tuition        # skip the slow per-program tuition pull
+# then load + diff against the previous snapshot:
+python scripts/load_supabase.py --source snapshots/2026-06-18 --date 2026-06-18
+python scripts/diff.py --from 2026-06 --to 2026-06-18
+```
+
+The slow part is tuition (one request per program). The scan is polite (small
+thread pool, delay, retry/backoff on 429/5xx). Contacts, enforcement (`#history`),
+and tuition are parsed from the detail endpoints' HTML.
 
 ## Scanners
 
