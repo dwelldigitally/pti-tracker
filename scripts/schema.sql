@@ -157,6 +157,20 @@ CREATE TABLE IF NOT EXISTS site_snapshots (
 );
 CREATE INDEX IF NOT EXISTS idx_site_inst ON site_snapshots(institution_num, url, scan_date);
 
+-- Newsletter recipients. status: 'implied' (CASL implied consent, cold-start),
+-- 'subscribed' (opted in), 'unsubscribed'. Segments/competitors/news derived
+-- from the subscriber's institution_num.
+CREATE TABLE IF NOT EXISTS subscribers (
+    email           TEXT PRIMARY KEY,
+    institution_num TEXT NOT NULL,
+    contact_name    TEXT,
+    status          TEXT NOT NULL DEFAULT 'implied',
+    created_at      TEXT NOT NULL,
+    updated_at      TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_sub_inst ON subscribers(institution_num);
+CREATE INDEX IF NOT EXISTS idx_sub_status ON subscribers(status);
+
 -- INTERNAL TARGETING ONLY. CRM/SIS/competitor detection from homepage scans.
 -- !! NEVER surface any column here in a director-facing newsletter. !!
 -- Homepage pixels produce false positives (confirmed HubSpot pixels on

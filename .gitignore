@@ -14,3 +14,4 @@ node_modules/
 *.db-wal
 *.db-shm
 data/test-diff.json
+data/newsletter-payloads.json
