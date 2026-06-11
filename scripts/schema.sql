@@ -171,6 +171,28 @@ CREATE TABLE IF NOT EXISTS subscribers (
 CREATE INDEX IF NOT EXISTS idx_sub_inst ON subscribers(institution_num);
 CREATE INDEX IF NOT EXISTS idx_sub_status ON subscribers(status);
 
+-- Govt/PTIRU rule-page monitor. A changed content_hash between two scans flags a
+-- possible rule change that applies to EVERY subscriber (the newsletter's global
+-- section). High-signal, but verify before publishing.
+CREATE TABLE IF NOT EXISTS rule_sources (
+    source_key TEXT PRIMARY KEY,
+    label      TEXT NOT NULL,
+    url        TEXT NOT NULL,
+    category   TEXT
+);
+
+CREATE TABLE IF NOT EXISTS rule_snapshots (
+    scan_date    TEXT NOT NULL,
+    source_key   TEXT NOT NULL REFERENCES rule_sources(source_key) ON DELETE CASCADE,
+    http_status  INTEGER,
+    content_hash TEXT,
+    text_length  INTEGER,
+    error        TEXT,
+    fetched_at   TEXT NOT NULL,
+    PRIMARY KEY (scan_date, source_key)
+);
+CREATE INDEX IF NOT EXISTS idx_rulesnap_src ON rule_snapshots(source_key, scan_date);
+
 -- INTERNAL TARGETING ONLY. CRM/SIS/competitor detection from homepage scans.
 -- !! NEVER surface any column here in a director-facing newsletter. !!
 -- Homepage pixels produce false positives (confirmed HubSpot pixels on

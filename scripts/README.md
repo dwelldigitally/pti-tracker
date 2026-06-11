@@ -11,6 +11,7 @@ newsletter is the **diff between two snapshots**. The pieces:
 | 3. Diff | `diff.py` | **DONE** | Compare two snapshots → material, director-safe change list. |
 | 3b. News scan | `scan_news.py` | **DONE** | Free Google-News RSS per segment → `news_items`. |
 | 3c. Site scan | `scan_sites.py` | **DONE** | Plain-HTTP homepage hash per active school → `site_snapshots` + change flags. |
+| 3d. Rule scan | `scan_rules.py` | **DONE** | Hash a fixed list of govt/PTIRU rule pages → `rule_snapshots` + change flags (global section). |
 | 4. Draft | `draft.py` | TO BUILD | Assemble per-segment newsletter (PTIRU diff + segment news + competitor changes) via Claude. |
 | 5. Orchestrate | n8n | TO BUILD | Saturday scan+diff+draft → Sunday approval gate → Monday lemlist send. |
 
@@ -129,6 +130,17 @@ python scripts/scan_sites.py --diff 2026-06-04 2026-06-11   # whose homepage cha
   look") — never auto-newsletter copy. Authoritative facts come from the PTIRU
   diff. Sites that block bots (e.g. HTTP 429) are recorded as error rows, not
   crashes. **No Firecrawl.**
+- **Rule pages** (`scan_rules.py` → `rule_snapshots`): hashes a fixed, editable
+  watch list (`data/rule-sources.csv`) of govt/PTIRU policy/legislation/forms
+  pages. A changed hash = a possible **regulatory update affecting every
+  subscriber** (the newsletter's global section). High-signal but verify the
+  wording before publishing. Catches new amendments/forms/notices posted to a
+  page; does **not** see edits inside linked PDFs (a future enhancement).
+
+```bash
+python scripts/scan_rules.py                         # load watch list + scan
+python scripts/scan_rules.py --diff 2026-06-11 2026-06-18   # which rule pages changed
+```
 
 ## Diff change types
 
