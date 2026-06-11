@@ -1,0 +1,1283 @@
+[
+ {
+  "name": "O'Brien Training",
+  "vendor": "Equipment-Tutor.com (white-labelled Tutor LMS / WordPress)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Career-directory 'Online Training Portal' links to https://obrientraining.equipment-tutor.com/ (also seen: obrienglass.interactiontraining.net). Equipment-Tutor is a white-labelled Tutor LMS reseller platform. No admissions CRM/SIS surfaced."
+ },
+ {
+  "name": "College Educacentre College",
+  "vendor": "Omnivox (Skytech Communications)",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "Student portal https://educacentre.omnivox.ca/Login/ and online admissions https://educacentre-admission.omnivox.ca/adm/ . Omnivox/Skytech is a named competitor."
+ },
+ {
+  "name": "Insignia College",
+  "vendor": "AmpEducator",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "Homepage 'Apply Now' posts to https://insignia.ampeducator.com/web/public/students/forms/getPublic . AmpEducator is a named competitor. (Flight Schedule Pro on aviation page is flight scheduling only, not the SIS/CRM.)"
+ },
+ {
+  "name": "Rhodes Wellness College Ltd.",
+  "vendor": "CampusLogin + AmpEducator (and Moodle LMS)",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "Current-students page links CampusLogin (student5.campuslogin.com/StudentLoginDefault.aspx?OrgID=24000) for grades/attendance/tax, AmpEducator (rwc.ampeducator.com) for alumni, and Moodle (onlinelearning.rhodescollege.ca). CampusLogin and AmpEducator are named competitors."
+ },
+ {
+  "name": "Gastown Business College",
+  "vendor": "ClassTrack (and Moodle LMS)",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "Student login at https://learn.gastownbusinesscollege.com/student-login is powered by ClassTrack (techsupport@classtrack.com, classtrack.s3 asset bucket; staff/marketing/agent logins on same host). Separate Moodle LMS at https://gbcol.online/moodle/. ClassTrack is a named competitor."
+ },
+ {
+  "name": "Vancouver Acting School",
+  "vendor": "Mindbody Online",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "Student login uses Mindbody (clients.mindbodyonline.com/ASP/su1.asp?studioid=34640). Mindbody is a commercial scheduling/membership platform, not on the competitor watchlist and not a higher-ed admissions CRM/SIS. No Moodle/Thinkific or admissions CRM surfaced."
+ },
+ {
+  "name": "Beauty Gateway Aesthetics & Aromatherapy School Inc.",
+  "vendor": "None (WordPress brochure site)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "beautygatewayschool.com is a WordPress informational site (wp-content/uploads). No student portal, student login, or online application form; admissions directed to phone/email only. No SIS/LMS/CRM link found."
+ },
+ {
+  "name": "Diving Dynamics",
+  "vendor": "Proprietary 'CDI-AMS' (custom, built by Csek Creative)",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "students.commercialdivinginstitute.com footer links to 'CDI – AMS' member login at assets.commercialdivinginstitute.com/members/login/; no commercial SIS/CRM branding, site/login credited to 'Csek Creative' (custom build). Kelowna BC confirmed (DBA of Professional Diving Technologies Ltd.)."
+ },
+ {
+  "name": "Divesafe International",
+  "vendor": "Thinkific (LMS)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Online course platform at https://divesafe.thinkific.com/ (Campbell River BC school). Only an LMS for course delivery; no admissions CRM/SIS evident."
+ },
+ {
+  "name": "Interior Heavy Equipment Operator School Ltd.",
+  "vendor": "Proprietary student portal + lead funnel (no named vendor confirmed)",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "Dedicated student portal at https://students.iheschool.com/ (login URL forms.iheschool.com/Students/sMain/SignIn) plus full lead-capture funnel on forms.iheschool.com (get-started, request-information, book-your-call, finance). Distinctive 'sMain' controller pattern; no 'Powered by' / commercial SIS vendor branding found."
+ },
+ {
+  "name": "VGC International College",
+  "vendor": "EDMISS / eBECAS (Equator IT)",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "Student portal at https://van.equatorit.net/StudentPortal/#public/login/vgcic — page branded 'EDMISS Student Portal' / 'Secure Access | EDMISS Student Portal - Equator IT'. EDMISS is on the LearnLynk competitor watchlist."
+ },
+ {
+  "name": "Chinook Helicopters (1982) Ltd.",
+  "vendor": "Moodle (LMS)",
+  "confidence": "Likely",
+  "klass": "LMS",
+  "evidence": "Ground-school LMS on Moodle at https://moodle.flight-deck.ca/ (search result 'Chinook Helicopters - MOODLE'). Abbotsford BC flight school; admissions via paper application form, no admissions CRM/SIS evident — only an LMS."
+ },
+ {
+  "name": "Interior Academy",
+  "vendor": "\"LAB\" online learning platform (LMS vendor unnamed)",
+  "confidence": "Likely",
+  "klass": "LMS",
+  "evidence": "interioracademy.com/student-resources/ and /spa/ describe \"LAB\" online learning platform for blended delivery; WordPress site, no admissions SIS/CRM or external student portal/login found. Register page (interioracademy.com/register/) returns 403 but public pages show only an LMS, not a CRM/SIS."
+ },
+ {
+  "name": "Whistler Adventure School",
+  "vendor": "ampEducator",
+  "confidence": "Likely",
+  "klass": "DIRECT",
+  "evidence": "Tenant subdomain was.ampeducator.com (WAS = school acronym) resolves and 302-redirects to ampeducator.com; school's Student Services page describes a \"WAS Student Management System\" to \"manage all their courses, personal information\" matching ampEducator's student portal feature set. Public apply form is plain WordPress WPForms; the SIS is ampEducator."
+ },
+ {
+  "name": "Vancouver School of Healing Arts",
+  "vendor": "CampusLogin",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "vsoha.com/student-login/ 301-redirects to https://student5.campuslogin.com/StudentLoginDefault.aspx?OrgID=24000 (CampusLogin SIS). Separately uses Jane App (vsoha.janeapp.com) for clinic booking, not the student SIS."
+ },
+ {
+  "name": "Canadian Vocational Training Centre",
+  "vendor": "None (manual / contact-form intake)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "vocationaltrainingcentre.com has no student portal, login, apply-online, or SIS/LMS/CRM links; directs prospects to phone (1-888-348-2207) and a contact form. No external system detected."
+ },
+ {
+  "name": "Ashford Career College",
+  "vendor": "None (WordPress + WPForms, manual email enrollment)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "bcmedicalspa.com is WordPress (Flash by ThemeGrill); /program-registration/ is a native WordPress form (\"Powered by WordPress\"); enrollment handled manually via info@bcmedicalspa.com. No student portal, login, SIS, LMS, or CRM found."
+ },
+ {
+  "name": "The Institute of Holistic Nutrition",
+  "vendor": "Jenzabar (SONIS / JenzabarCloud)",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "Student/faculty login hosted at https://ihnsonis.jenzabarcloud.com/ (studsect.cfm / facsect.cfm) = Jenzabar SONIS SIS. Also runs a separate LMS at ihn-on-line.com for online course delivery."
+ },
+ {
+  "name": "Canada College of Arts & Business",
+  "vendor": "Unknown admissions/application portal at applyccabcollege.com (AWS-hosted SaaS); main site is WordPress marketing only",
+  "confidence": "Unknown",
+  "klass": "UNKNOWN",
+  "evidence": "Main site ccabcollege.com is WordPress (Elementor) marketing only with no login. Separate apply portal exists at https://applyccabcollege.com (resolves to AWS IPs 15.197.148.33 / 3.33.130.190, JS-rendered SPA) but no 'Powered by'/vendor signature recoverable, so the underlying CRM/SIS vendor cannot be confirmed."
+ },
+ {
+  "name": "IUOE Local 115 Training Association",
+  "vendor": "Moodle (open-source LMS)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Training portal at https://local115.iuoentf.training/ — HTML contains Moodle markers, Apache/Debian server, title 'IUOE NTF Training'; portal hosts Moodle courses + online apprenticeship applications. iuoe115.com 301-redirects to iuoe115.ca."
+ },
+ {
+  "name": "Coastal College of British Columbia",
+  "vendor": "Custom in-house ASP.NET portal (Microsoft IIS), no commercial SIS/CRM vendor",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "Student portal at https://portal.coastalcollegeofbc.com/Login/Login — Server: Microsoft-IIS/10.0, only Bootstrap/jQuery in body, no vendor/'Powered by' signature, and a bespoke username scheme (lastname+initial, password 'Coastal'+last 3 digits of student ID) typical of a home-grown app rather than a packaged SIS."
+ },
+ {
+  "name": "Infofit Educators",
+  "vendor": "LearnDash (WordPress LMS)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Online learning portal at https://online.infofit.ca — page title 'Infofit Online Learning Portal'; HTML repeatedly references the LearnDash plugin (/wp-content/.../learndash). No separate admissions CRM/SIS detected."
+ },
+ {
+  "name": "VanWest College (Vancouver)",
+  "vendor": "No student portal/LMS vendor detectable; WordPress/Apache marketing site",
+  "confidence": "Unknown",
+  "klass": "UNKNOWN",
+  "evidence": "vanwest.com runs on Apache with no exposed student-login, LMS, or portal link across homepage, programs, and student-support pages; common portal subdomains (my/portal/lms/moodle.vanwest.com) do not resolve. No Moodle/Canvas/Classe365/ampEducator signature found, so the system cannot be determined from public evidence."
+ },
+ {
+  "name": "Senniyo Aesthetics International School of Canada Inc.",
+  "vendor": "None — WordPress (RevSlider) marketing site only, no portal/login",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "senniyobeautyschool.com is a WordPress site (/wp-content/, RevSlider plugin) with zero student login/portal/LMS links anywhere on the site; small Richmond beauty school with no detectable SIS/CRM/LMS — manual/no-system operation."
+ },
+ {
+  "name": "Acadia College",
+  "vendor": "Self-hosted / proprietary college management portal (MYAC). No recognizable SaaS vendor.",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "https://portal.acadiacollege.ca/ - page title 'Acadia College | College Management System | Log in'; generic AdminLTE-style login ('Sign in to start your session' + 'Remember Me'), flat custom asset paths (./student/Acadia College-LOGO-...png), no named-vendor fingerprint. Main site is WordPress (acadiacollege.ca/wp-content/themes/acadia/)."
+ },
+ {
+  "name": "Vancouver Davis College Ltd.",
+  "vendor": "Moodle (LMS) + WordPress/Ultimate Member front-end login",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Courses run on Moodle at https://courses.daviscollege.ca/login/index.php; the 'Login' page (daviscollege.ca/?page_id=2349) is a WordPress Ultimate Member form. No commercial SIS/CRM evident."
+ },
+ {
+  "name": "Victoria Conservatory of Music",
+  "vendor": "ACTIVE Network ACTIVENet (ActiveCommunities)",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "Registration/student portal at https://ca.apm.activecommunities.com/vcm/ActiveNet_Login - ACTIVE Network's ACTIVENet registration/membership platform (commercial, not on the DIRECT competitor list)."
+ },
+ {
+  "name": "Vancouver Beijing College of Chinese Medicine",
+  "vendor": "MoodleCloud (LMS)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Student Service page (tcmvbc.com/student/) links the LMS 'VBCCM - MoodleCloud' at https://vbccm.moodlecloud.com/login/index.php. No SIS/CRM portal referenced."
+ },
+ {
+  "name": "Orca Institute",
+  "vendor": "Moodle (LMS)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "OIPT LMS on Moodle at https://lms.hypnotherapytraining.net/ ; site states all programs run on the Moodle platform. Marketing site is WordPress. No admissions CRM/SIS."
+ },
+ {
+  "name": "Fine Vintage Ltd.",
+  "vendor": "Thinkific (LMS)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Online learning center at https://online.finevintageltd.com/ is powered by Thinkific (import.cdn.thinkific.com asset CDN + courses.thinkific.com OAuth auth paths). No commercial SIS/CRM evident."
+ },
+ {
+  "name": "Pacific Flying Club",
+  "vendor": "Custom in-house booking portal (booking.pacificflying.com); MyFBO not detected on portal; site by PDI Design",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "https://booking.pacificflying.com/ (PFC-branded custom login, no third-party platform branding; footer 'Powered by PDI Design' web agency)"
+ },
+ {
+  "name": "Winston College",
+  "vendor": "ampEducator (SIS) — shared with Vancouver Premier College",
+  "confidence": "Likely",
+  "klass": "DIRECT",
+  "evidence": "https://vpcollege.ampeducator.com/ ; Winston/VPC SIS contact sis@vpcollege.com per vpcollege.com/myvpc; ampEducator is named SIS competitor"
+ },
+ {
+  "name": "Island Coastal Aviation Inc.",
+  "vendor": "Proprietary portal 'EducationAdminBackend' (ems.cacbc.ca / ims.cacbc.ca); MyFBO for flight booking",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "Login/Apply -> https://ems.cacbc.ca/ (title 'EducationAdminBackend'), admin http://ims.cacbc.ca/admin/ ; booking https://prod.myfbo.com/link.asp?fbo=icaa"
+ },
+ {
+  "name": "Canadian Southwestern College",
+  "vendor": "Teachable (LMS)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Student Login -> http://csc.teachable.com/ (linked from canadiansouthwesterncollege.ca nav); no admissions CRM/SIS detected"
+ },
+ {
+  "name": "Canada Education Technology College",
+  "vendor": "axstudent.com (multi-tenant 'Student Portal Web Application' SIS)",
+  "confidence": "Likely",
+  "klass": "SIS",
+  "evidence": "https://ctec.axstudent.com/ ('Student Portal Web Application'); axstudent.com is multi-college SIS platform (acc/pcc/ctec/actc tenants). Subdomain 'ctec' vs CETC; not linked from site nav"
+ },
+ {
+  "name": "RPI College",
+  "vendor": "Proprietary self-hosted PHP portal (rpicollege.ca/rpcc); site by Yaghout Software Group",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "https://rpicollege.ca/rpcc/forgotpass.php (self-hosted RPCC login, PHP, no commercial SIS/LMS branding; footer 'Created By Yaghout Software Group')"
+ },
+ {
+  "name": "Vancouver Academy of Dramatic Arts",
+  "vendor": "None (WordPress site + basic custom registration form, PDF handbooks, email/WhatsApp admissions)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "https://vadastudios.com/one-year-diploma-program-registration/ is a basic custom web form (Student Info / Payment Info, credit card or Interac eTransfer, 'we will contact you for payment'); no SIS/CRM/LMS or 'powered by' anywhere. Student docs are PDFs at vadastudios.com/wp-content/uploads/."
+ },
+ {
+  "name": "Vancouver Churchill College",
+  "vendor": "None detected (WordPress marketing site, dead 'My VCC Login' link, PDF policies)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "https://www.vancouverchurchillcollege.com/student-guide shows a 'My VCC Login' nav item that links only to '/' (homepage, no portal); policies are PDFs; no LMS/SIS/CRM vendor or 'powered by'. (Public 'myVCC' results belong to the unrelated Vancouver Community College, not this Burnaby private ESL college.)"
+ },
+ {
+  "name": "Victoria Flying Club",
+  "vendor": "Flight Schedule Pro (scheduling/booking) + Wild Apricot (membership); Wingman Reservations; MailChimp",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "https://flyvfc.com/vfc-member-login footer 'Powered by Wild Apricot Membership Software'; links to app.flightschedulepro.com and wingmanreservations.com. Flight-school ops tooling, not an admissions CRM/SIS; not on the DIRECT watchlist."
+ },
+ {
+  "name": "Vancouver Premier College of Hotel Management Ltd.",
+  "vendor": "ampEducator",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "https://vpcollege.ampeducator.com/ — login page titled 'Login · ampEducator', branded 'VANCOUVER PREMIER COLLEGE', footer '©2009-26 AMPEDUCATOR INC' / 'BUILD 1.297.20260417'. ampEducator is a named LearnLynk competitor."
+ },
+ {
+  "name": "CiiAT - Canadian International Institute of Art Therapy",
+  "vendor": "Moodle (self-hosted)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "ciiat.org nav 'Moodle (Learning Portal)' -> https://moodle.ciiat.org/. CiiAT states coursework is delivered through Moodle plus Google Workspace + Zoom. LMS only; no admissions CRM/SIS evidence."
+ },
+ {
+  "name": "Guru Nanak Institute of Global Studies",
+  "vendor": "Moodle (hosted by Catalyst IT Canada)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "https://gurunanakinstitute.ca/student-experience/ 'Moodle Login' -> https://p-gni-m311.catalyst-ca.net/login/index.php (Moodle on Catalyst-CA hosting). LMS only; no SIS/admissions-CRM vendor surfaced."
+ },
+ {
+  "name": "Dominion Herbal College",
+  "vendor": "Moodle (LMS)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Self-hosted Moodle at https://moodle.dominionherbalcollege.com (login + forgot-password + LTI endpoints live). No admissions CRM/SIS surfaced; resources page shows no portal vendor."
+ },
+ {
+  "name": "Orane International College",
+  "vendor": "None (Square + Fresha for salon bookings only)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "orane.ca uses Square (app.squareup.com) and Fresha (partners.fresha.com) for salon appointment booking only; admissions are direct-contact (phone/email/contact form). No SIS/CRM/LMS or student portal found."
+ },
+ {
+  "name": "Operators Training School",
+  "vendor": "Webware.ai (website/CMS only)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Footer of operatorstraining.com reads 'Powered By Webware.ai' (a small-business website/marketing builder, not an education SIS). No student portal, online registration, LMS, or admissions CRM; enrollment is by phone/email."
+ },
+ {
+  "name": "Southern Interior Flight Centre",
+  "vendor": "None (informational WordPress site by Csek Creative)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "flysifc.ca is informational only (design credit: Csek Creative). No student portal, online application, flight-scheduling software, LMS, or CRM exposed; inquiries directed to phone/email. International pathway routed through Okanagan College."
+ },
+ {
+  "name": "M.C. College",
+  "vendor": "Undetermined (WordPress site with internal apply/request-info forms)",
+  "confidence": "Unknown",
+  "klass": "UNKNOWN",
+  "evidence": "mccollege.ca uses internal WordPress forms at /apply-now/ and /request-info/; no external admissions CRM/SIS/LMS vendor or 'powered by' attribution exposed in markup. (student.mccollege.edu is a different US school, Midwestern Career College - excluded.)"
+ },
+ {
+  "name": "En'owkin Centre",
+  "vendor": "None (manual / paper-based)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "enowkincentre.ca Student Services page: admission is a downloadable PDF application form + $75 fee, records handled in-person by Academic Records staff (dbase@enowkincentre.ca). No online portal, LMS, or SIS of any kind."
+ },
+ {
+  "name": "Sea Land Air Flight Centre",
+  "vendor": "Custom PHP booking app (booking.sealandair.ca), built by eSeeLYNX",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "https://booking.sealandair.ca/login.php — bespoke PHP login (PHPSESSID cookie, 'Site designed by eSeeLYNX Communication Ltd.'), no commercial flight-school SaaS (no FlightCircle/Talon) and no SIS/CRM/LMS."
+ },
+ {
+  "name": "Quantum College",
+  "vendor": "None (basic website with consultation-booking link + simple cart)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "http://www.qlearning.ca — small BC tutoring business; only a '/reservation' Free Consultation link and a basic 0-item cart. No student portal, login, SIS, CRM, or LMS found anywhere on the site."
+ },
+ {
+  "name": "Body Intelligence",
+  "vendor": "Unable to confirm a BC institution at this domain",
+  "confidence": "Unknown",
+  "klass": "UNKNOWN",
+  "evidence": "http://www.bodyintelligence.com — this domain is an Australia-based global craniosacral-therapy training org running on PlatformOS (/student-resources-login, /tutor-login), not a BC private college. The BC entity (if any) cannot be confirmed at this domain."
+ },
+ {
+  "name": "Emerald College",
+  "vendor": "Home-grown PHP/AdminLTE college management system",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "https://portal.emeraldcollege.ca/ — title 'Emerald College | College Management System | Log in'; X-Powered-By: PHP/7.4.33, open-source AdminLTE Bootstrap template, generic ./student/ ./dist/ paths, no commercial-SIS (Classe365/AmpEducator/Orbund/Populi) signature. Proprietary build."
+ },
+ {
+  "name": "Vayu Aviation Ltd.",
+  "vendor": "Moodle (MoodleCloud) LMS + Flight Circle booking",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "https://vayuaviation.moodlecloud.com/ (online ground school) and https://www.flightcircle.com/shop/9ccd5188ac90 (booking). Moodle LMS + Flight Circle scheduling; no admissions CRM/SIS."
+ },
+ {
+  "name": "Joy Beauty School",
+  "vendor": "None (static HTML website)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "http://www.joybeautyschool.com — static .html site (home_eng.html, course.html; 'Free Image Slideshow by WOWSlider.com'). No login, student portal, SIS, CRM, or LMS present."
+ },
+ {
+  "name": "Matterhorn Crane & Rigging Training",
+  "vendor": "BIStrainer / BIS Safety Software (LMS for online courses); registration via WordPress web forms",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "https://www.bissafety.app/store/matterhorn-crane-rigging-store/home — footer 'Powered by BIS Safety Software'; linked as 'ONLINE COURSES' from matterhorntraining.ca"
+ },
+ {
+  "name": "Body Bar Laser Academy",
+  "vendor": "Squarespace marketing site; 'Apply Now' form only, no SIS/CRM/LMS/student portal",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "images.squarespace-cdn.com on bodybarlaseracademy.com; apply page is a form at bodybarlaseracademy.com/apply/, no portal/login"
+ },
+ {
+  "name": "Montessori Training Centre of British Columbia",
+  "vendor": "WordPress site; course registration via direct links + Google Forms waitlist, no SIS/LMS/portal",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "mtcbc-ami.org wp-content paths (WordPress); registration via 'click here to register' links and Google Forms waitlist, no student portal"
+ },
+ {
+  "name": "Professional Flight Centre",
+  "vendor": "Flight Schedule Pro (flight-training scheduling/management) + custom in-house /admission/ application portal",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "flightschedulepro.com/gateway.aspx?code=41277 for booking; admission portal at https://proifr.com/admission/"
+ },
+ {
+  "name": "Langley Flying School Inc.",
+  "vendor": "Flight Schedule Pro (flight-training scheduling/management); Google Forms + GoDaddy email; no admissions CRM/SIS",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "Booking Sheet links to https://app.flightschedulepro.com/Account/Login/127737; student submissions via Google Forms"
+ },
+ {
+  "name": "Swenam College",
+  "vendor": "Custom in-house Laravel-built student/application portal (myportal); no named commercial SIS/CRM vendor",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "https://myportal.swenamcollege.ca/ sets 'swenam_college_session' cookie + Laravel-format encrypted XSRF-TOKEN on Apache/Ubuntu; no vendor branding or 'powered by'"
+ },
+ {
+  "name": "Kosmetae Academy",
+  "vendor": "None (WordPress marketing site + web enrollment form)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "https://www.kosmetae.com/enroll is a custom web/contact form (CAPTCHA, no SIS); footer 'Designed by IIAS'; no student portal, LMS, or SIS subdomain found."
+ },
+ {
+  "name": "Montair",
+  "vendor": "Odoo",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "https://www.montair.com/international-students footer 'Powered by Odoo'; sign-in at /web/login; site also served at montair-aviation.odoo.com. (Montair = Montair Aviation flight school, Pitt Meadows BC.)"
+ },
+ {
+  "name": "Legends Academy",
+  "vendor": "None (WordPress marketing site, same IIAS template as Kosmetae)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "https://legendsacademy.ca/admissions/ - apply via email/phone (info@legendsacademy.ca), no online application portal, no LMS/SIS or login subdomain found."
+ },
+ {
+  "name": "All Body Laser Corp. Training Institute",
+  "vendor": "None (WordPress + Gravity Forms + PayPal)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "https://www.allbodylaser.com/register-online/ is a WordPress form with PayPal buttons (paypal.com/cgi-bin/webscr _s-xclick); no student portal, LMS, or SIS found."
+ },
+ {
+  "name": "Victoria Academy of Dramatic Arts",
+  "vendor": "None (WordPress/Wix marketing site, 'Web by PlusROI')",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "https://vadarts.com/ apply via contact form (https://vadarts.com/contact/), footer 'Web by PlusROI'; also vadarts.wixsite.com; no student portal, LMS, or SIS found."
+ },
+ {
+  "name": "Keystone College Ltd.",
+  "vendor": "Custom 'Keystone College Management System' (self-built, Azure-hosted)",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "https://portal.keystonecollege.ca/ titled 'Keystone | College Management System'; backed by https://keystonecollege.azurewebsites.net/Account/Login (footer copyright '1136388 B.C. LTD', no third-party SIS vendor). 'MYKC Login' linked from keystonecollege.ca."
+ },
+ {
+  "name": "HBG Academy",
+  "vendor": "None (WordPress marketing site only)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "https://hbgacademy.ca/ - WordPress site; no student portal, login, apply, or current-students system found on site or in search. No SIS/CRM/LMS detected."
+ },
+ {
+  "name": "Vancouver Academy of Music",
+  "vendor": "Self-hosted WordPress (sidebar-login plugin)",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "https://vancouveracademyofmusic.com/edit-my-profile/log-in-log-out/ - WordPress; login form action=\"https://vancouveracademyofmusic.com/loginaccess/\", widget_wp_sidebarlogin. Accounts/registration handled on own WP domain, no commercial SIS/CRM vendor."
+ },
+ {
+  "name": "Coastal Pacific Aviation Ltd.",
+  "vendor": "Moodle",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "http://classroom.coastalpacific.com/lib/upgrade.txt and /composer.json both return Moodle; login/forgot_password.php is Moodle. Online classroom LMS only; no admissions CRM/SIS evident."
+ },
+ {
+  "name": "Madlab School of Fitness",
+  "vendor": "TalentLMS",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "https://school.madlabgroup.com/catalog/index indexed with page title 'TalentLMS: The #1 Cloud LMS Software'; /catalog/index path is TalentLMS signature. Marketing site madlab.ca is WordPress. LMS only (coach-cert courses), no admissions CRM/SIS."
+ },
+ {
+  "name": "Canadian Sports Business Academy",
+  "vendor": "None (static HTML enrollment form)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "https://canada-sports.net/en/enrollment/index.html - plain local HTML registration form (enrollment/index.html), no third-party CRM/SIS, no student portal/login. Static site."
+ },
+ {
+  "name": "Skyquest Aviation Ltd.",
+  "vendor": "Flight Schedule Pro",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "http://www.skyquest.ca/student-resources.html and getting-started.html link student login to https://app.flightschedulepro.com/Account/Login/12737 (Flight Schedule Pro, aviation student-management/scheduling). Not on DIRECT watchlist."
+ },
+ {
+  "name": "Western British Columbia Polytechnic College",
+  "vendor": "GoDaddy Website Builder (no SIS/LMS/portal)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Site is GoDaddy Website Builder (footer 'powered by' godaddy.com/websites/website-builder; HTML 'Website Builder' generator). Student Service Center is email-only (studentservice@wbcpcollege.ca) at https://wbcpcollege.ca/students-service-center; no portal/login/apply-online URL exists."
+ },
+ {
+  "name": "Mirage Spa Education Inc.",
+  "vendor": "Self-hosted WordPress (Elementor) + unnamed external course host",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "https://miragespa.ca/user-login/ is a custom WordPress login (forgot-password redirects to miragespa.ca/wp-login.php?action=lostpassword; generators: WordPress/Elementor/Slider Revolution). Courses delivered via an unnamed third-party 'online host' (how-it-works page); no identifiable commercial LMS brand (no Thinkific/Teachable/Moodle/LearnDash fingerprint)."
+ },
+ {
+  "name": "Glenn College",
+  "vendor": "Global on Education (mygcportal.com)",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "Student/admissions portal at https://glenn.mygcportal.com/ (linked from gcib.ca as 'MYGC Portal'). Multi-tenant commercial product branded 'Global on Education' (root mygcportal.com serves 'Find a Password - Global on Education'); custom PHP app with 2FA, registration, applicant document upload (ajaxSave.php endpoints). Not a named LearnLynk competitor."
+ },
+ {
+  "name": "Glacier Air",
+  "vendor": "None (marketing site + manual intake)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Ground school is in-person classroom only (Tue/Thu evenings at Squamish Airport per https://glacierair.com/mountain-flight-training/ground-school/); explicitly refers students to external online ground-school sites it does not operate. Flight-training page is a contact form only ('does not confirm your reservation'). No student portal/LMS/SIS."
+ },
+ {
+  "name": "Living Systems Counselling",
+  "vendor": "WordPress (WPBakery) marketing site; no portal",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "https://livingsystems.ca/ is WordPress (generator 'WPBakery Page Builder'). Offers clinical internships/courses/workshops but enrollment routes through generic 'Contact Us'; no login, student portal, LMS, or course-registration system present."
+ },
+ {
+  "name": "Electrical Joint Training Committee",
+  "vendor": "Moodle",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Student LMS at https://electricaltrainingbc.org/login/ (linked from ejtc.org). Page markup contains Moodle mobile-app download link (download.moodle.org/mobile with iosappid/androidappid) confirming Moodle. LMS only; no admissions CRM/SIS surfaced."
+ },
+ {
+  "name": "Lost Boys - Campus VFX - Vancouver",
+  "vendor": "In-house / proprietary (custom apply form + remote-into-school-systems live model; custom Online VFX Learning Portal). No third-party SIS/CRM/LMS detected.",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "Apply form on own domain https://campusvfx.com/apply-now/ ; lostboys-studios.com/admissions redirects to campusvfx.com; no powered-by / vendor attribution; live instructor-led, students remote into school systems (campusvfx.com/vancouver)."
+ },
+ {
+  "name": "United Pacific College",
+  "vendor": "None (static self-hosted site; apply form on own domain; contact via plain Gmail). No SIS/CRM/LMS/portal.",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "http://www.unitedpacificcollege.com/apply/ posts to own domain; only external contact is mailto:info.upccollege@gmail.com; footer 'Copyright United Pacific College'; no login/portal/Moodle links."
+ },
+ {
+  "name": "Canadian Flight Centre",
+  "vendor": "Moodle (online ground school) + Pegasus reservation system by Emerald Analytics (aviation booking)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Online academy academy.aviology.aero redirects to academy.aviology.aero/moodle/academy (Moodle LMS); Pegasus booking at booking.cfc.aero/login.html footer 'Copyright Emerald Analytics'. No named CRM/SIS competitor."
+ },
+ {
+  "name": "D & H College",
+  "vendor": "Moodle (MoodleCloud)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Login Portal link to https://dnhcollege.moodlecloud.com/login/index.php ; Moodle logo in dnhcollege.com footer. No admissions CRM/SIS evident."
+ },
+ {
+  "name": "Metropolitan Community College",
+  "vendor": "In-house custom web app (Next.js on Vercel); bespoke multi-step application form. No third-party SIS/CRM/LMS.",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "metropolitancollege.ca served by Vercel; /apply-for-admissions is a custom multi-step form posting to own backend (no HEM/Mautic/LeadSquared/Element451); header portal link is '#'. NOTE: metroc.ca/student-login is a different school (Metro College of Technology, Toronto, uses CampusLogin)."
+ },
+ {
+  "name": "Westminster College",
+  "vendor": "MySIS",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "Student portal https://www.mywestminstercollege.ca/login/ footer: 'Version: 2.3.6 - Powered by MySIS'. MySIS is on the LearnLynk competitor watchlist."
+ },
+ {
+  "name": "Hitek Computer School",
+  "vendor": "WordPress + WooCommerce (no SIS/LMS)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Login -> https://hitekschool.com/my-account/ (redirects to /user-account/) is a WooCommerce 'My Account' page on a WordPress site (wp-content assets, /shop/ store). No admissions CRM, SIS, or LMS present."
+ },
+ {
+  "name": "Canada Aviation Academy",
+  "vendor": "Frappe / ERPNext",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "https://www.flycaa.ca/login serves a Frappe/ERPNext login ('Login to Frappe', erpnext-logo.svg). Open-source ERP used as a self-hosted student portal, not a named commercial SIS/CRM."
+ },
+ {
+  "name": "Cloud Nine College",
+  "vendor": "DreamClass (SIS) + Canvas (LMS)",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "https://cloudninecollege.com/login/ links to DreamClass SIS (https://cloud-nine-college.dreamclass.io/pages/auth/login) and Canvas LMS (lms.phconcordia.com/login/canvas), plus Microsoft 365. DreamClass is a commercial SIS not on the DIRECT competitor watchlist."
+ },
+ {
+  "name": "Vancouver Aviation College",
+  "vendor": "Unnamed LMS + Flight Training Management System",
+  "confidence": "Likely",
+  "klass": "UNKNOWN",
+  "evidence": "student-information page and International Student Manual reference an 'Online Ground School', a 'Learning Management System', and a 'Flight Training Management System' bundled in a $750 fee, but no vendor is named and the portal host could not be reached. Vendor undetermined."
+ },
+ {
+  "name": "Principal Air",
+  "vendor": "Google Sheets + static PDFs (no portal)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Student Resources page (https://www.principalair.ca/resources.htm) uses a public Google Sheets schedule and direct PDF downloads; no login, SIS, LMS, or student portal. Static .htm WordPress-free site."
+ },
+ {
+  "name": "Story Institute",
+  "vendor": "WordPress + contact/audition forms (no SIS/LMS)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "storyinstitute.ca is a WordPress marketing site; 'How to Apply' -> https://storyinstitute.ca/schedule-an-audition/ is a simple contact/audition form. No student portal, admissions CRM, SIS, or LMS found across home, international-students, and apply pages."
+ },
+ {
+  "name": "International Flight Centre Inc.",
+  "vendor": "None (static brochure website, Homestead/Intuit-style sitebuilder)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "intlflightcentre.com uses legacy idXX.html page naming (e.g. http://intlflightcentre.com/id61.html), typical of Homestead/Intuit SiteBuilder. No student portal, login, LMS, SIS, or online application found via direct fetch or searches; contact is by phone (604-940-6383)."
+ },
+ {
+  "name": "Pacific Horticulture College",
+  "vendor": "NeonCRM (Neon One)",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "Student 'My Account' login is a hosted NeonCRM tenant: https://hcp.app.neoncrm.com/np/clients/hcp/login.jsp (site is WordPress at hcp.ca). NeonCRM is a commercial nonprofit/membership CRM, not a higher-ed SIS/CRM on the watchlist."
+ },
+ {
+  "name": "Fraser Coastal International College",
+  "vendor": "None (Joomla brochure site)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "www.fcic.ca runs on Joomla (/component/content/article/ URLs). No student login, portal, LMS, or online registration anywhere; nav has 'Register Today!' routing to a Contact Us form only. Not to be confused with SFU-partnered Fraser International College (fraseric.ca, which uses Moodle)."
+ },
+ {
+  "name": "Canadian Regal Medi-Aesthetics Institute",
+  "vendor": "None (WordPress brochure site)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "crma.institute is WordPress (/wp-content/uploads/). No student portal, login, LMS, or online application on homepage or program pages; only contact forms and phone (604-799-7282). Footer: '© 2025 Canadian Regal Medi-Aesthetics Institute', PTIRU-regulated."
+ },
+ {
+  "name": "Okanagan Mountain Helicopters FTU Ltd.",
+  "vendor": "None (WordPress site with basic web application form)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "okheli.ca is WordPress (/wp-content/themes/OK-Heli/). 'Flight Training Application' (okheli.ca/flight-training-application/) is a simple lead/web form with manual phone follow-up; no third-party CRM/SIS/LMS embed or redirect detected."
+ },
+ {
+  "name": "Avalon Community College",
+  "vendor": "Canvas / Instructure (LMS)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "avaloncommunitycollege.ca (WordPress) student login points to Canvas LMS: https://granville.instructure.com/login/canvas (shared Granville College Instructure instance). No admissions CRM/SIS detected; LMS only. Note: myportal.avalon.edu is an unrelated US institution."
+ },
+ {
+  "name": "Tzu Chi International College of TCM",
+  "vendor": "WordPress (Education Hub by WEN Themes) - home-grown registered-student login + course registration + credit-card payment",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "Footer 'Proudly powered by WordPress | Education Hub by WEN Themes'; native registered-student login/registration page at https://tcmcollege.com/?page_id=15544 with in-site course registration and credit-card payment. No commercial SIS/CRM/LMS referenced."
+ },
+ {
+  "name": "Dorset College",
+  "vendor": "CampusNet SIS (Campus Management) + Moodle LMS + JotForm applications",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "SIS student portal at https://sisportal-241.campusnet.net/ (CampusNet); LMS 'Powered by Moodle' at https://dorset.keanalytics.com/login/index.php (title 'Log in to the site | DC'); applications via JotForm https://form.jotform.com/251605221528248."
+ },
+ {
+  "name": "Edenbrook College",
+  "vendor": "Moodle",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Login page https://campus.edenbrookcollege.ca/ footer 'Powered by Moodle', title 'Log in to Campus Login | EDENBROOK College'. Apply flow is appointment booking (https://edenbrookcollege.ca/appointment/); no commercial SIS/CRM found."
+ },
+ {
+  "name": "Ascentia Career Institute",
+  "vendor": "Orbund SIS + Moodle LMS",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "Records/SIS login on Orbund at https://aci.orbundsis.com (Records Login); courses on Moodle at https://learn.ascentiaci.ca (Courses Login). Kelowna, BC - correct school. Orbund is a named LearnLynk competitor."
+ },
+ {
+  "name": "NPC College of Arts and Design",
+  "vendor": "None (manual: downloadable PDF application forms, email submission, e-transfer payment)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Admission/apply pages (https://www.npc-arts.com/admission, /apply-now) offer downloadable PDF forms; applicants email admissions@npc-arts.com and pay tuition deposit by e-transfer. No portal/SIS/LMS. The campusnexus.cloud and npc.edu hits were US namesakes (Northland/National Park College)."
+ },
+ {
+  "name": "Davis Academy",
+  "vendor": "WordPress apply form (DavisU Canada Inc., Vancouver BC); no student system found",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "eduglobalcollege.com 301-redirects to https://davisacademy.ca/ (Vancouver, BC). Only a WordPress application form at https://davisacademy.ca/apply-form/; no student portal, SIS, CRM, or LMS link found sitewide. All Davis 'portal' search hits were US namesakes."
+ },
+ {
+  "name": "BC Helicopters Ltd.",
+  "vendor": "Hangaaar (online aviation ground-school LMS); marketing site on Wix",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "https://hangaaar.com/bcheli/ — BC Helicopters' online ground school is delivered via the Hangaaar platform; main site bchelicopters.com is Wix. No admissions CRM/SIS evident."
+ },
+ {
+  "name": "Vancouver Premier College of Business and Management Ltd",
+  "vendor": "AmpEducator",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "https://vpcollege.ampeducator.com/ — student/admin portal on AmpEducator subdomain; footer reads '©2009-26 AMPEDUCATOR INC'."
+ },
+ {
+  "name": "Beautywave School and Supply Inc.",
+  "vendor": "None (GoDaddy Website Builder marketing site; in-person only)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "https://mybeautywave.com/home — 'Powered by GoDaddy' website builder; no student portal, login, LMS or SIS present."
+ },
+ {
+  "name": "Seabird College",
+  "vendor": "None identified (manual in-person admissions; no portal surfaced)",
+  "confidence": "Unknown",
+  "klass": "UNKNOWN",
+  "evidence": "https://www.seabirdcollege.ca/admissions/ — 'submit a registration inquiry' + complete paperwork in person; no LMS/SIS/portal link anywhere on student-services, admissions, or connect pages."
+ },
+ {
+  "name": "Nu-Way Hairdressing & Esthetics School",
+  "vendor": "None (WordPress informational site; in-person only)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "https://nuwayschool.com/ — WordPress informational site (Home/About/Services/School/Contact nav); no student login, online course, LMS or SIS."
+ },
+ {
+  "name": "Aquila Aviation Ltd",
+  "vendor": "Moodle (Moodle Cloud); site on GeneratePress/WordPress",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "https://aquilaaviation.moodlecloud.com/login — 'Access Ground School' links to a Moodle Cloud instance; no admissions CRM/SIS, only an LMS."
+ },
+ {
+  "name": "Kelowna College of Professional Counselling",
+  "vendor": "SunRaye Enterprises - SAS (Student Administration System)",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "Student login at https://www.sasystem.com/KCPC/login.cfm; sasystem.com is SunRaye Enterprises' SAS product (career-college SIS with admissions/inquiry CRM + online student web access). SunRaye is on the competitor watchlist."
+ },
+ {
+  "name": "ARV Canada College",
+  "vendor": "None (custom WordPress application form + manual/email intake)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "No student portal/LMS linked anywhere on arvcollege.ca; application via custom WP form (arvcollege.ca/online-application-form, now 404) or email to admin@arvcollege.ca. Student-services page lists only external public libraries, no LMS. No commercial SIS/CRM/LMS vendor found."
+ },
+ {
+  "name": "Wales Young Institute",
+  "vendor": "None (WordPress site, custom application form, manual contract/invoice intake)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "walesyoung.com is a WordPress site with an expired SSL cert; admissions handled via walesyoung.com/application-form/ collecting PII, then signed paper contract + invoice + manual proof-of-payment workflow. No student portal, LMS, or commercial SIS/CRM found."
+ },
+ {
+  "name": "Classic Aviation",
+  "vendor": "None identified (no portal/LMS/booking system named on own site)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "classicaviation.ca has no student portal, login, scheduling/booking, or LMS link; 'Register' CTA points to the contact page; policies page references only email and Zoom. No flight-training mgmt vendor (e.g. Talon ETA) referenced on Classic Aviation's own pages."
+ },
+ {
+  "name": "International House Vancouver",
+  "vendor": "MySIS",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "Student portal at https://myihv.com/ shows footer 'Powered by MySIS' (v2.5.0). MySIS is on the competitor watchlist."
+ },
+ {
+  "name": "Guildford College",
+  "vendor": "Custom Django admissions/portal + Moodle (LMS)",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "Admissions/account login at https://guildfordcollege.com/accounts/login/ is a custom Django-built portal (no vendor branding); separate learning centre https://lc.guildfordcollege.com runs Moodle ('Powered by Moodle' footer). No commercial admissions CRM/SIS detected."
+ },
+ {
+  "name": "VanWest College (Kelowna)",
+  "vendor": "None confirmed",
+  "confidence": "Unknown",
+  "klass": "UNKNOWN",
+  "evidence": "vanwest.com homepage and Student Support page (https://vanwest.com/student-life/student-support/) expose no student-portal/SIS/LMS login link. Generic web searches surface CampusNexus/Anthology (sisportal-100997.campusnexus.cloud/cmcportal/) and mycampuslink.com loginstu.aspx patterns, but none could be tied to VanWest's specific tenant at their own domain. No direct evidence, so not attributing a vendor."
+ },
+ {
+  "name": "Okanagan Valley College of Massage Therapy Ltd.",
+  "vendor": "Classter (SIS/portal) + Moodle (LMS)",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "https://www.ovcmt.com/student-logins/ links Classter login (https://identity.classter.com/ids/login ... redirectUrl=https://ovcmt.classter.com) and Moodle (https://online.ovcmt.com/login/index.php). Classter is the primary SIS/student-management platform; Moodle is the LMS."
+ },
+ {
+  "name": "Canadian National Institute of Business",
+  "vendor": "Moodle",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "cnibbc.ca student portal resolves to https://cnibc.keanalytics.com/login/index.php; page title 'Log in to Canadian National Institute Of Business' with footer 'Powered by Moodle'. No separate admissions CRM/SIS surfaced."
+ },
+ {
+  "name": "Academy of Excellence Hair Design & Aesthetics Ltd.",
+  "vendor": "Virtual Adviser (Enrollment Resources) lead funnel; site on Supersonic Sites",
+  "confidence": "Likely",
+  "klass": "UNKNOWN",
+  "evidence": "academyofexcellencevictoria.com 'Apply Online'/quiz routes to https://cr-academy-of-excellence.virtualadviser.com/ (Enrollment Resources' Virtual Adviser lead-funnel/CRO tool); marketing site footer 'Handcrafted by Supersonic Sites'. Virtual Adviser is a lead funnel, not a SIS/LMS; no actual student-management system found, so core SIS is unknown."
+ },
+ {
+  "name": "Can Quest International College Inc.",
+  "vendor": "Teachable (course LMS); WordPress/WooCommerce marketing site",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "https://can-quest.teachable.com/ identifies 'Can Quest International College Inc.' and states 'This site is powered by Teachable course builder.' canquestacademy.com itself is WordPress with a WooCommerce /my-account login; coursework lives on Teachable. No admissions SIS/CRM evident."
+ },
+ {
+  "name": "Canadian Acupressure College",
+  "vendor": "Thinkific",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "acupressureshiatsuschool.com student login goes to https://canadianacupressurecollege.thinkific.com/users/sign_in (Thinkific LMS). Applications via a WordPress page (/course-applications/); no SIS/CRM found."
+ },
+ {
+  "name": "West Coast Institute for Studies in Anthroposophy",
+  "vendor": "None (WordPress + Google Forms)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "WordPress site (designed by Insomnia Arts). Applications submitted via Google Forms (docs.google.com/forms/d/e/1FAIpQLSfmMoudcImDYSseHc...). The 'student portal' is just a static WordPress page (westcoastinstitute.org/programs/early-childhood-students/). No SIS/CRM/LMS vendor."
+ },
+ {
+  "name": "Ajna Yoga Teacher Training",
+  "vendor": "None (WordPress, 'User Registration' plugin)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "WordPress site (ajnayoga.ca/wp-content/...). Registration page uses the WordPress 'User Registration' plugin shortcode [user_registration_form id=9978] at ajnayoga.ca/registration/. Online learning delivered on their own WordPress pages; no commercial SIS/CRM or third-party LMS (Thinkific/Teachable/Mindbody) found."
+ },
+ {
+  "name": "Pan Canada College",
+  "vendor": "None (WordPress 'Education' theme)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "WordPress site, footer 'Powered by Education WordPress Theme' (themesgrove.com). No online application/portal; admissions handled by email (info@pancanadacollege.ca) and phone. No SIS/CRM/LMS detected at pancanadacollege.ca."
+ },
+ {
+  "name": "Ocean Quest Water Sports",
+  "vendor": "PADI eLearning (course content) + custom WordPress/WooCommerce",
+  "confidence": "Likely",
+  "klass": "LMS",
+  "evidence": "WordPress site with a custom /registration/ booking flow and a WooCommerce shop (diveoceanquest.com/shop-scuba-diving-equipment-canada/). Course content delivered via PADI eLearning links emailed after registration (diveoceanquest.com/course/padi-open-water/). No admissions CRM/SIS; only LMS is PADI eLearning."
+ },
+ {
+  "name": "Global College",
+  "vendor": "Custom in-house portal (gcib.ca BBS form + office.gcc-canada.com intranet)",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "WordPress marketing site (designed by Vanple Networks). 'Online Apply' links to a custom PHP bulletin-board form at gcib.ca/bbs/register.php, plus an internal intranet at office.gcc-canada.com. No named commercial SIS/CRM/LMS vendor. (Note: lms.globalcollege.ac.cy Moodle is a different Global College in Cyprus, not the BC one.)"
+ },
+ {
+  "name": "Canada YC Music Academy",
+  "vendor": "None (WordPress, downloadable application forms)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "WordPress site. Enrollment via downloadable application forms (canadaycmusicacademy.com/application-forms/); the footer 'eLearning Portal' link is a dead anchor (href='#'). Contact via gmail (canadaycmusicacademy@gmail.com). No functional portal, SIS, CRM, or LMS."
+ },
+ {
+  "name": "Victoria Academy of Ballet",
+  "vendor": "WordPress + WooCommerce (self-hosted site, cart-based class registration); no dedicated dance SIS/CRM",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "victoriaacademyofballet.ca 301-redirects to vaballet.ca; page source shows WordPress/WooCommerce + /cart/, /auditions-2026/ register links. No SIS/CRM/LMS vendor (no Jackrabbit/ClassManager/Akada/DanceStudio-Pro) found."
+ },
+ {
+  "name": "Resilient College Ltd.",
+  "vendor": "WordPress marketing site only; no portal/LMS/SIS/admissions software detected",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "resilientcollege.ca (Surrey BC, certificate programs) is a plain WordPress site with no login/portal/apply-system links, no 'Powered by', no third-party platform URLs."
+ },
+ {
+  "name": "Canada International Royal Arts College",
+  "vendor": "Custom in-house 'myCIRA' student portal (app.ciracollege.com + native iOS/Android apps); apply via embedded Wix form",
+  "confidence": "Likely",
+  "klass": "CUSTOM",
+  "evidence": "ciracareers.ca links 'myCIRA' apps (apps.apple.com id6450024324, com.mycira.android); portal at app.ciracollege.com is a bespoke nginx-served SPA (title 'CIRA', ~1.4KB shell) with no commercial-SIS branding. myCIRA described as built by the college itself."
+ },
+ {
+  "name": "ICCS College of Canada Ltd.",
+  "vendor": "Wix website with native Wix application form; no SIS/LMS/CRM/admissions platform detected",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "iccscollege.com is a Wix (parastorage/thunderbolt) site; /application is a native Wix form. Apparent 'Canvas/Instructure' hits were Wix internals (isStylableComponentInStructure / HTML canvas), not the LMS. The portal.college-ic.ca lead is the unrelated Immigration Consultants regulator, not this college."
+ },
+ {
+  "name": "West Coast College of Massage Therapy - New Westminster",
+  "vendor": "AmpEducator (SIS/LMS); Microsoft 365 email; Jane App for student clinic booking",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "collegeofmassage.com/new-westminster/login/ Student Login points to https://wccmt.ampeducator.com/ (AmpEducator). Webmail -> login.microsoft.com; clinic -> collegeofmassage.janeapp.com."
+ },
+ {
+  "name": "Sena College of Massage Therapy",
+  "vendor": "Canvas / Instructure (LMS); apply via fillable PDF emailed to info@; Jane App for clinic; Microsoft SharePoint for docs",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "senacollege.ca Student Login -> https://senacollege.instructure.com/login/canvas (Canvas LMS). Admissions = downloadable RMT application PDF emailed to staff (no admissions CRM/SIS). Booking -> senacollege.janeapp.com."
+ },
+ {
+  "name": "Pacific Coastal College of Massage Therapy",
+  "vendor": "Moodle",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "lms.pccmt.ca confirmed Moodle via footer Moodle logo + 'Get the mobile app' link. Apply via own WordPress form (pccmt.ca/student-application/); clinic bookings via Jane (pccmt.janeapp.com). No admissions CRM/SIS found."
+ },
+ {
+  "name": "Columbia Paramedic Academy",
+  "vendor": "Submittable (applications) + Arlo / SimKlar (tracking)",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "Apply via columbia.submittable.com (Submittable); student/preceptor tracking via Arlo at columbiaparamedic.ca/arlo-pages/tracking/ and SimKlar. A patchwork of commercial point tools, not a single SIS; no DIRECT-watchlist vendor."
+ },
+ {
+  "name": "Jura Institute of Technology (JIT)",
+  "vendor": "Unknown (myJIT portal at juracollege.ca)",
+  "confidence": "Unknown",
+  "klass": "UNKNOWN",
+  "evidence": "myJIT portal lives on a separate domain juracollege.ca (linked from jurainstitute.ca). Apply at jurainstitute.ca/apply/. Portal login returns HTTP 403; no vendor branding or 'Powered by' text recoverable."
+ },
+ {
+  "name": "Vancouver Art Therapy Institute",
+  "vendor": "Moodle",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "onlinecourses.vati.bc.ca confirmed Moodle (footer Moodle logo, 'boost' theme, mobile app link). Admissions are a fillable PDF + e-transfer with no portal; booking via Jane (vancouverarttherapy.janeapp.com). LMS is the only real system."
+ },
+ {
+  "name": "CodeCore College",
+  "vendor": "Unknown (custom-looking ASP.NET portal at international.codecore.ca)",
+  "confidence": "Unknown",
+  "klass": "UNKNOWN",
+  "evidence": "Student portal at international.codecore.ca/StudentLogin and /Login/Index (ASP.NET MVC routing, version string v:2.0.0.1, OTP password reset). Page has an expired TLS cert and no vendor name; ASP.NET pattern argues against ColdFusion SunRaye. Could not confirm a named vendor."
+ },
+ {
+  "name": "Royal Byng College",
+  "vendor": "None (manual / contact-based admissions)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "royalbyng.com has no student portal, login, or online application. 'Apply' buttons link to a contact page; admissions handled by phone (604-229-1035) and email (info@royalbyng.com). No SIS/CRM/LMS present."
+ },
+ {
+  "name": "Ritz Training College",
+  "vendor": "Unknown",
+  "confidence": "Unknown",
+  "klass": "UNKNOWN",
+  "evidence": "Site returns HTTP 403 to all automated fetches (ritzcollege.ca, /about-us/, /apply/); no portal/login/online-application URL, footer attribution, or platform reference discoverable via search. Public copy describes a manual document-based admissions process ('Once all required documents are received, the application review process typically takes 2-4 weeks'). No vendor evidence found."
+ },
+ {
+  "name": "OMNI College",
+  "vendor": "None (manual / advisor-based)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "No student portal, login, or LMS anywhere on omnicollege.com including the Student Resources index (https://www.omnicollege.com/student-resources/, 27 links enumerated, none portal/login/LMS). Model is a personal advisor per student; no online learning platform or admissions CRM/SIS referenced."
+ },
+ {
+  "name": "Centre for Indigenous Health Leadership",
+  "vendor": "AmpEducator (SIS/admissions) + Moodle (TRU-hosted course delivery); MentorCity member hub",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "Learner application form runs on AmpEducator: https://cihl.ampeducator.ca/web/public/students/forms/getPublic?publicKey=pHZK1qezTZuZo8YSc1KFPA (linked from cihl.ca/programs/certificate-program/). Course LMS is Moodle hosted by TRU: https://fnhda.tru.ca/login/index.php. FNHDA member hub uses MentorCity. AmpEducator = named LearnLynk competitor."
+ },
+ {
+  "name": "Global Village Victoria",
+  "vendor": "eFlex Languages (GV Online LMS)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Student Login (gvenglish.com/student-logins/) points to GV Online on eFlex Languages: https://gvonline.new.eflexlanguages.com/. Apply is a plain web form (gvenglish.com/apply-now/); no admissions CRM/SIS evident. LMS-only (language-school LMS), no LearnLynk-style admissions system."
+ },
+ {
+  "name": "Vancouver College of Massage Therapy (VCMT)",
+  "vendor": "None (PDF + email admissions)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "Application is a downloadable PDF emailed to admissions@vcmt.ca (http://vcmt.ca/wp-content/uploads/2025/10/VCMT-Application-Form.pdf); no online application portal, student login, SIS, or LMS referenced on vcmt.ca or /admissions/. Apply Now buttons jump to an on-page section, not a portal. (Clinic booking 'The Mend' uses JaneApp, but that is clinic scheduling, not a student/admissions system.)"
+ },
+ {
+  "name": "Refinery House Industry Commercial Arts Institute",
+  "vendor": "None (placeholder site)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "therefinery.house is a near-empty placeholder page; only functional link is the hosting admin login at /cpanel. No student portal, login, application link, LMS, or 'Powered by' platform present."
+ },
+ {
+  "name": "St. George International College",
+  "vendor": "Edvisor (admissions/agent CRM)",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "Homepage + online-application HTML link to agent/admissions portal at https://sgic.portal.edvisor.io/en (Edvisor study-abroad booking & admissions CRM). No SIS/CRM from the named watchlist found; Edvisor is a commercial admissions platform not in the DIRECT list."
+ },
+ {
+  "name": "St Giles Vancouver",
+  "vendor": "HubSpot (marketing CRM) + bespoke in-house 'e-School' LMS",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "stgiles-international.com loads HubSpot (hs-scripts.com loader) and sets HubSpot cookies (__hstc/__hssc/__hsfp). Student learning runs on St Giles' own 'bespoke e-School' platform: https://www.stgiles-international.com/student-services/student-e-learning-zone/. HubSpot is a named LearnLynk competitor."
+ },
+ {
+  "name": "EC Vancouver",
+  "vendor": "MyEC (proprietary EC English platform)",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "Proprietary student platform 'MyEC' with own SSO at https://signin.ecenglish.com (Azure-hosted, ARRAffinity cookie). https://ecenglish.com/en/about-us/my-ec/ . In-house system, no third-party SIS/CRM/LMS vendor exposed."
+ },
+ {
+  "name": "Borgie College (CSNN)",
+  "vendor": "Orbund SIS + Moodle LMS",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "CSNN runs Orbund 'Einstein' SIS (enrollment/application at https://csnn.orbund.com/einstein-freshair/...) integrated with Moodle LMS via LTI. PRWeb press release confirms: 'Canadian School of Natural Nutrition Has Chosen Orbund SIS to Manage Distance Education' (Aug 2017). Orbund is a named LearnLynk competitor."
+ },
+ {
+  "name": "Vancouver College of Dental Hygiene Inc.",
+  "vendor": "Home-grown portal (no named vendor)",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "Custom PHP login at http://www.vancouver-college-dental.org/notes/login.php — basic username/password form, no 'powered by' or vendor branding, footer reads '© 2016 Vancouver College of Dental Hygiene'. No commercial SIS/CRM/LMS detected."
+ },
+ {
+  "name": "Language Studies International",
+  "vendor": "E-LSI (proprietary in-house learning system)",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "LSI's 'Language Learning System' is a custom-built in-house platform ('E-LSI'): https://www.lsi.edu/en/language-learning-system.php explicitly states 'Our custom built on line learning system'. No third-party LMS/SIS vendor (Moodle/Canvas/etc.) referenced."
+ },
+ {
+  "name": "LCI Language School",
+  "vendor": "LCI Education Student Mobility Portal (in-house, Microsoft Power Apps / Power Pages)",
+  "confidence": "Confirmed",
+  "klass": "CUSTOM",
+  "evidence": "Proprietary network portal at https://admission.lcieducation.com/en/ ; page assets served from content.powerapps.com (powerappsportal) -> Microsoft Power Pages custom build. Students get login by email after LOA. Not a named LearnLynk competitor."
+ },
+ {
+  "name": "Pacific DanceArts",
+  "vendor": "None (manual PDF registration form)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "https://www.pacificdancearts.ca/toregister.html offers only a downloadable 'registration_form_2026-2027_season.pdf'; no online portal, login, or studio-management vendor (no Jackrabbit/Amilia/Akada)."
+ },
+ {
+  "name": "Goh Ballet Academy",
+  "vendor": "Jackrabbit Class",
+  "confidence": "Confirmed",
+  "klass": "SIS",
+  "evidence": "Goh's own reservation sheet (https://www.gohballet.com/content/wp-content/uploads/2020/07/FINAL_Goh-Main-Adult-Classes_Class-Reservation-Information-Sheet-.pdf) links to app.jackrabbitclass.com / app3.jackrabbitclass.com for student profiles, class reservation, and payment (parent portal). Commercial studio-management SIS, not on watchlist."
+ },
+ {
+  "name": "Bob's Hair & Beauty Bar",
+  "vendor": "None (ASP.NET brochure site by GrowMax; no portal/LMS)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "https://www.bobshairbeautybar.com/ is an ASP.NET (.aspx) marketing site, footer 'powered by GrowMax'. No student portal, course registration, or LMS; enrollment is by phone/email only."
+ },
+ {
+  "name": "Canadian Khalsa College",
+  "vendor": "None (WordPress site by Technoz; web Apply form only)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "https://www.khalsacollegecanada.com/ is WordPress (/wp-content/uploads/), footer 'Powered By Technoz'. Only an 'Apply Now' web form (https://www.khalsacollegecanada.com/apply-now/); no SIS/LMS/student portal. (.ca domain resolves to this .com site.)"
+ },
+ {
+  "name": "Royal Bridge College",
+  "vendor": "None (Wix site; Wix contact/application form only)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "https://www.royalbridgecollege.ca/ built on Wix; 'Apply Now' links to a Wix application/contact form (https://www.royalbridgecollege.ca/contact-8). No Moodle, SIS, or student portal disclosed."
+ },
+ {
+  "name": "Weston College",
+  "vendor": "None (static brochure site; admissions by email/contact only)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "https://www.westoncollege.ca - homepage has only Home/Admission/Programs/About; no Student Login, portal, apply system, SIS, CRM, or LMS link in nav or footer."
+ },
+ {
+  "name": "SSLC College",
+  "vendor": "Edvisor",
+  "confidence": "Confirmed",
+  "klass": "DIRECT",
+  "evidence": "https://www.studysslc.com/agency-portal/ states 'access resources through Edvisor' and links the partner portal at https://sslc.portal.edvisor.io/en (Edvisor study-abroad admissions/agency CRM)."
+ },
+ {
+  "name": "GEOS Languages Plus",
+  "vendor": "None internal (old static .htm site); listed on ApplyBoard aggregator externally",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "https://www.geosvictoria.com - legacy static .htm pages (e.g. /student_activities.htm), expired/invalid TLS cert, no apply/login/portal/SIS/CRM/LMS on own domain; only an external ApplyBoard marketplace listing exists."
+ },
+ {
+  "name": "West Coast College of Health Care",
+  "vendor": "None (paper PDF application emailed to admin; in-person only)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "https://westcoastcollege.com/faq/ states 'no online courses' and in-person only; https://westcoastcollege.com apply page directs to download a PDF form and email admin@westcoastcollege.com. No portal/SIS/LMS."
+ },
+ {
+  "name": "Neha Hair Dressing School",
+  "vendor": "WordPress site by PB Web Solutions Ltd; no student system",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "https://nehabeautysalon.com - WordPress (/wp-content/uploads/), footer 'Powered by: PB Web Solutions Ltd'; no Student Login/Apply/Portal/SIS/CRM/LMS."
+ },
+ {
+  "name": "Institute of Holistic Sexology",
+  "vendor": "Kajabi",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Courses delivered via member 'Vault' at https://www.tantradharmacenter.com/login, hosted on Kajabi (https://dharmacenter.mykajabi.com). Course/membership LMS only; no admissions CRM/SIS."
+ },
+ {
+  "name": "AET Paramedic Academy",
+  "vendor": "Wix (website builder); PDF application form; no SIS/CRM/LMS detected",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Homepage HTML contains Wix signatures (wixSite, parastorage, static.wixstatic). Application is a downloadable PCP Application Form PDF (https://www.aetparamedic.ca/) with phone/email intake; no online portal or LMS found."
+ },
+ {
+  "name": "Kaplan International Languages",
+  "vendor": "Moodle (LMS, K+ Learning Space); admissions/account via Kaplan corporate (account.kaplanpathways.com)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "Kaplan online student hub 'K+ Learning Space' is powered by Moodle - Android app id com.moodle.kaplanmobile referenced on https://www.kaplaninternational.com/online-student-hub. Note: mykaplan.ca is an unofficial student-built site, not the school system."
+ },
+ {
+  "name": "Vancouver Island College",
+  "vendor": "Wix (website builder); no SIS/CRM/LMS detected",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Homepage HTML returns Wix signatures (cviccollege.com served via Wix). IELTS-prep school; no student portal, online application, or LMS link found on site or in search."
+ },
+ {
+  "name": "Canadian Outdoor Leadership Training - COLT",
+  "vendor": "WordPress + Gravity Forms (generic form plugin); no SIS/CRM/LMS",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Apply page HTML (https://coltoutdoorleadership.com/apply-online/ - docolt.com redirects here) shows WordPress (wp-content) + Gravity Forms (gform) signatures. No admissions CRM or SIS."
+ },
+ {
+  "name": "Gibson's Barber Shop and School",
+  "vendor": "WordPress (site by Terra Creative); registration via PDF/email; no SIS/CRM/LMS",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Homepage HTML shows WordPress (wp-content) + footer credit 'Terra Creative'. Registration page (https://gibsonsbarbershopandschool.com/school/registration/) directs applicants to email a Student Application Form; no online form or portal."
+ },
+ {
+  "name": "Westcoast Adventure College",
+  "vendor": "WordPress + Gravity Forms (form plugin); TidyCal for scheduling; no SIS/CRM/LMS",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Application page HTML (https://www.westcoastadventurecollege.com/application/canadian-application/) shows WordPress + Gravity Forms (gform) signatures with 'Save and Continue Later'. Info sessions via TidyCal. No admissions CRM or SIS."
+ },
+ {
+  "name": "Hair Art Academy",
+  "vendor": "None (custom Wix/Squarespace marketing site; Finkea Design build)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "hairartacademy.com is a brochure site; enrollment is manual via phone (604-427-3288) / email hairartacademy@shaw.ca; no portal/login/SIS/LMS link anywhere. Footer: 'Web Design by Finkea Design'."
+ },
+ {
+  "name": "Aveda Institute Vancouver",
+  "vendor": "Wix marketing site + Webflow native apply form (no admissions CRM/SIS/LMS)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "vancouverhairacademy.com runs on Wix (static.wixstatic.com); apply flow redirects to avedainstitutevancouver.com/#apply, a native Webflow form, then manual PDF contract + cheque to 'Statik The Salon Inc.' No embedded CRM/iframe/'powered by' vendor. (US Aveda Arts uses Salesforce at avedaarts.my.site.com, but that is a different chain, not this BC entity.)"
+ },
+ {
+  "name": "ERP College",
+  "vendor": "WordPress (erpcollege.ca / erpcollegeca.erpgoc.com); no SIS/LMS/CRM vendor identified",
+  "confidence": "Unknown",
+  "klass": "UNKNOWN",
+  "evidence": "erptechnicals.com / erpcollege.ca are WordPress (wp-content paths); 'erpgoc.com' is the org's own domain, not a known SIS vendor. Site mentions a 'Learning Hub' but exposes no portal URL or named platform. Apply via erpcollege.ca/enrollnow/. No SIS/LMS/CRM vendor evidence found."
+ },
+ {
+  "name": "Kutenai Art Therapy Institute",
+  "vendor": "Squarespace marketing site; JaneApp (clinic booking only, not a student SIS/LMS)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "kutenaiarttherapy.com is a Squarespace brochure site; admissions via /admissions form + email admin@kutenaiarttherapy.com. Only third-party tool is kutenaiarttherapy.janeapp.com (Jane App practice-management/booking for the therapy clinic), not a student LMS/SIS. Hybrid program but no LMS vendor disclosed."
+ },
+ {
+  "name": "Sonu Beauty College Limited",
+  "vendor": "None (custom marketing site by Firstsight Design)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "sonucollege.com 301-redirects to sonubeautycollege.ca, a brochure site (Firstsight Design); only CTAs are 'Book Appointment' and course pages; enrollment via phone/email sonubeautycollege@gmail.com. No portal/login/SIS/LMS/CRM."
+ },
+ {
+  "name": "Urban Body Laser Training Academy",
+  "vendor": "None (WordPress marketing site; PDF enrollment)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "ublacademy.com is WordPress (wp-content, Instagram-feed plugin); admission via downloadable 'Student-Enrolment-Contract-2026.pdf' + manual $100 fee, contact office@urbanbodylaser.com. No embedded CRM/iframe/'powered by'; no student portal/login/SIS/LMS."
+ },
+ {
+  "name": "Innerstart Training and Education",
+  "vendor": "None (Zoom + static brochure site; no SIS/CRM/LMS/portal)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "rc-academy.ca/index (Innerstart division) describes 'Live virtual on Zoom' with homework/quizzes between sessions; innerstart.ca has no Student Login/Portal/Apply/LMS link in nav or footer."
+ },
+ {
+  "name": "Vancouver Island School of Art",
+  "vendor": "Wix (native Wix Bookings 'My Account'; PayPal for payments)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Site built on Wix (wixstatic.com); nav 'Log In' resolves to vancouverislandschoolart.com/account/my-bookings (Wix native member area), register online via PayPal/Visa/MC. No SIS/LMS."
+ },
+ {
+  "name": "Medical Reception College Ltd.",
+  "vendor": "Wix (native Wix Bookings calendar for enrollment appointments)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Site is Wix (wixstatic.com); enrollment 'Book Now' links to mrcltdbc.com/booking-calendar/moa-course-enrollment-appt-booking (Wix Bookings). No student SIS/CRM/LMS or portal login."
+ },
+ {
+  "name": "Animal Haven Grooming",
+  "vendor": "WordPress (brochure site only; 'Login' = /wp-admin backend)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "animalhavengrooming.com on WordPress (wp-content); only 'Login' link in footer points to /wp-admin (WP admin, not a student portal); hands-on in-person grooming school, no LMS/SIS."
+ },
+ {
+  "name": "Manual Osteopathic College of Canada",
+  "vendor": "Moodle (LMS) + JaneApp (student clinic bookings)",
+  "confidence": "Confirmed",
+  "klass": "LMS",
+  "evidence": "lms.moccanada.ca footer shows 'Powered by Moodle' linking moodle.org; moccanada.janeapp.com used for student-clinic appointment bookings. No commercial admissions SIS/CRM found."
+ },
+ {
+  "name": "Metro Vancouver Community College",
+  "vendor": "WordPress self-hosted registration form (no commercial SIS/CRM/LMS)",
+  "confidence": "Likely",
+  "klass": "GREENFIELD",
+  "evidence": "mvccollege.com on WordPress (wp-content); 'Register' button links to self-hosted mvccollege.com/registration/ form, no embedded vendor. The salesforce richmondportal (my.site.com) found in search belongs to 'Richmond The American International University', a different school - not MVC."
+ },
+ {
+  "name": "Tianen College",
+  "vendor": "WordPress.com (marketing site only)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "Archived site https://web.archive.org/web/20240426034635/https://tianencollege.ca/ has meta generator content=\"WordPress.com\"; only login link is the generic wordpress.com/log-in account login. No SIS/LMS/CRM/apply portal. Domain tianencollege.ca now returns NXDOMAIN (defunct)."
+ },
+ {
+  "name": "True North International College",
+  "vendor": "WordPress.com (marketing site only)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "tnicollege.com hosted on WordPress.com; 'apply today' link goes to https://tnicollege.wordpress.com/apply-now/ and only login is the wordpress.com account login. No SIS/LMS/CRM portal found."
+ },
+ {
+  "name": "Maryland College Inc",
+  "vendor": "None (static placeholder site)",
+  "confidence": "Confirmed",
+  "klass": "GREENFIELD",
+  "evidence": "https://www.marylandcollege.ca/ is a 'Coming soon......' static bootstrap/jQuery page (no CMS, no nav). Body confirms 'private career college located in British Columbia, Canada'. No portal, apply, login, SIS, LMS, or CRM present."
+ }
+]

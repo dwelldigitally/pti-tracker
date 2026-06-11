@@ -1,0 +1,3217 @@
+[
+ {
+  "id": "ID-03355",
+  "name": "Beauty Gateway Aesthetics & Aromatherapy School Inc.",
+  "website": "http://www.beautygatewayschool.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03472",
+  "name": "Vancouver Acting School",
+  "website": "https://www.vancouveractingschool.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03661",
+  "name": "The Institute of Holistic Nutrition",
+  "website": "http://www.instituteofholisticnutrition.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02461",
+  "name": "OMNI College",
+  "website": "http://www.omnicollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03397",
+  "name": "Think Tank Training Centre",
+  "website": "http://www.tttc.ca",
+  "systems": [
+   "HubSpot",
+   "Moodle (LMS)"
+  ],
+  "competitors": [
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "my.tttc.ca/",
+    [
+     "HubSpot"
+    ]
+   ],
+   [
+    "moodle.tttc.ca/",
+    [
+     "HubSpot",
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00731",
+  "name": "Pacific Flying Club",
+  "website": "http://www.pacificflying.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-01829",
+  "name": "Nu-Way Hairdressing & Esthetics School (International)",
+  "website": "http://www.nuwayschool.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03388",
+  "name": "Royal Metro College",
+  "website": "http://www.royalmetrocollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04064",
+  "name": "Gibson's Barber Shop and School",
+  "website": "http://www.gibsonsbarbershopandschool.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00027",
+  "name": "Vancouver Film School",
+  "website": "http://www.vfs.edu",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04749",
+  "name": "Aquila Aviation Ltd",
+  "website": "https://www.aquilaaviation.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02902",
+  "name": "Canadian Outdoor Leadership Training - COLT",
+  "website": "https://docolt.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04412",
+  "name": "Centre for Indigenous Health Leadership",
+  "website": "https://www.fnhda.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00595",
+  "name": "En'owkin Centre",
+  "website": "http://www.enowkincentre.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "learn.enowkincentre.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-02018",
+  "name": "College Educacentre College",
+  "website": "http://www.educacentre.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04538",
+  "name": "Crescent Bay College Inc.",
+  "website": "https://www.crescentbaycollege.com",
+  "systems": [
+   "ClassTrack"
+  ],
+  "competitors": [
+   "ClassTrack"
+  ],
+  "evidence": [
+   [
+    "learn.crescentbaycollege.com/",
+    [
+     "ClassTrack"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04225",
+  "name": "Canada College of Arts & Business",
+  "website": "https://ccabcollege.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "login.ccabcollege.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00221",
+  "name": "Excel Career College",
+  "website": "http://www.excelcareercollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03314",
+  "name": "Glacier Air",
+  "website": "http://www.glacierair.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03966",
+  "name": "Global Village Victoria",
+  "website": "http://www.gvenglish.com/canada/victoria/html#school",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04556",
+  "name": "I Lander College",
+  "website": "",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00473",
+  "name": "ISS Language and Career College of BC",
+  "website": "http://lcc.issbc.org",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00542",
+  "name": "Living Systems: Family Systems Counselling, Education, Training and Research Society",
+  "website": "http://www.livingsystems.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03733",
+  "name": "Legends Academy",
+  "website": "http://www.legendsacademy.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-01737",
+  "name": "Strava College",
+  "website": "https://stravacollege.ca",
+  "systems": [
+   "ClassTrack"
+  ],
+  "competitors": [
+   "ClassTrack"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "ClassTrack"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-02798",
+  "name": "Vancouver Academy of Dramatic Arts",
+  "website": "http://www.vadastudios.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04767",
+  "name": "Future Link College",
+  "website": "",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00597",
+  "name": "Native Education College",
+  "website": "http://www.necvancouver.org",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.necvancouver.org/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03535",
+  "name": "Sea Land Air Flight Centre",
+  "website": "http://www.sealandair.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04701",
+  "name": "True North International College",
+  "website": "http://www.tnicollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02099",
+  "name": "Vancouver College of Massage Therapy (VCMT)",
+  "website": "http://www.vcmt.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04693",
+  "name": "Vancouver Churchill College",
+  "website": "https://en.vancouverchurchillcollege.com/esl",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00973",
+  "name": "Canadian Acupressure College",
+  "website": "http://www.acupressureshiatsuschool.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03818",
+  "name": "ARV Canada College",
+  "website": "http://www.arvcollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03285",
+  "name": "Kelowna College of Professional Counselling",
+  "website": "http://www.counsellortraining.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03402",
+  "name": "All Body Laser Corp. Training Institute",
+  "website": "http://www.allbodylaser.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.allbodylaser.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03784",
+  "name": "Victoria Academy of Dramatic Arts",
+  "website": "http://www.vadarts.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03115",
+  "name": "Westcoast Adventure College",
+  "website": "http://www.westcoastadventurecollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04452",
+  "name": "Refinery House Industry Commercial Arts Institute",
+  "website": "https://www.therefinery.house",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03758",
+  "name": "Western Community College",
+  "website": "https://www.wcc.ca",
+  "systems": [
+   "HubSpot",
+   "MySIS"
+  ],
+  "competitors": [
+   "HubSpot",
+   "MySIS"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "HubSpot"
+    ]
+   ],
+   [
+    "www.mywcc.ca/login/",
+    [
+     "MySIS"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-01007",
+  "name": "Interior Academy",
+  "website": "http://www.interioracademy.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02465",
+  "name": "UA Piping Industry College of BC",
+  "website": "http://www.uapicbc.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00878",
+  "name": "Hair Art Academy",
+  "website": "http://www.hairartacademy.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00705",
+  "name": "Diving Dynamics",
+  "website": "http://www.commercialdivinginstitute.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02894",
+  "name": "Arbutus College of Communication Arts, Business & Technology",
+  "website": "http://www.arbutuscollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03892",
+  "name": "Quantum College",
+  "website": "http://www.qlearning.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03455",
+  "name": "Divesafe International",
+  "website": "http://www.divesafe.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00267",
+  "name": "Gateway College",
+  "website": "http://www.gwcollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02629",
+  "name": "Electrical Joint Training Committee",
+  "website": "http://www.ejtc.org",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03857",
+  "name": "Wales Young Institute",
+  "website": "http://www.walesyoung.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02287",
+  "name": "West Coast Institute for Studies in Anthroposophy",
+  "website": "http://www.westcoastinstitute.org",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00649",
+  "name": "JCI Institute",
+  "website": "http://www.jcinstitute.com",
+  "systems": [
+   "Classe365"
+  ],
+  "competitors": [
+   "Classe365"
+  ],
+  "evidence": [
+   [
+    "online.jcinstitute.com/",
+    [
+     "Classe365"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00718",
+  "name": "Victoria Flying Club",
+  "website": "http://www.flyvfc.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.flyvfc.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03469",
+  "name": "Gastown Business College",
+  "website": "http://www.gbcol.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.gbcol.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00776",
+  "name": "IUOE Local 115 Training Association",
+  "website": "http://www.iuoe115.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02048",
+  "name": "Vancouver Premier College of Hotel Management Ltd.",
+  "website": "http://www.vpcollege.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.vpcollege.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-02343",
+  "name": "Canadian College of Shiatsu Therapy",
+  "website": "http://www.shiatsuvancouver.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02632",
+  "name": "Brighton College",
+  "website": "http://www.brightoncollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03395",
+  "name": "Interior Heavy Equipment Operator School Ltd.",
+  "website": "http://www.iheschool.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.iheschool.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03490",
+  "name": "Classic Aviation",
+  "website": "http://www.classicaviation.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03524",
+  "name": "Body Intelligence",
+  "website": "http://www.bodyintelligence.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03618",
+  "name": "SELC College",
+  "website": "https://www.selcedu.com",
+  "systems": [
+   "Classe365",
+   "HubSpot",
+   "Zoho"
+  ],
+  "competitors": [
+   "Classe365",
+   "HubSpot",
+   "Zoho"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Classe365"
+    ]
+   ],
+   [
+    "selc.portal.edvisor.io/en",
+    [
+     "HubSpot",
+     "Zoho"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03723",
+  "name": "Ajna Yoga Teacher Training",
+  "website": "http://www.ajnayoga.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03879",
+  "name": "Whistler Adventure School",
+  "website": "http://www.whistleradventureschool.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03861",
+  "name": "VGC International College",
+  "website": "http://www.vgc.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03760",
+  "name": "Emerald College",
+  "website": "https://emeraldcollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03930",
+  "name": "Vancouver Premier College of Arts and Science",
+  "website": "https://www.vpcollege.com",
+  "systems": [
+   "Zoho"
+  ],
+  "competitors": [
+   "Zoho"
+  ],
+  "evidence": [
+   [
+    "vpcollege.com/apply-now/",
+    [
+     "Zoho"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03961",
+  "name": "St. George International College",
+  "website": "http://www.sgiccanada.com/index.php",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03975",
+  "name": "ILSC - Vancouver",
+  "website": "https://www.ilsc.com/language-schools/destinations/city/vancouver",
+  "systems": [
+   "HubSpot",
+   "Moodle (LMS)"
+  ],
+  "competitors": [
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "HubSpot"
+    ]
+   ],
+   [
+    "student.ilsceducation.com/vancouver-activities/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04071",
+  "name": "Career City College",
+  "website": "http://careercitycollege.ca",
+  "systems": [
+   "ClassTrack"
+  ],
+  "competitors": [
+   "ClassTrack"
+  ],
+  "evidence": [
+   [
+    "learn.careercitycollege.ca/",
+    [
+     "ClassTrack"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03980",
+  "name": "EC Vancouver",
+  "website": "http://www.ecenglish.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03979",
+  "name": "St Giles Vancouver",
+  "website": "http://www.stgiles-international.com/english-language-schools/canada/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04198",
+  "name": "Vancouver International College of Health and Wellness Inc.",
+  "website": "https://wellnesscollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04155",
+  "name": "CiiAT - The Canadian International Institute of Art Therapy",
+  "website": "https://ciiat.org",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04288",
+  "name": "Coastal College of British Columbia",
+  "website": "https://www.coastalcollegeofbc.com/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04535",
+  "name": "XLNC School of Cosmetology Inc.",
+  "website": "",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04662",
+  "name": "Vayu Aviation Ltd.",
+  "website": "https://www.vayuaviation.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04370",
+  "name": "Pan Canada College",
+  "website": "https://pancanadacollege.ca/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04667",
+  "name": "Cumberland College for Applied Learning",
+  "website": "https://www.cumberland.college/vancouver-surrey",
+  "systems": [
+   "HEM / Mautic"
+  ],
+  "competitors": [
+   "HEM / Mautic"
+  ],
+  "evidence": [
+   [
+    "app.cumberland.college/cumberland-college/applications/digital-marketing-diploma-surrey/step-1?campus=Surrey&#038;lang=en",
+    [
+     "HEM / Mautic"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04766",
+  "name": "Guru Nanak Institute of Global Studies",
+  "website": "https://gurunanakinstitute.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03734",
+  "name": "Borgie College",
+  "website": "http://www.csnn.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03430",
+  "name": "Lost Boys - Campus VFX - Vancouver",
+  "website": "http://www.lostboys-studios.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03959",
+  "name": "SELC Language College",
+  "website": "https://www.selcedu.com",
+  "systems": [
+   "Classe365",
+   "HubSpot",
+   "Zoho"
+  ],
+  "competitors": [
+   "Classe365",
+   "HubSpot",
+   "Zoho"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Classe365"
+    ]
+   ],
+   [
+    "selc.portal.edvisor.io/en",
+    [
+     "HubSpot",
+     "Zoho"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-02204",
+  "name": "Joy Beauty School",
+  "website": "http://www.joybeautyschool.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02392",
+  "name": "Ocean Quest Water Sports",
+  "website": "http://www.diveoceanquest.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03608",
+  "name": "Aveda Institute Vancouver",
+  "website": "http://www.vancouverhairacademy.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03509",
+  "name": "Keystone College Ltd.",
+  "website": "https://www.keystonecollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03368",
+  "name": "Vancouver College of Dental Hygiene Inc.",
+  "website": "http://www.vancouver-college-dental.org",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03187",
+  "name": "Vancouver School of Healing Arts",
+  "website": "http://www.vsoha.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.vsoha.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03066",
+  "name": "Winston College",
+  "website": "http://www.winstoncollege.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "elearning.winstoncollege.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00529",
+  "name": "Pacific Horticulture College",
+  "website": "http://www.hcp.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "learn.hcp.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03953",
+  "name": "Global College",
+  "website": "http://www.gcc-canada.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02103",
+  "name": "United Pacific College",
+  "website": "http://www.unitedpacificcollege.com/",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.unitedpacificcollege.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04254",
+  "name": "Fraser Coastal International College",
+  "website": "https://www.fcic.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03641",
+  "name": "Heritage Community College",
+  "website": "http://www.hccbc.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03972",
+  "name": "Language Studies International",
+  "website": "http://www.lsi.edu",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04002",
+  "name": "Bayswater Vancouver",
+  "website": "https://www.bayswater.ac/en/destination/vancouver",
+  "systems": [
+   "Zoho"
+  ],
+  "competitors": [
+   "Zoho"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Zoho"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03987",
+  "name": "International House Vancouver",
+  "website": "https://www.ihvancouver.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03883",
+  "name": "Island Coastal Aviation Inc.",
+  "website": "http://www.islandcoastalaviation.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04464",
+  "name": "Eclipse College",
+  "website": "",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04255",
+  "name": "DEA Canadian College",
+  "website": "https://www.deacollege.ca",
+  "systems": [
+   "CampusLogin",
+   "Classe365",
+   "HubSpot"
+  ],
+  "competitors": [
+   "CampusLogin",
+   "Classe365",
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Classe365",
+     "CampusLogin"
+    ]
+   ],
+   [
+    "deacollege.ca/wp-content/plugins/masterstudy-lms-learning-management-system/_core/assets/vendors/font-awesome.min.css",
+    [
+     "HubSpot"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03721",
+  "name": "Infofit Educators",
+  "website": "http://www.infofit.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04476",
+  "name": "JoinAir Helicopters Inc.",
+  "website": "",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04466",
+  "name": "Canadian Regal Medi-Aesthetics Institute",
+  "website": "https://crma.institute",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04470",
+  "name": "Guildford College",
+  "website": "https://www.guildfordcollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04515",
+  "name": "Matterhorn Crane & Rigging Training",
+  "website": "https://www.matterhorntraining.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03985",
+  "name": "LCI Language School",
+  "website": "http://www.languagesacrossborders.com/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04534",
+  "name": "HBG Academy",
+  "website": "https://www.hbgacademy.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04081",
+  "name": "VanWest College (Kelowna)",
+  "website": "http://www.vanwest.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04589",
+  "name": "ERP College",
+  "website": "https://erptechnicals.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04408",
+  "name": "Canada YC Music Academy",
+  "website": "https://canadaycmusicacademy.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03974",
+  "name": "Pacific DanceArts",
+  "website": "http://www.pacificdancearts.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00042",
+  "name": "Vancouver Academy of Music",
+  "website": "http://www.vam.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00045",
+  "name": "LaSalle College Vancouver",
+  "website": "http://www.lasallecollegevancouver.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00049",
+  "name": "Goh Ballet Academy",
+  "website": "http://www.gohballet.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00989",
+  "name": "Okanagan Valley College of Massage Therapy Ltd.",
+  "website": "http://www.ovcmt.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "online.ovcmt.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00283",
+  "name": "Dominion Herbal College",
+  "website": "http://www.dominionherbalcollege.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.dominionherbalcollege.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00728",
+  "name": "Canadian Flight Centre",
+  "website": "http://www.cfc.aero",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-01136",
+  "name": "Kutenai Art Therapy Institute",
+  "website": "http://www.kutenaiarttherapy.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02105",
+  "name": "Chinook Helicopters (1982) Ltd.",
+  "website": "http://chinookhelicopters.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02149",
+  "name": "Canadian College of Performing Arts",
+  "website": "http://www.ccpacanada.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03166",
+  "name": "Okanagan Mountain Helicopters FTU Ltd.",
+  "website": "http://www.okhelicopters.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03381",
+  "name": "SAE Institute",
+  "website": "https://canada.sae.edu/campuses/vancouver/",
+  "systems": [
+   "HubSpot"
+  ],
+  "competitors": [
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "HubSpot"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03627",
+  "name": "Bob's Hair & Beauty Bar",
+  "website": "http://www.bobshairbeautybar.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03126",
+  "name": "Capital College",
+  "website": "http://www.capitalcollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03642",
+  "name": "Vancouver Animation School",
+  "website": "http://www.vanas.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.vanas.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03926",
+  "name": "Canadian National Institute of Business",
+  "website": "https://www.cnibbc.ca/",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "cnibc.keanalytics.com/login/index.php",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03762",
+  "name": "Victoria Academy of Ballet",
+  "website": "http://www.victoriaacademyofballet.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04125",
+  "name": "D & H College",
+  "website": "http://dnhcollege.com/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03938",
+  "name": "VanWest College (Vancouver)",
+  "website": "http://www.vanwest.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03662",
+  "name": "Western Maritime Institute",
+  "website": "http://www.maritimeed.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04136",
+  "name": "Canadian Khalsa College",
+  "website": "http://www.khalsacollegecanada.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04158",
+  "name": "Body Bar Laser Academy",
+  "website": "http://bodybarlaseracademy.com/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04308",
+  "name": "Royal Bridge College",
+  "website": "https://royalbridgecollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04461",
+  "name": "BV Conservatory",
+  "website": "https://www.bvconservatory.org",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04137",
+  "name": "Avalon Community College",
+  "website": "https://avaloncommunitycollege.ca/",
+  "systems": [
+   "Canvas (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Canvas (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04508",
+  "name": "Canadian Southwestern College",
+  "website": "https://canadiansouthwesterncollege.ca",
+  "systems": [
+   "Canvas (LMS)",
+   "OpenSIS"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Canvas (LMS)"
+    ]
+   ],
+   [
+    "my.canadiansouthwesterncollege.ca/",
+    [
+     "OpenSIS"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04587",
+  "name": "Resilient College Ltd.",
+  "website": "http://www.resilientcollege.ca/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04763",
+  "name": "Sonu Beauty College Limited",
+  "website": "https://www.sonucollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-01258",
+  "name": "Senniyo Aesthetics International School of Canada Inc.",
+  "website": "http://www.senniyobeautyschool.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03664",
+  "name": "Create Career College",
+  "website": "https://createcareercollege.com",
+  "systems": [
+   "Canvas (LMS)",
+   "HubSpot"
+  ],
+  "competitors": [
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "HubSpot",
+     "Canvas (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00657",
+  "name": "Academy of Excellence Hair Design & Aesthetics Ltd.",
+  "website": "http://www.academyofexcellencevictoria.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03539",
+  "name": "Canadian Aviation College",
+  "website": "http://www.cacbc.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-01860",
+  "name": "Pacific Rim Early Childhood Institute Inc.",
+  "website": "http://www.earlychildhoodeducator.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02056",
+  "name": "York Community College Ltd",
+  "website": "https://yorkcommunitycollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03147",
+  "name": "Stenberg College",
+  "website": "http://www.stenbergcollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03232",
+  "name": "Northwest Culinary Academy of Vancouver",
+  "website": "http://www.nwcav.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.nwcav.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03266",
+  "name": "Pacific Rim Aviation Academy Inc.",
+  "website": "http://www.flighttraininginbc.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02572",
+  "name": "Institute of Technology Development Canada",
+  "website": "http://www.itdcanada.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03497",
+  "name": "Orane International College",
+  "website": "www.orane.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03294",
+  "name": "Vancouver College of Counsellor Training",
+  "website": "http://www.vcct.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03555",
+  "name": "Canadian College",
+  "website": "http://www.canadiancollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03921",
+  "name": "Acadia College",
+  "website": "http://www.acadiacollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04040",
+  "name": "ACE Community College (ACC)",
+  "website": "http://www.acecollegecanada.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03602",
+  "name": "Edison College Canada",
+  "website": "https://www.edisoncollege.ca",
+  "systems": [
+   "Zoho"
+  ],
+  "competitors": [
+   "Zoho"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Zoho"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04242",
+  "name": "Urban Body Laser Training Academy",
+  "website": "https://ublacademy.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04079",
+  "name": "Canadian College of English Language",
+  "website": "http://canada-english.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04269",
+  "name": "Canada International Royal Arts College",
+  "website": "https://ciracareers.ca/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04582",
+  "name": "Vancouver Davis College Ltd.",
+  "website": "https://www.daviscollege.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "courses.daviscollege.ca/login/index.php",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04657",
+  "name": "ICCS College of Canada Ltd.",
+  "website": "https://www.iccscanada.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04626",
+  "name": "Alison College",
+  "website": "",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00165",
+  "name": "Academy of Learning College - Richmond",
+  "website": "http://www.academyoflearning.com",
+  "systems": [
+   "CampusLogin"
+  ],
+  "competitors": [
+   "CampusLogin"
+  ],
+  "evidence": [
+   [
+    "my.academyoflearning.com/",
+    [
+     "CampusLogin"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04712",
+  "name": "Weston College",
+  "website": "https://www.westoncollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00181",
+  "name": "Granville College",
+  "website": "http://granvillecollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00285",
+  "name": "Tzu Chi International College of Traditional Chinese Medicine (TCICTCM)",
+  "website": "http://www.tcmcollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00556",
+  "name": "Montessori Training Centre of British Columbia",
+  "website": "http://www.mtcbc-ami.org",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00182",
+  "name": "Sprott Shaw College",
+  "website": "http://www.sprottshaw.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.sprottshaw.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00702",
+  "name": "Pacific Design Academy",
+  "website": "http://www.pacificdesignacademy.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00647",
+  "name": "New Image College",
+  "website": "http://www.newimage.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.newimage.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00570",
+  "name": "Cornerstone International Community College of Canada",
+  "website": "http://www.ciccc.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00831",
+  "name": "West Coast College of Massage Therapy - New Westminster",
+  "website": "http://www.collegeofmassage.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00714",
+  "name": "Coastal Pacific Aviation Ltd.",
+  "website": "http://www.coastalpacific.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00912",
+  "name": "Victoria Conservatory of Music",
+  "website": "https://www.vcm.bc.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-01349",
+  "name": "Vancouver Institute of Media Arts (VanArts)",
+  "website": "http://www.vanarts.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-01365",
+  "name": "Kootenay Columbia College",
+  "website": "https://www.kootenaycolumbiacollege.com",
+  "systems": [
+   "HubSpot"
+  ],
+  "competitors": [
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "HubSpot"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-01606",
+  "name": "Universal Learning Institute",
+  "website": "http://www.uli.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.uli.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-02647",
+  "name": "Canadian College of Naturopathic Medicine - Boucher",
+  "website": "https://www.ccnm.edu",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02566",
+  "name": "Metropolitan Community College",
+  "website": "http://www.metropolitancollege.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.metropolitancollege.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-02360",
+  "name": "Oshio College of Acupuncture and Herbology",
+  "website": "http://www.oshio.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02706",
+  "name": "Innerstart Training and Education",
+  "website": "https://www.innerstart.ca/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02852",
+  "name": "Cambria College",
+  "website": "http://www.cambriacollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02677",
+  "name": "Dorset College",
+  "website": "http://www.dorsetcollege.bc.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03010",
+  "name": "Multihexa College BC",
+  "website": "https://vancouver.multihexa.ca/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02974",
+  "name": "Taylor Pro Training",
+  "website": "https://taylorprocollege.com/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03114",
+  "name": "Kitamaat Valley Education Society",
+  "website": "http://www.kves.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03111",
+  "name": "Eton College",
+  "website": "http://www.etoncollege.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.etoncollege.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03328",
+  "name": "Edenbrook College",
+  "website": "https://edenbrookcollege.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "campus.edenbrookcollege.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03087",
+  "name": "Vancouver Beijing College of Chinese Medicine",
+  "website": "http://www.tcmvbc.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03403",
+  "name": "Vancouver Island School of Art",
+  "website": "http://www.vancouverislandschoolart.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03445",
+  "name": "Pacific Rim College",
+  "website": "http://www.pacificrimcollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03468",
+  "name": "Insignia College",
+  "website": "http://www.insigniacollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03500",
+  "name": "Ascentia Career Institute",
+  "website": "http://www.ascentiaci.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03501",
+  "name": "Elevare Career Institute",
+  "website": "https://www.elevareci.ca",
+  "systems": [
+   "Moodle (LMS)",
+   "Orbund"
+  ],
+  "competitors": [
+   "Orbund"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Orbund",
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03754",
+  "name": "Medical Reception College Ltd.",
+  "website": "https://www.mrcltdbc.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03791",
+  "name": "Animal Haven Grooming",
+  "website": "http://www.animalhavengrooming.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03834",
+  "name": "Canadian Vocational Training Centre",
+  "website": "http://www.vocationaltrainingcentre.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03981",
+  "name": "OIEG Oxford International Education Group",
+  "website": "https://www.oxfordinternationalenglish.com/",
+  "systems": [
+   "HubSpot"
+  ],
+  "competitors": [
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "HubSpot"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04133",
+  "name": "Sena College of Massage Therapy",
+  "website": "https://senacollege.ca",
+  "systems": [
+   "Canvas (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Canvas (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04286",
+  "name": "Pacific Coastal College of Massage Therapy",
+  "website": "https://pccmt.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "lms.pccmt.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03970",
+  "name": "SSLC College",
+  "website": "http://www.studysslc.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.studysslc.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03977",
+  "name": "Vancouver International College",
+  "website": "https://vancouver.college",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04313",
+  "name": "NPC College of Arts and Design",
+  "website": "https://www.npc-arts.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00208",
+  "name": "Vancouver Career College",
+  "website": "http://www.career.college",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04479",
+  "name": "Manual Osteopathic College of Canada",
+  "website": "https://www.moccanada.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "lms.moccanada.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00677",
+  "name": "Operators Training School",
+  "website": "http://www.operatorstraining.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04600",
+  "name": "Metro Vancouver Community College",
+  "website": "https://mvccollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00735",
+  "name": "Professional Flight Centre",
+  "website": "http://www.proifr.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "elearning.proifr.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-01422",
+  "name": "Rhodes Wellness College Ltd.",
+  "website": "http://www.rhodescollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-01540",
+  "name": "Langley Flying School Inc.",
+  "website": "http://www.langleyflyingschool.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "my.langleyflyingschool.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-02951",
+  "name": "CAT College for Arts and Technology",
+  "website": "https://collegeforartsandtech.com/",
+  "systems": [
+   "Canvas (LMS)",
+   "HubSpot"
+  ],
+  "competitors": [
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "HubSpot",
+     "Canvas (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03117",
+  "name": "Drake Medox College",
+  "website": "http://www.drakemedoxcollege.ca",
+  "systems": [
+   "CampusLogin"
+  ],
+  "competitors": [
+   "CampusLogin"
+  ],
+  "evidence": [
+   [
+    "my.drakemedoxcollege.ca/",
+    [
+     "CampusLogin"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-01564",
+  "name": "Pacific Institute of Culinary Arts",
+  "website": "http://www.picachef.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03473",
+  "name": "Academy of Learning College - Surrey",
+  "website": "https://www.bcaol.com",
+  "systems": [
+   "MySIS"
+  ],
+  "competitors": [
+   "MySIS"
+  ],
+  "evidence": [
+   [
+    "mybcaol.com/apply/",
+    [
+     "MySIS"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03162",
+  "name": "CDI College of Business, Technology & Health Care",
+  "website": "http://www.cdicollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03556",
+  "name": "Hitek Computer School",
+  "website": "http://www.hitekschool.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03588",
+  "name": "Madlab School of Fitness",
+  "website": "http://www.madlab.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03581",
+  "name": "VCAD",
+  "website": "http://www.vcad.ca",
+  "systems": [
+   "HubSpot"
+  ],
+  "competitors": [
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "my.vcad.ca/",
+    [
+     "HubSpot"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03498",
+  "name": "Westminster College",
+  "website": "http://www.westminstercollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03843",
+  "name": "ILAC International College",
+  "website": "http://www.ilacinternationalcollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03858",
+  "name": "Canada Aviation Academy",
+  "website": "https://www.flycaa.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03876",
+  "name": "Columbia Paramedic Academy",
+  "website": "https://columbiaparamedic.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03898",
+  "name": "Tamwood Careers",
+  "website": "http://www.tamwoodcareers.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03954",
+  "name": "GEOS Languages Plus",
+  "website": "http://www.geosvictoria.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03958",
+  "name": "EF International Language Campus",
+  "website": "http://www.ef.com",
+  "systems": [
+   "Salesforce"
+  ],
+  "competitors": [
+   "Salesforce"
+  ],
+  "evidence": [
+   [
+    "lms.ef.com/",
+    [
+     "Salesforce"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03960",
+  "name": "Tamwood Language Centres",
+  "website": "http://www.tamwood.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "learn.tamwood.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03984",
+  "name": "Cloud Nine College",
+  "website": "http://www.cloudninecollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03993",
+  "name": "International Language Academy of Canada (ILAC)",
+  "website": "http://www.ilac.com",
+  "systems": [
+   "MS Dynamics",
+   "Moodle (LMS)"
+  ],
+  "competitors": [
+   "MS Dynamics"
+  ],
+  "evidence": [
+   [
+    "sis.ilac.com/",
+    [
+     "MS Dynamics"
+    ]
+   ],
+   [
+    "lms.ilac.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04243",
+  "name": "Davis Academy",
+  "website": "https://eduglobalcollege.com/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00745",
+  "name": "Automotive Training Centre",
+  "website": "http://www.autotrainingcentre.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00209",
+  "name": "West Coast College of Health Care",
+  "website": "http://www.westcoastcollege.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04475",
+  "name": "Vancouver Aviation College",
+  "website": "https://www.vancouveraviationcollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-01524",
+  "name": "Canadian Sports Business Academy",
+  "website": "http://www.canada-sports.net/en/index.html",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03289",
+  "name": "Skyquest Aviation Ltd.",
+  "website": "http://www.skyquest.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04230",
+  "name": "Eureka College of Canada",
+  "website": "",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03968",
+  "name": "Inlingua Victoria College of Languages",
+  "website": "http://www.inlinguavictoria.com",
+  "systems": [
+   "HubSpot"
+  ],
+  "competitors": [
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "my.inlinguavictoria.com/",
+    [
+     "HubSpot"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04471",
+  "name": "Canada Education Technology College",
+  "website": "http://www.cetc-edu.com/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04489",
+  "name": "Beauty College of Canada",
+  "website": "",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00201",
+  "name": "Academy of Learning College - Vancouver - Broadway",
+  "website": "http://www.academyoflearning.com",
+  "systems": [
+   "CampusLogin"
+  ],
+  "competitors": [
+   "CampusLogin"
+  ],
+  "evidence": [
+   [
+    "my.academyoflearning.com/",
+    [
+     "CampusLogin"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00202",
+  "name": "Academy of Learning College - Victoria",
+  "website": "http://www.academyoflearning.com",
+  "systems": [
+   "CampusLogin"
+  ],
+  "competitors": [
+   "CampusLogin"
+  ],
+  "evidence": [
+   [
+    "my.academyoflearning.com/",
+    [
+     "CampusLogin"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-01763",
+  "name": "BC Helicopters Ltd.",
+  "website": "http://www.bchelicopters.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03574",
+  "name": "Neha Hair Dressing School",
+  "website": "http://www.nehabeautysalon.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03763",
+  "name": "InFocus Film School Inc.",
+  "website": "http://www.infocusfilmschool.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03792",
+  "name": "Western British Columbia Polytechnic College",
+  "website": "https://www.wbcpcollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04438",
+  "name": "Institute of Holistic Sexology",
+  "website": "http://www.authentictantra.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04216",
+  "name": "Jura Institute of Technology (JIT)",
+  "website": "https://www.jurainstitute.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04643",
+  "name": "Swenam College",
+  "website": "http://www.swenamcollege.ca/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00340",
+  "name": "Focus College",
+  "website": "http://www.focuscollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00193",
+  "name": "Discovery Community College",
+  "website": "http://www.discoverycommunitycollege.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.discoverycommunitycollege.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-00545",
+  "name": "Vancouver Art Therapy Institute",
+  "website": "http://www.vati.bc.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00659",
+  "name": "Blanche Macdonald Centre",
+  "website": "http://www.blanchemacdonald.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00638",
+  "name": "Kosmetae Academy",
+  "website": "http://www.kosmetae.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-00724",
+  "name": "Southern Interior Flight Centre",
+  "website": "http://www.flysifc.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.flysifc.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-01529",
+  "name": "Orca Institute",
+  "website": "https://www.hypnotherapytraining.net/",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "lms.hypnotherapytraining.net/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-02275",
+  "name": "Ashton College",
+  "website": "http://www.ashtoncollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-02684",
+  "name": "Central College",
+  "website": "http://www.centralcollegebc.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.centralcollegebc.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-01682",
+  "name": "Cambridge College",
+  "website": "https://cambridgecollegebc.com",
+  "systems": [
+   "MySIS"
+  ],
+  "competitors": [
+   "MySIS"
+  ],
+  "evidence": [
+   [
+    "www.mycctbc.com/login/",
+    [
+     "MySIS"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03036",
+  "name": "Greystone College of Business and Technology",
+  "website": "https://www.ilsc.com/greystone-college/canada/vancouver",
+  "systems": [
+   "HubSpot",
+   "Moodle (LMS)"
+  ],
+  "competitors": [
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "HubSpot"
+    ]
+   ],
+   [
+    "www.ilsc.com/greystone-college/canada/admissions",
+    [
+     "HubSpot",
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03154",
+  "name": "Principal Air",
+  "website": "http://www.principalair.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03167",
+  "name": "Canscribe Career College",
+  "website": "http://www.canscribe.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03387",
+  "name": "IH Career College",
+  "website": "https://www.ihcareercollege.com",
+  "systems": [
+   "HubSpot",
+   "MySIS"
+  ],
+  "competitors": [
+   "HubSpot",
+   "MySIS"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "HubSpot"
+    ]
+   ],
+   [
+    "cc.myihv.com/apply/",
+    [
+     "MySIS"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03467",
+  "name": "O'Brien Training",
+  "website": "http://obrientraining.com/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03515",
+  "name": "AET Paramedic Academy",
+  "website": "http://www.aetparamedic.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03563",
+  "name": "Mirage Spa Education Inc.",
+  "website": "http://www.miragespa.ca",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "learn.miragespa.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-03936",
+  "name": "Kaplan International Languages",
+  "website": "http://www.kaplaninternational.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03906",
+  "name": "CodeCore College",
+  "website": "http://www.codecore.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03952",
+  "name": "Can Quest International College Inc.",
+  "website": "http://www.canquestacademy.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03999",
+  "name": "Montair",
+  "website": "http://www.montair.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04191",
+  "name": "Vancouver Island College",
+  "website": "https://cviccollege.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.cviccollege.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04003",
+  "name": "On The Mic Training",
+  "website": "https://www.onthemictraining.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04224",
+  "name": "Sunny International College",
+  "website": "https://www.canadasic.com",
+  "systems": [
+   "Salesforce"
+  ],
+  "competitors": [
+   "Salesforce"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Salesforce"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04220",
+  "name": "RPI College",
+  "website": "https://rpicollege.ca/en/home",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.rpicollege.ca/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04275",
+  "name": "The Cut Fashion Design Academy",
+  "website": "https://www.thecutfashionacademy.com",
+  "systems": [
+   "Classe365"
+  ],
+  "competitors": [
+   "Classe365"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Classe365"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04276",
+  "name": "Vancouver Premier College of Business and Management Ltd",
+  "website": "http://www.vpcollege.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.vpcollege.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04315",
+  "name": "Royal Byng College",
+  "website": "https://royalbyng.com",
+  "systems": [
+   "Moodle (LMS)"
+  ],
+  "competitors": [],
+  "evidence": [
+   [
+    "moodle.royalbyng.com/",
+    [
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04310",
+  "name": "Beautywave School and Supply Inc.",
+  "website": "http://www.mybeautywave.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04356",
+  "name": "Glenn College",
+  "website": "http://www.gcib.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04375",
+  "name": "CMA College",
+  "website": "",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04528",
+  "name": "Vancoderm Academy",
+  "website": "https://www.vancodermacademy.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04423",
+  "name": "Story Institute",
+  "website": "https://storyinstitute.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04652",
+  "name": "Fine Vintage Ltd.",
+  "website": "https://www.finevintageltd.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04675",
+  "name": "Ashford Career College",
+  "website": "https://www.bcmedicalspa.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04700",
+  "name": "Tianen College",
+  "website": "https://tianencollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04735",
+  "name": "Ritz Training College",
+  "website": "https://ritzcollege.ca/",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04217",
+  "name": "Maryland College Inc",
+  "website": "https://www.marylandcollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04231",
+  "name": "Walker Crane Group Ltd.",
+  "website": "",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-01776",
+  "name": "M.C. College",
+  "website": "http://www.mccollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03550",
+  "name": "Seabird College",
+  "website": "https://www.seabirdcollege.ca",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-03432",
+  "name": "International Flight Centre Inc.",
+  "website": "http://www.intlflightcentre.com",
+  "systems": [],
+  "competitors": [],
+  "evidence": []
+ },
+ {
+  "id": "ID-04210",
+  "name": "Saint Community College Ltd.",
+  "website": "https://www.saintcollege.ca",
+  "systems": [
+   "HubSpot",
+   "Moodle (LMS)"
+  ],
+  "competitors": [
+   "HubSpot"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "HubSpot",
+     "Moodle (LMS)"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "ID-04119",
+  "name": "Canadian College of Technology and Business",
+  "website": "https://www.CanadianCTB.ca",
+  "systems": [
+   "Salesforce"
+  ],
+  "competitors": [
+   "Salesforce"
+  ],
+  "evidence": [
+   [
+    "homepage",
+    [
+     "Salesforce"
+    ]
+   ]
+  ]
+ }
+]

@@ -1,0 +1,73 @@
+{
+  "name": "LearnLynk - Personalize Outreach (Claude)",
+  "nodes": [
+    {
+      "id": "trig",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [0, 0],
+      "parameters": {}
+    },
+    {
+      "id": "load",
+      "name": "Load Schools (replace with your source)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [220, 0],
+      "parameters": {
+        "jsCode": "// Replace this node with: Google Sheets (read), CSV upload, or HTTP.\n// Each item must expose these fields. Two examples below:\nreturn [\n  { json: { school: 'Insignia College', city: 'Surrey', cert_type: 'Designated', flagship_program: 'Aviation Diploma', flagship_tuition: '24000', program_count: 15, cert_expiry: 'March 31, 2027', segment: 'competitor', competitor: 'AmpEducator', email: 'addmissions@insigniacollege.com' } },\n  { json: { school: 'Pacific Design Academy', city: 'Victoria', cert_type: 'Designated', flagship_program: 'Fashion Design', flagship_tuition: '18000', program_count: 19, cert_expiry: 'July 31, 2026', segment: 'greenfield', competitor: '', email: 'khilali@pdaeducation.com' } }\n];"
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Personalize (Claude)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [460, 0],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "x-api-key", "value": "={{ $env.ANTHROPIC_API_KEY }}" },
+            { "name": "anthropic-version", "value": "2023-06-01" },
+            { "name": "content-type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: 'claude-haiku-4-5-20251001', max_tokens: 400, system: \"You write cold-outreach openers for LearnLynk, a Canadian admissions+enrolment-contract+payments+PTIRU-compliance platform for BC private career colleges. Founder-to-owner voice, plain and specific, no hype, no exclamation marks. Return STRICT JSON: email_subject (<=5 words, lowercase), email_opener (2 short sentences, <55 words, use the real program/tuition/tech-stack data), linkedin_note (<=300 chars). Never invent facts; never assert an inferred thing as certain.\", messages: [ { role: 'user', content: 'SCHOOL: ' + $json.school + ' (' + $json.city + ', BC), ' + $json.cert_type + ' PTIRU. Flagship: ' + ($json.flagship_program||'unknown') + ' at $' + ($json.flagship_tuition||'?') + '. ' + $json.program_count + ' programs. Cert renews ' + ($json.cert_expiry||'unknown') + '. Segment: ' + $json.segment + ' ' + ($json.competitor? '('+$json.competitor+')':'') + '. If competitor: name it and cite a concrete gap (no PTIRU contracts, no refund schedule, no AI). If greenfield: generalize, do not assert spreadsheets as fact. Write the JSON.' } ] }) }}"
+      }
+    },
+    {
+      "id": "build",
+      "name": "Build lemlist row",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [700, 0],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            { "id": "a1", "name": "email", "value": "={{ $('Load Schools (replace with your source)').item.json.email }}", "type": "string" },
+            { "id": "a2", "name": "school", "value": "={{ $('Load Schools (replace with your source)').item.json.school }}", "type": "string" },
+            { "id": "a3", "name": "email_subject", "value": "={{ JSON.parse($json.content[0].text).email_subject }}", "type": "string" },
+            { "id": "a4", "name": "email_opener", "value": "={{ JSON.parse($json.content[0].text).email_opener }}", "type": "string" },
+            { "id": "a5", "name": "linkedin_note", "value": "={{ JSON.parse($json.content[0].text).linkedin_note }}", "type": "string" }
+          ]
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": { "main": [[{ "node": "Load Schools (replace with your source)", "type": "main", "index": 0 }]] },
+    "Load Schools (replace with your source)": { "main": [[{ "node": "Personalize (Claude)", "type": "main", "index": 0 }]] },
+    "Personalize (Claude)": { "main": [[{ "node": "Build lemlist row", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

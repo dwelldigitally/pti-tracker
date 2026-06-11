@@ -1,0 +1,4340 @@
+{
+  "enforcementFeed": [
+    {
+      "institutionNum": "ID-04638",
+      "institutionName": "North South College of Business and Technology Inc.",
+      "date": "October 18, 2024",
+      "enforcement": "Cancellation"
+    },
+    {
+      "institutionNum": "ID-03967",
+      "institutionName": "Sterling College",
+      "date": "January 21, 2025",
+      "enforcement": "Cancellation"
+    },
+    {
+      "institutionNum": "ID-03967",
+      "institutionName": "Sterling College",
+      "date": "December 02, 2024",
+      "enforcement": "Suspension"
+    },
+    {
+      "institutionNum": "ID-03967",
+      "institutionName": "Sterling College",
+      "date": "October 29, 2024",
+      "enforcement": "Suspension"
+    },
+    {
+      "institutionNum": "ID-00304",
+      "institutionName": "Canadian Tourism College",
+      "date": "February 10, 2025",
+      "enforcement": "Cancellation"
+    },
+    {
+      "institutionNum": "ID-00304",
+      "institutionName": "Canadian Tourism College",
+      "date": "December 11, 2024",
+      "enforcement": "Suspension"
+    },
+    {
+      "institutionNum": "ID-00304",
+      "institutionName": "Canadian Tourism College",
+      "date": "November 06, 2024",
+      "enforcement": "Suspension"
+    },
+    {
+      "institutionNum": "ID-04538",
+      "institutionName": "Crescent Bay College Inc.",
+      "date": "September 04, 2024",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-04225",
+      "institutionName": "Canada College of Arts & Business",
+      "date": "March 18, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-00221",
+      "institutionName": "Excel Career College",
+      "date": "January 10, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-04693",
+      "institutionName": "Vancouver Churchill College",
+      "date": "July 17, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-04693",
+      "institutionName": "Vancouver Churchill College",
+      "date": "July 17, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-04693",
+      "institutionName": "Vancouver Churchill College",
+      "date": "July 17, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-04693",
+      "institutionName": "Vancouver Churchill College",
+      "date": "July 17, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-02894",
+      "institutionName": "Arbutus College of Communication Arts, Business & Technology",
+      "date": "July 09, 2024",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-03972",
+      "institutionName": "Language Studies International",
+      "date": "January 29, 2026",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-04255",
+      "institutionName": "DEA Canadian College",
+      "date": "December 16, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-04464",
+      "institutionName": "Eclipse College",
+      "date": "March 12, 2026",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-04470",
+      "institutionName": "Guildford College",
+      "date": "February 05, 2026",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-04470",
+      "institutionName": "Guildford College",
+      "date": "February 05, 2026",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-04470",
+      "institutionName": "Guildford College",
+      "date": "February 05, 2026",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-04470",
+      "institutionName": "Guildford College",
+      "date": "February 05, 2026",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-00283",
+      "institutionName": "Dominion Herbal College",
+      "date": "July 16, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-00283",
+      "institutionName": "Dominion Herbal College",
+      "date": "July 16, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-00728",
+      "institutionName": "Canadian Flight Centre",
+      "date": "March 02, 2026",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03126",
+      "institutionName": "Capital College",
+      "date": "October 30, 2024",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-01606",
+      "institutionName": "Universal Learning Institute",
+      "date": "July 04, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-02677",
+      "institutionName": "Dorset College",
+      "date": "December 08, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-02974",
+      "institutionName": "Taylor Pro Training",
+      "date": "June 11, 2024",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-03111",
+      "institutionName": "Eton College",
+      "date": "December 15, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-03111",
+      "institutionName": "Eton College",
+      "date": "December 15, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-03111",
+      "institutionName": "Eton College",
+      "date": "December 15, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-03468",
+      "institutionName": "Insignia College",
+      "date": "February 11, 2025",
+      "enforcement": "Suspension"
+    },
+    {
+      "institutionNum": "ID-03500",
+      "institutionName": "Ascentia Career Institute",
+      "date": "May 14, 2026",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03501",
+      "institutionName": "Elevare Career Institute",
+      "date": "March 02, 2026",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03977",
+      "institutionName": "Vancouver International College",
+      "date": "July 26, 2024",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-04200",
+      "institutionName": "Ameridian Pacific College",
+      "date": "January 21, 2026",
+      "enforcement": "Cancellation"
+    },
+    {
+      "institutionNum": "ID-04600",
+      "institutionName": "Metro Vancouver Community College",
+      "date": "February 02, 2026",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03162",
+      "institutionName": "CDI College of Business, Technology & Health Care",
+      "date": "July 12, 2024",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03162",
+      "institutionName": "CDI College of Business, Technology & Health Care",
+      "date": "July 12, 2024",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-03162",
+      "institutionName": "CDI College of Business, Technology & Health Care",
+      "date": "July 12, 2024",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03162",
+      "institutionName": "CDI College of Business, Technology & Health Care",
+      "date": "July 12, 2024",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03162",
+      "institutionName": "CDI College of Business, Technology & Health Care",
+      "date": "July 12, 2024",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03162",
+      "institutionName": "CDI College of Business, Technology & Health Care",
+      "date": "July 12, 2024",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03498",
+      "institutionName": "Westminster College",
+      "date": "November 06, 2024",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-03581",
+      "institutionName": "VCAD",
+      "date": "August 08, 2024",
+      "enforcement": "Suspension"
+    },
+    {
+      "institutionNum": "ID-03858",
+      "institutionName": "Canada Aviation Academy",
+      "date": "January 21, 2026",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-03858",
+      "institutionName": "Canada Aviation Academy",
+      "date": "November 17, 2025",
+      "enforcement": "Refund Order"
+    },
+    {
+      "institutionNum": "ID-03954",
+      "institutionName": "GEOS Languages Plus",
+      "date": "December 05, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-03954",
+      "institutionName": "GEOS Languages Plus",
+      "date": "December 05, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03954",
+      "institutionName": "GEOS Languages Plus",
+      "date": "December 05, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03954",
+      "institutionName": "GEOS Languages Plus",
+      "date": "December 05, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03954",
+      "institutionName": "GEOS Languages Plus",
+      "date": "December 05, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03984",
+      "institutionName": "Cloud Nine College",
+      "date": "July 12, 2024",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-04243",
+      "institutionName": "Davis Academy",
+      "date": "December 01, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-03792",
+      "institutionName": "Western British Columbia Polytechnic College",
+      "date": "March 18, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-03792",
+      "institutionName": "Western British Columbia Polytechnic College",
+      "date": "March 18, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-00638",
+      "institutionName": "Kosmetae Academy",
+      "date": "November 14, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-02275",
+      "institutionName": "Ashton College",
+      "date": "July 18, 2024",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-04356",
+      "institutionName": "Glenn College",
+      "date": "May 25, 2026",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-04356",
+      "institutionName": "Glenn College",
+      "date": "May 25, 2026",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-04356",
+      "institutionName": "Glenn College",
+      "date": "July 30, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-04356",
+      "institutionName": "Glenn College",
+      "date": "July 30, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-04356",
+      "institutionName": "Glenn College",
+      "date": "July 30, 2025",
+      "enforcement": "Compliance Order"
+    },
+    {
+      "institutionNum": "ID-04356",
+      "institutionName": "Glenn College",
+      "date": "July 30, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-04356",
+      "institutionName": "Glenn College",
+      "date": "July 30, 2025",
+      "enforcement": "Administrative Penalty"
+    },
+    {
+      "institutionNum": "ID-04650",
+      "institutionName": "International Gateway Language Academy & College - Kelowna",
+      "date": "May 06, 2026",
+      "enforcement": "Cancellation"
+    },
+    {
+      "institutionNum": "ID-03881",
+      "institutionName": "Pacific Link College",
+      "date": "October 08, 2025",
+      "enforcement": "Cancellation"
+    },
+    {
+      "institutionNum": "ID-03951",
+      "institutionName": "Vancouver Lions Gate College Inc.",
+      "date": "March 18, 2025",
+      "enforcement": "Suspension"
+    }
+  ],
+  "enforcementCount": 69,
+  "progSummaryCount": 395,
+  "progSummary": {
+    "ID-03467": {
+      "approved": 12,
+      "noApproval": 5,
+      "nocs": [
+        "Heavy equipment operators (except crane)",
+        "Motorcycle, all-terrain vehicle and other related mechanics"
+      ]
+    },
+    "ID-04231": {
+      "approved": 5,
+      "noApproval": 0,
+      "nocs": [
+        "Crane operators"
+      ]
+    },
+    "ID-02343": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-00677": {
+      "approved": 7,
+      "noApproval": 2,
+      "nocs": [
+        "Heavy equipment operators (except crane)"
+      ]
+    },
+    "ID-03883": {
+      "approved": 6,
+      "noApproval": 4,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-02056": {
+      "approved": 2,
+      "noApproval": 22,
+      "nocs": [
+        "Professional occupations in advertising, marketing and public relations",
+        "English as a Second Language (ESL) or other second language training",
+        "Estheticians, electrologists and related occupations",
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-02798": {
+      "approved": 3,
+      "noApproval": 6,
+      "nocs": [
+        "Actors and comedians"
+      ]
+    },
+    "ID-04275": {
+      "approved": 23,
+      "noApproval": 53,
+      "nocs": [
+        "Theatre, fashion, exhibit and other creative designers",
+        "Graphic designers and illustrators",
+        "Estheticians, electrologists and related occupations",
+        "Other technical and co-ordinating occupations in motion pictures, broadcasting and the performing arts",
+        "Graphic arts technicians",
+        "Professional occupations in advertising, marketing and public relations",
+        "Receptionists",
+        "Interior designers and interior decorators",
+        "Tailors, dressmakers, furriers and milliners"
+      ]
+    },
+    "ID-03232": {
+      "approved": 3,
+      "noApproval": 15,
+      "nocs": [
+        "Chefs"
+      ]
+    },
+    "ID-04560": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Crane operators"
+      ]
+    },
+    "ID-03723": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Program leaders and instructors in recreation, sport and fitness"
+      ]
+    },
+    "ID-02951": {
+      "approved": 23,
+      "noApproval": 1,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Actors and comedians",
+        "Architectural technologists and technicians",
+        "Audio and video recording technicians",
+        "Accounting technicians and bookkeepers",
+        "Interior designers and interior decorators",
+        "Conference and event planners",
+        "Graphic arts technicians",
+        "Computer network technicians",
+        "Producers, directors, choreographers and related occupations",
+        "Photographers",
+        "Animal health technologists and veterinary technicians"
+      ]
+    },
+    "ID-01349": {
+      "approved": 10,
+      "noApproval": 28,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Actors and comedians",
+        "Photographers",
+        "Announcers and other broadcasters",
+        "Graphic arts technicians",
+        "Web designers and developers",
+        "Painters, sculptors and other visual artists",
+        "No NOC applicable"
+      ]
+    },
+    "ID-03642": {
+      "approved": 14,
+      "noApproval": 12,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Athletes",
+        "Graphic arts technicians",
+        "Producers, directors, choreographers and related occupations",
+        "Authors and writers"
+      ]
+    },
+    "ID-03763": {
+      "approved": 13,
+      "noApproval": 5,
+      "nocs": [
+        "Graphic arts technicians",
+        "Actors and comedians",
+        "Producers, directors, choreographers and related occupations",
+        "Audio and video recording technicians",
+        "Other technical and co-ordinating occupations in motion pictures, broadcasting and the performing arts",
+        "Computer programmers and interactive media developers",
+        "Graphic designers and illustrators",
+        "Support occupations in motion pictures, broadcasting, photography and the performing arts",
+        "Construction trades helpers and labourers",
+        "Authors and writers"
+      ]
+    },
+    "ID-00027": {
+      "approved": 29,
+      "noApproval": 101,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Actors and comedians",
+        "Audio and video recording technicians",
+        "Computer programmers and interactive media developers",
+        "English as a Second Language (ESL) or other second language training",
+        "Producers, directors, choreographers and related occupations",
+        "Support occupations in motion pictures, broadcasting, photography and the performing arts",
+        "Authors and writers",
+        "Graphic arts technicians",
+        "Estheticians, electrologists and related occupations",
+        "Other technical and co-ordinating occupations in motion pictures, broadcasting and the performing arts"
+      ]
+    },
+    "ID-00702": {
+      "approved": 9,
+      "noApproval": 10,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Actors and comedians",
+        "Web designers and developers",
+        "Architectural technologists and technicians",
+        "Professional occupations in advertising, marketing and public relations",
+        "Theatre, fashion, exhibit and other creative designers",
+        "Interior designers and interior decorators",
+        "Artisans and craftspersons",
+        "Other technical and co-ordinating occupations in motion pictures, broadcasting and the performing arts",
+        "Photographers"
+      ]
+    },
+    "ID-03774": {
+      "approved": 4,
+      "noApproval": 0,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Graphic arts technicians"
+      ]
+    },
+    "ID-03397": {
+      "approved": 11,
+      "noApproval": 0,
+      "nocs": [
+        "Graphic arts technicians",
+        "Graphic designers and illustrators"
+      ]
+    },
+    "ID-02572": {
+      "approved": 20,
+      "noApproval": 148,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Accounting technicians and bookkeepers",
+        "Accounting and related clerks",
+        "Professional occupations in advertising, marketing and public relations",
+        "Architectural technologists and technicians",
+        "Computer programmers and interactive media developers",
+        "Recreation, sports and fitness program and service directors",
+        "Information systems analysts and consultants",
+        "Other technical and co-ordinating occupations in motion pictures, broadcasting and the performing arts",
+        "Food counter attendants, kitchen helpers and related support occupations",
+        "Database analysts and data administrators",
+        "Supervisors, general office and administrative support workers"
+      ]
+    },
+    "ID-00045": {
+      "approved": 72,
+      "noApproval": 11,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Accounting technicians and bookkeepers",
+        "Conference and event planners",
+        "Bakers",
+        "Cooks",
+        "Restaurant and food service managers",
+        "Architectural technologists and technicians",
+        "Database analysts and data administrators",
+        "Chefs",
+        "Web designers and developers",
+        "Photographers",
+        "Advertising, marketing and public relations managers"
+      ]
+    },
+    "ID-03581": {
+      "approved": 11,
+      "noApproval": 0,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Drafting technologists and technicians",
+        "Theatre, fashion, exhibit and other creative designers",
+        "Computer programmers and interactive media developers",
+        "Interior designers and interior decorators"
+      ]
+    },
+    "ID-04373": {
+      "approved": 1,
+      "noApproval": 21,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Estheticians, electrologists and related occupations",
+        "Practitioners of natural healing",
+        "Bakers",
+        "Film and video camera operators"
+      ]
+    },
+    "ID-04168": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Power engineers and power systems operators"
+      ]
+    },
+    "ID-03167": {
+      "approved": 5,
+      "noApproval": 22,
+      "nocs": [
+        "College and other vocational instructors",
+        "User support technicians",
+        "Accounting and related clerks",
+        "Managers in agriculture",
+        "Insulators",
+        "Health information management occupations",
+        "Data entry clerks",
+        "Receptionists",
+        "Other assisting occupations in support of health services",
+        "Court reporters, medical transcriptionists and related occupations",
+        "Administrative assistants"
+      ]
+    },
+    "ID-00544": {
+      "approved": 2,
+      "noApproval": 54,
+      "nocs": [
+        "Family, marriage and other related counsellors"
+      ]
+    },
+    "ID-03395": {
+      "approved": 13,
+      "noApproval": 0,
+      "nocs": [
+        "Heavy equipment operators (except crane)"
+      ]
+    },
+    "ID-01763": {
+      "approved": 5,
+      "noApproval": 0,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-00570": {
+      "approved": 32,
+      "noApproval": 12,
+      "nocs": [
+        "Conference and event planners",
+        "Accommodation, travel, tourism and related services supervisors",
+        "English as a Second Language (ESL) or other second language training",
+        "Graphic designers and illustrators",
+        "Retail salespersons",
+        "Information systems analysts and consultants",
+        "Database analysts and data administrators",
+        "Professional occupations in advertising, marketing and public relations",
+        "Supervisors, general office and administrative support workers",
+        "Other assisting occupations in support of health services",
+        "Computer programmers and interactive media developers",
+        "Computer network technicians"
+      ]
+    },
+    "ID-02974": {
+      "approved": 10,
+      "noApproval": 29,
+      "nocs": [
+        "Transport truck drivers",
+        "Social and community service workers",
+        "Architectural technologists and technicians",
+        "Administrative officers",
+        "Construction managers",
+        "Supervisors, supply chain, tracking and scheduling co-ordination occupations",
+        "English as a Second Language (ESL) or other second language training",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Executive housekeepers",
+        "General office support workers",
+        "Food and beverage servers",
+        "Police officers (except commissioned)"
+      ]
+    },
+    "ID-00556": {
+      "approved": 4,
+      "noApproval": 4,
+      "nocs": [
+        "Early childhood educators and assistants",
+        "Elementary school and kindergarten teachers"
+      ]
+    },
+    "ID-03402": {
+      "approved": 7,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-03473": {
+      "approved": 52,
+      "noApproval": 3,
+      "nocs": [
+        "Computer network technicians",
+        "Accounting and related clerks",
+        "Supervisors, finance and insurance office workers",
+        "Social and community service workers",
+        "General office support workers",
+        "Supervisors, general office and administrative support workers",
+        "Administrative officers",
+        "Other customer and information services representatives",
+        "Electronic service technicians (household and business equipment)",
+        "User support technicians",
+        "Conference and event planners",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-00201": {
+      "approved": 51,
+      "noApproval": 5,
+      "nocs": [
+        "Computer network technicians",
+        "Accounting and related clerks",
+        "Supervisors, finance and insurance office workers",
+        "Social and community service workers",
+        "Administrative assistants",
+        "Supervisors, general office and administrative support workers",
+        "Administrative officers",
+        "General office support workers",
+        "Receptionists",
+        "Other customer and information services representatives",
+        "Electronic service technicians (household and business equipment)",
+        "User support technicians"
+      ]
+    },
+    "ID-00202": {
+      "approved": 54,
+      "noApproval": 0,
+      "nocs": [
+        "Computer network technicians",
+        "Accounting and related clerks",
+        "Supervisors, finance and insurance office workers",
+        "Social and community service workers",
+        "Administrative assistants",
+        "Supervisors, general office and administrative support workers",
+        "Administrative officers",
+        "General office support workers",
+        "Other customer and information services representatives",
+        "Electronic service technicians (household and business equipment)",
+        "User support technicians",
+        "Conference and event planners"
+      ]
+    },
+    "ID-03381": {
+      "approved": 2,
+      "noApproval": 6,
+      "nocs": [
+        "Audio and video recording technicians",
+        "Computer programmers and interactive media developers"
+      ]
+    },
+    "ID-00595": {
+      "approved": 1,
+      "noApproval": 7,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Early childhood educators and assistants",
+        "Dancers",
+        "Translators, terminologists and interpreters"
+      ]
+    },
+    "ID-00590": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": []
+    },
+    "ID-00597": {
+      "approved": 15,
+      "noApproval": 5,
+      "nocs": [
+        "Tour and travel guides",
+        "Social and community service workers",
+        "Nurse aides, orderlies and patient service associates",
+        "Early childhood educators and assistants",
+        "Natural and applied science policy researchers, consultants and program officers",
+        "Computer network technicians",
+        "Theatre, fashion, exhibit and other creative designers",
+        "Supervisors, general office and administrative support workers"
+      ]
+    },
+    "ID-02894": {
+      "approved": 18,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Supervisors, general office and administrative support workers",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Medical administrative assistants",
+        "Supervisors, supply chain, tracking and scheduling co-ordination occupations",
+        "Correspondence, publication and regulatory clerks",
+        "Retail and wholesale buyers"
+      ]
+    },
+    "ID-03387": {
+      "approved": 11,
+      "noApproval": 1,
+      "nocs": [
+        "Other customer and information services representatives",
+        "Supervisors, general office and administrative support workers",
+        "Other instructors",
+        "Accommodation, travel, tourism and related services supervisors"
+      ]
+    },
+    "ID-03758": {
+      "approved": 56,
+      "noApproval": 38,
+      "nocs": [
+        "Accounting and related clerks",
+        "Program leaders and instructors in recreation, sport and fitness",
+        "Nurse aides, orderlies and patient service associates",
+        "Social and community service workers",
+        "Pursers and flight attendants",
+        "Massage therapists",
+        "Supervisors, general office and administrative support workers",
+        "General office support workers",
+        "Sales and account representatives - wholesale trade (non-technical)",
+        "English as a Second Language (ESL) or other second language training",
+        "Electrical and electronics engineering technologists and technicians",
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03881": {
+      "approved": 20,
+      "noApproval": 6,
+      "nocs": [
+        "Accommodation, travel, tourism and related services supervisors",
+        "Other administrative services managers",
+        "General office support workers",
+        "Home child care providers",
+        "Food and beverage servers",
+        "Other performers, n.e.c.",
+        "Professional occupations in advertising, marketing and public relations",
+        "Computer programmers and interactive media developers",
+        "Food service supervisors",
+        "Medical administrative assistants",
+        "Information systems analysts and consultants",
+        "Shippers and receivers"
+      ]
+    },
+    "ID-04172": {
+      "approved": 7,
+      "noApproval": 15,
+      "nocs": [
+        "Supervisors, general office and administrative support workers",
+        "English as a Second Language (ESL) or other second language training",
+        "Public works and maintenance labourers",
+        "Administrative officers",
+        "Early childhood educators and assistants",
+        "Restaurant and food service managers",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Retail salespersons",
+        "College and other vocational instructors"
+      ]
+    },
+    "ID-03624": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-04003": {
+      "approved": 1,
+      "noApproval": 35,
+      "nocs": [
+        "Actors and comedians"
+      ]
+    },
+    "ID-03066": {
+      "approved": 8,
+      "noApproval": 2,
+      "nocs": [
+        "Accounting and related clerks",
+        "Accounting technicians and bookkeepers",
+        "Supervisors, general office and administrative support workers",
+        "English as a Second Language (ESL) or other second language training",
+        "Hotel front desk clerks",
+        "Accommodation, travel, tourism and related services supervisors"
+      ]
+    },
+    "ID-04469": {
+      "approved": 2,
+      "noApproval": 1,
+      "nocs": [
+        "Supervisors, finance and insurance office workers",
+        "English as a Second Language (ESL) or other second language training",
+        "Accommodation, travel, tourism and related services supervisors"
+      ]
+    },
+    "ID-04071": {
+      "approved": 21,
+      "noApproval": 1,
+      "nocs": [
+        "Accounting technicians and bookkeepers",
+        "Social and community service workers",
+        "Database analysts and data administrators",
+        "Supervisors, general office and administrative support workers",
+        "Professional occupations in advertising, marketing and public relations",
+        "Human resources professionals",
+        "Information systems analysts and consultants",
+        "Elementary and secondary school teacher assistants",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Computer network technicians",
+        "User support technicians",
+        "Medical administrative assistants"
+      ]
+    },
+    "ID-01606": {
+      "approved": 24,
+      "noApproval": 9,
+      "nocs": [
+        "Accounting and related clerks",
+        "Accounting technicians and bookkeepers",
+        "Supervisors, general office and administrative support workers",
+        "Home child care providers",
+        "General office support workers",
+        "English as a Second Language (ESL) or other second language training",
+        "Advertising, marketing and public relations managers",
+        "Sales and account representatives - wholesale trade (non-technical)",
+        "Nurse aides, orderlies and patient service associates",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Business development officers and marketing researchers and consultants",
+        "Medical administrative assistants"
+      ]
+    },
+    "ID-03641": {
+      "approved": 22,
+      "noApproval": 6,
+      "nocs": [
+        "Accounting and related clerks",
+        "Social and community service workers",
+        "Customer services representatives - financial institutions",
+        "Accounting technicians and bookkeepers",
+        "Professional occupations in advertising, marketing and public relations",
+        "Senior managers - financial, communications and other business services",
+        "Nurse aides, orderlies and patient service associates",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Human resources professionals",
+        "Medical administrative assistants",
+        "Computer network technicians",
+        "Administrative officers"
+      ]
+    },
+    "ID-03468": {
+      "approved": 4,
+      "noApproval": 11,
+      "nocs": [
+        "Payroll clerks",
+        "English as a Second Language (ESL) or other second language training",
+        "Air pilots, flight engineers and flying instructors",
+        "Social and community service workers",
+        "Animal health technologists and veterinary technicians"
+      ]
+    },
+    "ID-00165": {
+      "approved": 23,
+      "noApproval": 1,
+      "nocs": [
+        "Accounting and related clerks",
+        "Supervisors, finance and insurance office workers",
+        "General office support workers",
+        "Administrative officers",
+        "Other customer and information services representatives",
+        "English as a Second Language (ESL) or other second language training",
+        "Graphic designers and illustrators",
+        "Supervisors, general office and administrative support workers",
+        "User support technicians",
+        "Professional occupations in advertising, marketing and public relations",
+        "Computer network technicians",
+        "Medical administrative assistants"
+      ]
+    },
+    "ID-00193": {
+      "approved": 36,
+      "noApproval": 12,
+      "nocs": [
+        "Accounting technicians and bookkeepers",
+        "Accounting and related clerks",
+        "Supervisors, general office and administrative support workers",
+        "Administrative officers",
+        "Social and community service workers",
+        "Dental assistants",
+        "Receptionists",
+        "General office support workers",
+        "Security guards and related security service occupations",
+        "Nurse aides, orderlies and patient service associates",
+        "Medical administrative assistants",
+        "Licensed practical nurses"
+      ]
+    },
+    "ID-03602": {
+      "approved": 26,
+      "noApproval": 4,
+      "nocs": [
+        "Payroll clerks",
+        "Administrative assistants",
+        "Graphic designers and illustrators",
+        "Other assisting occupations in support of health services",
+        "Information systems analysts and consultants",
+        "Administrative officers",
+        "Dental assistants",
+        "Social and community service workers",
+        "Database analysts and data administrators",
+        "Receptionists",
+        "Nurse aides, orderlies and patient service associates",
+        "Accommodation, travel, tourism and related services supervisors"
+      ]
+    },
+    "ID-00181": {
+      "approved": 15,
+      "noApproval": 6,
+      "nocs": [
+        "Accounting and related clerks",
+        "Supervisors, supply chain, tracking and scheduling co-ordination occupations",
+        "Supervisors, general office and administrative support workers",
+        "Administrative officers",
+        "Information systems analysts and consultants",
+        "Receptionists",
+        "Medical administrative assistants",
+        "Restaurant and food service managers",
+        "Human resources and recruitment officers",
+        "Paralegal and related occupations",
+        "Animal health technologists and veterinary technicians",
+        "Computer programmers and interactive media developers"
+      ]
+    },
+    "ID-01365": {
+      "approved": 37,
+      "noApproval": 2,
+      "nocs": [
+        "Accounting and related clerks",
+        "Practitioners of natural healing",
+        "Database analysts and data administrators",
+        "Professional occupations in advertising, marketing and public relations",
+        "Supervisors, general office and administrative support workers",
+        "Early childhood educators and assistants",
+        "Elementary and secondary school teacher assistants",
+        "English as a Second Language (ESL) or other second language training",
+        "Nurse aides, orderlies and patient service associates",
+        "Dietitians and nutritionists",
+        "Medical administrative assistants",
+        "Home support workers, housekeepers and related occupations"
+      ]
+    },
+    "ID-02632": {
+      "approved": 47,
+      "noApproval": 4,
+      "nocs": [
+        "Accounting and related clerks",
+        "Architectural technologists and technicians",
+        "Drafting technologists and technicians",
+        "Supervisors, general office and administrative support workers",
+        "Professional occupations in advertising, marketing and public relations",
+        "Advertising, marketing and public relations managers",
+        "Civil engineering technologists and technicians",
+        "Construction managers",
+        "Sales and account representatives - wholesale trade (non-technical)",
+        "Food service supervisors",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Supervisors, supply chain, tracking and scheduling co-ordination occupations"
+      ]
+    },
+    "ID-00208": {
+      "approved": 62,
+      "noApproval": 22,
+      "nocs": [
+        "Accounting and related clerks",
+        "Practitioners of natural healing",
+        "Social and community service workers",
+        "Licensed practical nurses",
+        "Professional occupations in advertising, marketing and public relations",
+        "Supervisors, general office and administrative support workers",
+        "Professional occupations in business management consulting",
+        "User support technicians",
+        "Drafting technologists and technicians",
+        "Electricians (except industrial and power system)",
+        "Computer network technicians",
+        "Database analysts and data administrators"
+      ]
+    },
+    "ID-03162": {
+      "approved": 72,
+      "noApproval": 14,
+      "nocs": [
+        "Accounting and related clerks",
+        "Social and community service workers",
+        "Licensed practical nurses",
+        "Professional occupations in advertising, marketing and public relations",
+        "Supervisors, general office and administrative support workers",
+        "Professional occupations in business management consulting",
+        "Dental assistants",
+        "User support technicians",
+        "Drafting technologists and technicians",
+        "Computer network technicians",
+        "Database analysts and data administrators",
+        "Receptionists"
+      ]
+    },
+    "ID-04225": {
+      "approved": 10,
+      "noApproval": 1,
+      "nocs": [
+        "Accounting and related clerks",
+        "Administrative officers",
+        "Elementary and secondary school teacher assistants",
+        "English as a Second Language (ESL) or other second language training",
+        "Graphic designers and illustrators",
+        "Accommodation, travel, tourism and related services supervisors"
+      ]
+    },
+    "ID-00340": {
+      "approved": 20,
+      "noApproval": 13,
+      "nocs": [
+        "Accounting and related clerks",
+        "Computer network technicians",
+        "Database analysts and data administrators",
+        "Information systems analysts and consultants",
+        "By-law enforcement and other regulatory officers, n.e.c.",
+        "Supervisors, general office and administrative support workers",
+        "Computer engineers (except software engineers and designers)",
+        "Social and community service workers",
+        "Receptionists",
+        "Travel counsellors",
+        "Software engineers and designers",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03664": {
+      "approved": 18,
+      "noApproval": 16,
+      "nocs": [
+        "Accounting and related clerks",
+        "Accounting technicians and bookkeepers",
+        "Supervisors, general office and administrative support workers",
+        "English as a Second Language (ESL) or other second language training",
+        "Drafting technologists and technicians",
+        "Professional occupations in advertising, marketing and public relations",
+        "Pursers and flight attendants",
+        "Graphic designers and illustrators",
+        "Home support workers, housekeepers and related occupations",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Web designers and developers",
+        "Travel counsellors"
+      ]
+    },
+    "ID-02275": {
+      "approved": 11,
+      "noApproval": 112,
+      "nocs": [
+        "Accounting and related clerks",
+        "Other financial officers",
+        "Human resources professionals",
+        "Automotive service technicians, truck and bus mechanics and mechanical repairers",
+        "Computer programmers and interactive media developers",
+        "Bakers",
+        "Construction inspectors",
+        "Banking, insurance and other financial clerks",
+        "Accounting technicians and bookkeepers",
+        "Employment insurance, immigration, border services and revenue officers",
+        "Social policy researchers, consultants and program officers",
+        "Lawyers and Quebec notaries"
+      ]
+    },
+    "ID-03355": {
+      "approved": 3,
+      "noApproval": 10,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-00647": {
+      "approved": 14,
+      "noApproval": 21,
+      "nocs": [
+        "Actors and comedians",
+        "Other technical and co-ordinating occupations in motion pictures, broadcasting and the performing arts",
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-03796": {
+      "approved": 2,
+      "noApproval": 20,
+      "nocs": [
+        "Dancers"
+      ]
+    },
+    "ID-03784": {
+      "approved": 2,
+      "noApproval": 5,
+      "nocs": [
+        "Actors and comedians"
+      ]
+    },
+    "ID-03472": {
+      "approved": 4,
+      "noApproval": 9,
+      "nocs": [
+        "Actors and comedians",
+        "Authors and writers"
+      ]
+    },
+    "ID-03117": {
+      "approved": 6,
+      "noApproval": 6,
+      "nocs": [
+        "Other assisting occupations in support of health services",
+        "Social and community service workers",
+        "English as a Second Language (ESL) or other second language training",
+        "Nurse aides, orderlies and patient service associates",
+        "Home support workers, housekeepers and related occupations"
+      ]
+    },
+    "ID-04198": {
+      "approved": 3,
+      "noApproval": 8,
+      "nocs": [
+        "Practitioners of natural healing",
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-03240": {
+      "approved": 2,
+      "noApproval": 33,
+      "nocs": [
+        "Other personal service occupations",
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-03057": {
+      "approved": 4,
+      "noApproval": 1,
+      "nocs": [
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-02684": {
+      "approved": 13,
+      "noApproval": 3,
+      "nocs": [
+        "Practitioners of natural healing",
+        "English as a Second Language (ESL) or other second language training",
+        "Computer programmers and interactive media developers"
+      ]
+    },
+    "ID-02360": {
+      "approved": 14,
+      "noApproval": 1,
+      "nocs": [
+        "Practitioners of natural healing",
+        "Dietitians and nutritionists"
+      ]
+    },
+    "ID-03445": {
+      "approved": 27,
+      "noApproval": 1,
+      "nocs": [
+        "Practitioners of natural healing",
+        "Dietitians and nutritionists",
+        "Home child care providers",
+        "Managers in horticulture",
+        "Nursery and greenhouse workers"
+      ]
+    },
+    "ID-00285": {
+      "approved": 5,
+      "noApproval": 0,
+      "nocs": [
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-03087": {
+      "approved": 11,
+      "noApproval": 0,
+      "nocs": [
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-03501": {
+      "approved": 2,
+      "noApproval": 3,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Nurse aides, orderlies and patient service associates",
+        "Other assisting occupations in support of health services"
+      ]
+    },
+    "ID-03364": {
+      "approved": 3,
+      "noApproval": 1,
+      "nocs": [
+        "Nurse aides, orderlies and patient service associates"
+      ]
+    },
+    "ID-02852": {
+      "approved": 17,
+      "noApproval": 8,
+      "nocs": [
+        "Social and community service workers",
+        "Receptionists",
+        "General office support workers",
+        "Elementary and secondary school teacher assistants",
+        "Nurse aides, orderlies and patient service associates",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Medical laboratory technicians and pathologists' assistants",
+        "Medical administrative assistants",
+        "Computer network technicians",
+        "Purchasing managers",
+        "Other assisting occupations in support of health services"
+      ]
+    },
+    "ID-03294": {
+      "approved": 15,
+      "noApproval": 0,
+      "nocs": [
+        "Social and community service workers"
+      ]
+    },
+    "ID-04200": {
+      "approved": 4,
+      "noApproval": 0,
+      "nocs": [
+        "Social and community service workers",
+        "Medical administrative assistants"
+      ]
+    },
+    "ID-03498": {
+      "approved": 5,
+      "noApproval": 1,
+      "nocs": [
+        "Social and community service workers",
+        "Supervisors, general office and administrative support workers",
+        "Nurse aides, orderlies and patient service associates"
+      ]
+    },
+    "ID-01422": {
+      "approved": 14,
+      "noApproval": 1,
+      "nocs": [
+        "Social and community service workers",
+        "Home support workers, housekeepers and related occupations",
+        "Practitioners of natural healing",
+        "Dietitians and nutritionists",
+        "Massage therapists"
+      ]
+    },
+    "ID-03111": {
+      "approved": 27,
+      "noApproval": 24,
+      "nocs": [
+        "Social and community service workers",
+        "Air transport ramp attendants",
+        "Computer programmers and interactive media developers",
+        "Information systems analysts and consultants",
+        "Supervisors, finance and insurance office workers",
+        "Accounting technicians and bookkeepers",
+        "Administrative officers",
+        "Accommodation, travel, tourism and related services supervisors",
+        "General office support workers",
+        "Accounting and related clerks",
+        "Computer and information systems managers",
+        "Construction managers"
+      ]
+    },
+    "ID-04210": {
+      "approved": 6,
+      "noApproval": 1,
+      "nocs": [
+        "Social and community service workers",
+        "Payroll clerks",
+        "Early childhood educators and assistants",
+        "Elementary and secondary school teacher assistants",
+        "English as a Second Language (ESL) or other second language training",
+        "Receptionists"
+      ]
+    },
+    "ID-03618": {
+      "approved": 45,
+      "noApproval": 20,
+      "nocs": [
+        "Social and community service workers",
+        "No NOC applicable",
+        "General office support workers",
+        "Supervisors, general office and administrative support workers",
+        "Construction estimators",
+        "Construction managers",
+        "Professional occupations in advertising, marketing and public relations",
+        "Elementary and secondary school teacher assistants",
+        "English as a Second Language (ESL) or other second language training",
+        "Accounting and related clerks",
+        "Nurse aides, orderlies and patient service associates",
+        "Receptionists"
+      ]
+    },
+    "ID-03558": {
+      "approved": 1,
+      "noApproval": 3,
+      "nocs": [
+        "Family, marriage and other related counsellors"
+      ]
+    },
+    "ID-04626": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Administrative officers",
+        "Supervisors, general office and administrative support workers"
+      ]
+    },
+    "ID-03003": {
+      "approved": 3,
+      "noApproval": 18,
+      "nocs": [
+        "General office support workers",
+        "Other business services managers",
+        "Accounting technicians and bookkeepers"
+      ]
+    },
+    "ID-04264": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03147": {
+      "approved": 37,
+      "noApproval": 5,
+      "nocs": [
+        "Licensed practical nurses",
+        "Early childhood educators and assistants",
+        "Professional occupations in advertising, marketing and public relations",
+        "English as a Second Language (ESL) or other second language training",
+        "Cardiology technologists and electrophysiological diagnostic technologists, n.e.c.",
+        "Social and community service workers",
+        "Opticians",
+        "Family, marriage and other related counsellors",
+        "Supervisors, general office and administrative support workers",
+        "Elementary and secondary school teacher assistants",
+        "Other instructors",
+        "Nurse aides, orderlies and patient service associates"
+      ]
+    },
+    "ID-03630": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-03571": {
+      "approved": 23,
+      "noApproval": 4,
+      "nocs": [
+        "Audio and video recording technicians",
+        "Producers, directors, choreographers and related occupations",
+        "Musicians and singers",
+        "Announcers and other broadcasters",
+        "Computer programmers and interactive media developers",
+        "Actors and comedians"
+      ]
+    },
+    "ID-03935": {
+      "approved": 18,
+      "noApproval": 1,
+      "nocs": [
+        "Other customer and information services representatives",
+        "English as a Second Language (ESL) or other second language training",
+        "Restaurant and food service managers",
+        "Accommodation, travel, tourism and related services supervisors"
+      ]
+    },
+    "ID-03876": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Paramedical occupations"
+      ]
+    },
+    "ID-00624": {
+      "approved": 3,
+      "noApproval": 1,
+      "nocs": [
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-04125": {
+      "approved": 3,
+      "noApproval": 3,
+      "nocs": [
+        "College and other vocational instructors",
+        "Other instructors",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03926": {
+      "approved": 4,
+      "noApproval": 0,
+      "nocs": [
+        "Administrative officers"
+      ]
+    },
+    "ID-03151": {
+      "approved": 3,
+      "noApproval": 3,
+      "nocs": [
+        "Family, marriage and other related counsellors"
+      ]
+    },
+    "ID-00912": {
+      "approved": 2,
+      "noApproval": 9,
+      "nocs": [
+        "Musicians and singers"
+      ]
+    },
+    "ID-00456": {
+      "approved": 2,
+      "noApproval": 2,
+      "nocs": [
+        "Accommodation, travel, tourism and related services supervisors",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-04675": {
+      "approved": 12,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-04135": {
+      "approved": 1,
+      "noApproval": 3,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-04528": {
+      "approved": 16,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-00267": {
+      "approved": 13,
+      "noApproval": 6,
+      "nocs": [
+        "Nurse aides, orderlies and patient service associates",
+        "Payroll clerks",
+        "Web designers and developers",
+        "Accounting technicians and bookkeepers",
+        "Supervisors, general office and administrative support workers",
+        "Administrative officers",
+        "English as a Second Language (ESL) or other second language training",
+        "Home child care providers",
+        "Food and beverage servers",
+        "Medical administrative assistants",
+        "Inspectors in public and environmental health and occupational health and safety"
+      ]
+    },
+    "ID-03560": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-04475": {
+      "approved": 4,
+      "noApproval": 2,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03662": {
+      "approved": 19,
+      "noApproval": 22,
+      "nocs": [
+        "Engineer officers, water transport",
+        "Deck officers, water transport",
+        "Water transport deck and engine room crew",
+        "Inspectors in public and environmental health and occupational health and safety",
+        "Industrial and manufacturing engineers",
+        "Nurse aides, orderlies and patient service associates",
+        "Boat and cable ferry operators and related occupations",
+        "Security guards and related security service occupations"
+      ]
+    },
+    "ID-03430": {
+      "approved": 6,
+      "noApproval": 0,
+      "nocs": [
+        "Graphic designers and illustrators"
+      ]
+    },
+    "ID-03187": {
+      "approved": 9,
+      "noApproval": 3,
+      "nocs": [
+        "Program leaders and instructors in recreation, sport and fitness",
+        "Other personal service occupations",
+        "Other technical occupations in therapy and assessment",
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-03101": {
+      "approved": 2,
+      "noApproval": 1,
+      "nocs": [
+        "Food counter attendants, kitchen helpers and related support occupations",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-00304": {
+      "approved": 16,
+      "noApproval": 0,
+      "nocs": [
+        "Outdoor sport and recreational guides",
+        "Conference and event planners",
+        "Pursers and flight attendants",
+        "Accommodation, travel, tourism and related services supervisors",
+        "General office support workers",
+        "Travel counsellors"
+      ]
+    },
+    "ID-03115": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Outdoor sport and recreational guides"
+      ]
+    },
+    "ID-03879": {
+      "approved": 9,
+      "noApproval": 3,
+      "nocs": [
+        "Outdoor sport and recreational guides",
+        "Advertising, marketing and public relations managers",
+        "Retail and wholesale trade managers"
+      ]
+    },
+    "ID-03834": {
+      "approved": 7,
+      "noApproval": 5,
+      "nocs": [
+        "Social and community service workers",
+        "Computer network technicians",
+        "Accounting and related clerks",
+        "General office support workers",
+        "Hotel front desk clerks",
+        "English as a Second Language (ESL) or other second language training",
+        "Elementary and secondary school teacher assistants"
+      ]
+    },
+    "ID-03658": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-01258": {
+      "approved": 4,
+      "noApproval": 7,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-03010": {
+      "approved": 5,
+      "noApproval": 51,
+      "nocs": [
+        "Software engineers and designers",
+        "Supervisors, general office and administrative support workers",
+        "Database analysts and data administrators",
+        "Web designers and developers",
+        "English as a Second Language (ESL) or other second language training",
+        "Medical administrative assistants",
+        "Graphic designers and illustrators"
+      ]
+    },
+    "ID-04534": {
+      "approved": 4,
+      "noApproval": 3,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Administrative officers",
+        "Supervisors, general office and administrative support workers",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Professional occupations in advertising, marketing and public relations"
+      ]
+    },
+    "ID-04269": {
+      "approved": 2,
+      "noApproval": 1,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Supervisors, general office and administrative support workers",
+        "Early childhood educators and assistants"
+      ]
+    },
+    "ID-00745": {
+      "approved": 16,
+      "noApproval": 7,
+      "nocs": [
+        "Automotive service technicians, truck and bus mechanics and mechanical repairers",
+        "Motor vehicle body repairers",
+        "Specialized cleaners",
+        "Storekeepers and partspersons",
+        "Other customer and information services representatives",
+        "Dispatchers",
+        "Retail and wholesale trade managers",
+        "Machinists and machining and tooling inspectors"
+      ]
+    },
+    "ID-00728": {
+      "approved": 6,
+      "noApproval": 0,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors",
+        "Air traffic controllers and related occupations"
+      ]
+    },
+    "ID-00714": {
+      "approved": 5,
+      "noApproval": 2,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-00809": {
+      "approved": 4,
+      "noApproval": 1,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-01332": {
+      "approved": 7,
+      "noApproval": 6,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Licensed practical nurses",
+        "Nurse aides, orderlies and patient service associates",
+        "General office support workers",
+        "Registered nurses and registered psychiatric nurses"
+      ]
+    },
+    "ID-04053": {
+      "approved": 22,
+      "noApproval": 0,
+      "nocs": [
+        "Web designers and developers",
+        "Computer programmers and interactive media developers",
+        "Database analysts and data administrators",
+        "Business development officers and marketing researchers and consultants",
+        "Professional occupations in advertising, marketing and public relations"
+      ]
+    },
+    "ID-03285": {
+      "approved": 4,
+      "noApproval": 0,
+      "nocs": [
+        "Family, marriage and other related counsellors"
+      ]
+    },
+    "ID-04705": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Database analysts and data administrators"
+      ]
+    },
+    "ID-03661": {
+      "approved": 2,
+      "noApproval": 9,
+      "nocs": [
+        "Practitioners of natural healing",
+        "Dietitians and nutritionists",
+        "Medical laboratory technicians and pathologists' assistants"
+      ]
+    },
+    "ID-02149": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Actors and comedians"
+      ]
+    },
+    "ID-04601": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Supervisors, general office and administrative support workers"
+      ]
+    },
+    "ID-03721": {
+      "approved": 3,
+      "noApproval": 8,
+      "nocs": [
+        "Program leaders and instructors in recreation, sport and fitness",
+        "Recreation, sports and fitness policy researchers, consultants and program officers",
+        "Dietitians and nutritionists"
+      ]
+    },
+    "ID-00221": {
+      "approved": 23,
+      "noApproval": 6,
+      "nocs": [
+        "Aquaculture and marine harvest labourers",
+        "Security guards and related security service occupations",
+        "General office support workers",
+        "Information systems analysts and consultants",
+        "Dental assistants",
+        "Professional occupations in advertising, marketing and public relations",
+        "Supervisors, general office and administrative support workers",
+        "Early childhood educators and assistants",
+        "Elementary and secondary school teacher assistants",
+        "English as a Second Language (ESL) or other second language training",
+        "Accounting and related clerks",
+        "Medical administrative assistants"
+      ]
+    },
+    "ID-04220": {
+      "approved": 5,
+      "noApproval": 5,
+      "nocs": [
+        "No NOC applicable",
+        "Social and community service workers",
+        "English as a Second Language (ESL) or other second language training",
+        "Other instructors"
+      ]
+    },
+    "ID-04471": {
+      "approved": 1,
+      "noApproval": 9,
+      "nocs": [
+        "Practitioners of natural healing",
+        "General office support workers",
+        "Estheticians, electrologists and related occupations",
+        "Early childhood educators and assistants",
+        "Instructors of persons with disabilities"
+      ]
+    },
+    "ID-04155": {
+      "approved": 2,
+      "noApproval": 7,
+      "nocs": [
+        "Other professional occupations in therapy and assessment",
+        "Social and community service workers"
+      ]
+    },
+    "ID-00545": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Other professional occupations in therapy and assessment"
+      ]
+    },
+    "ID-01136": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Other professional occupations in therapy and assessment"
+      ]
+    },
+    "ID-03563": {
+      "approved": 6,
+      "noApproval": 1,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-01776": {
+      "approved": 5,
+      "noApproval": 4,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-03862": {
+      "approved": 1,
+      "noApproval": 4,
+      "nocs": [
+        "Musicians and singers"
+      ]
+    },
+    "ID-00776": {
+      "approved": 8,
+      "noApproval": 3,
+      "nocs": [
+        "Construction trades helpers and labourers",
+        "Heavy equipment operators (except crane)",
+        "Crane operators"
+      ]
+    },
+    "ID-04461": {
+      "approved": 1,
+      "noApproval": 30,
+      "nocs": [
+        "Dancers"
+      ]
+    },
+    "ID-03588": {
+      "approved": 6,
+      "noApproval": 1,
+      "nocs": [
+        "Program leaders and instructors in recreation, sport and fitness",
+        "Coaches"
+      ]
+    },
+    "ID-04438": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-01540": {
+      "approved": 6,
+      "noApproval": 2,
+      "nocs": [
+        "Managers in transportation",
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03539": {
+      "approved": 12,
+      "noApproval": 4,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors",
+        "Aircraft instrument, electrical and avionics mechanics, technicians and inspectors",
+        "Dispatchers",
+        "English as a Second Language (ESL) or other second language training",
+        "Pursers and flight attendants"
+      ]
+    },
+    "ID-01564": {
+      "approved": 8,
+      "noApproval": 14,
+      "nocs": [
+        "Bakers",
+        "Cooks",
+        "Chefs",
+        "Restaurant and food service managers",
+        "Food and beverage servers"
+      ]
+    },
+    "ID-04064": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-03497": {
+      "approved": 5,
+      "noApproval": 4,
+      "nocs": [
+        "Hairstylists and barbers",
+        "Social and community service workers",
+        "Other technical and co-ordinating occupations in motion pictures, broadcasting and the performing arts"
+      ]
+    },
+    "ID-01007": {
+      "approved": 6,
+      "noApproval": 6,
+      "nocs": [
+        "Hairstylists and barbers",
+        "Estheticians, electrologists and related occupations",
+        "Other technical and co-ordinating occupations in motion pictures, broadcasting and the performing arts"
+      ]
+    },
+    "ID-01860": {
+      "approved": 4,
+      "noApproval": 0,
+      "nocs": [
+        "Early childhood educators and assistants"
+      ]
+    },
+    "ID-02204": {
+      "approved": 4,
+      "noApproval": 6,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers",
+        "Other personal service occupations"
+      ]
+    },
+    "ID-04452": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-02517": {
+      "approved": 1,
+      "noApproval": 4,
+      "nocs": [
+        "Early childhood educators and assistants",
+        "Medical administrative assistants"
+      ]
+    },
+    "ID-00659": {
+      "approved": 21,
+      "noApproval": 2,
+      "nocs": [
+        "Theatre, fashion, exhibit and other creative designers",
+        "Estheticians, electrologists and related occupations",
+        "Sales and account representatives - wholesale trade (non-technical)",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-03166": {
+      "approved": 4,
+      "noApproval": 1,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03524": {
+      "approved": 1,
+      "noApproval": 7,
+      "nocs": [
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-03388": {
+      "approved": 9,
+      "noApproval": 13,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Supervisors, general office and administrative support workers",
+        "Estheticians, electrologists and related occupations",
+        "Early childhood educators and assistants",
+        "Accommodation, travel, tourism and related services supervisors"
+      ]
+    },
+    "ID-00182": {
+      "approved": 113,
+      "noApproval": 28,
+      "nocs": [
+        "Biologists and related scientists",
+        "Accounting and related clerks",
+        "Supervisors, general office and administrative support workers",
+        "Accounting technicians and bookkeepers",
+        "General office support workers",
+        "Dental assistants",
+        "Social and community service workers",
+        "Drafting technologists and technicians",
+        "Electricians (except industrial and power system)",
+        "Sales and account representatives - wholesale trade (non-technical)",
+        "Carpenters",
+        "Information systems analysts and consultants"
+      ]
+    },
+    "ID-00831": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "Other technical occupations in therapy and assessment",
+        "Other personal service occupations"
+      ]
+    },
+    "ID-04119": {
+      "approved": 34,
+      "noApproval": 11,
+      "nocs": [
+        "Information systems analysts and consultants",
+        "Other administrative services managers",
+        "General office support workers",
+        "Supervisors, general office and administrative support workers",
+        "Administrative officers",
+        "Database analysts and data administrators",
+        "Business development officers and marketing researchers and consultants",
+        "Professional occupations in advertising, marketing and public relations",
+        "Advertising, marketing and public relations managers",
+        "Computer network technicians",
+        "Computer programmers and interactive media developers",
+        "Software engineers and designers"
+      ]
+    },
+    "ID-04262": {
+      "approved": 5,
+      "noApproval": 0,
+      "nocs": [
+        "Accounting technicians and bookkeepers",
+        "Social and community service workers",
+        "English as a Second Language (ESL) or other second language training",
+        "Elementary and secondary school teacher assistants",
+        "Other instructors"
+      ]
+    },
+    "ID-03933": {
+      "approved": 8,
+      "noApproval": 0,
+      "nocs": [
+        "Accounting technicians and bookkeepers",
+        "Corporate sales managers",
+        "Receptionists",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Estheticians, electrologists and related occupations",
+        "Elementary and secondary school teacher assistants"
+      ]
+    },
+    "ID-04470": {
+      "approved": 4,
+      "noApproval": 0,
+      "nocs": [
+        "Accounting technicians and bookkeepers",
+        "Administrative officers",
+        "Medical administrative assistants"
+      ]
+    },
+    "ID-00542": {
+      "approved": 2,
+      "noApproval": 4,
+      "nocs": [
+        "Family, marriage and other related counsellors"
+      ]
+    },
+    "ID-04040": {
+      "approved": 16,
+      "noApproval": 9,
+      "nocs": [
+        "Janitors, caretakers and building superintendents",
+        "Contractors and supervisors, other construction trades, installers, repairers and servicers",
+        "Drafting technologists and technicians",
+        "Construction trades helpers and labourers",
+        "Electronic service technicians (household and business equipment)",
+        "Automotive service technicians, truck and bus mechanics and mechanical repairers",
+        "Electricians (except industrial and power system)",
+        "Refrigeration and air conditioning mechanics",
+        "Residential and commercial installers and servicers",
+        "Industrial instrument technicians and mechanics",
+        "Telecommunications line and cable workers",
+        "Natural and applied science policy researchers, consultants and program officers"
+      ]
+    },
+    "ID-03800": {
+      "approved": 2,
+      "noApproval": 2,
+      "nocs": [
+        "Administrative assistants",
+        "English as a Second Language (ESL) or other second language training",
+        "Travel counsellors"
+      ]
+    },
+    "ID-03555": {
+      "approved": 29,
+      "noApproval": 1,
+      "nocs": [
+        "General office support workers",
+        "Supervisors, general office and administrative support workers",
+        "Computer network technicians",
+        "Web designers and developers",
+        "English as a Second Language (ESL) or other second language training",
+        "Sales and account representatives - wholesale trade (non-technical)",
+        "Managers in health care",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Tour and travel guides",
+        "User support technicians",
+        "Administrative officers",
+        "Supervisors, supply chain, tracking and scheduling co-ordination occupations"
+      ]
+    },
+    "ID-00473": {
+      "approved": 30,
+      "noApproval": 13,
+      "nocs": [
+        "Supervisors, general office and administrative support workers",
+        "General office support workers",
+        "Professional occupations in advertising, marketing and public relations",
+        "English as a Second Language (ESL) or other second language training",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Food and beverage servers",
+        "Professional occupations in business management consulting",
+        "Retail and wholesale trade managers",
+        "Business development officers and marketing researchers and consultants",
+        "College and other vocational instructors"
+      ]
+    },
+    "ID-03550": {
+      "approved": 4,
+      "noApproval": 1,
+      "nocs": [
+        "Supervisors, general office and administrative support workers",
+        "Conservation and fishery officers",
+        "Elementary and secondary school teacher assistants",
+        "Practitioners of natural healing",
+        "Cooks"
+      ]
+    },
+    "ID-03509": {
+      "approved": 6,
+      "noApproval": 1,
+      "nocs": [
+        "Administrative officers",
+        "English as a Second Language (ESL) or other second language training",
+        "Supervisors, supply chain, tracking and scheduling co-ordination occupations"
+      ]
+    },
+    "ID-04582": {
+      "approved": 4,
+      "noApproval": 7,
+      "nocs": [
+        "Administrative assistants",
+        "Supervisors, general office and administrative support workers",
+        "Home child care providers",
+        "Human resources and recruitment officers"
+      ]
+    },
+    "ID-03843": {
+      "approved": 17,
+      "noApproval": 7,
+      "nocs": [
+        "General office support workers",
+        "Accounting and related clerks",
+        "Food and beverage servers",
+        "English as a Second Language (ESL) or other second language training",
+        "Retail salespersons",
+        "Other customer and information services representatives",
+        "Other instructors"
+      ]
+    },
+    "ID-03792": {
+      "approved": 6,
+      "noApproval": 1,
+      "nocs": [
+        "Administrative officers",
+        "English as a Second Language (ESL) or other second language training",
+        "Professional occupations in business management consulting",
+        "Web designers and developers"
+      ]
+    },
+    "ID-02103": {
+      "approved": 3,
+      "noApproval": 3,
+      "nocs": [
+        "Supervisors, general office and administrative support workers",
+        "English as a Second Language (ESL) or other second language training",
+        "General office support workers"
+      ]
+    },
+    "ID-03454": {
+      "approved": 3,
+      "noApproval": 2,
+      "nocs": [
+        "Supervisors, general office and administrative support workers",
+        "Accommodation, travel, tourism and related services supervisors",
+        "English as a Second Language (ESL) or other second language training",
+        "Conference and event planners"
+      ]
+    },
+    "ID-03328": {
+      "approved": 5,
+      "noApproval": 0,
+      "nocs": [
+        "Administrative officers",
+        "Estheticians, electrologists and related occupations",
+        "Medical administrative assistants",
+        "Medical radiation technologists"
+      ]
+    },
+    "ID-03967": {
+      "approved": 14,
+      "noApproval": 0,
+      "nocs": [
+        "Administrative officers",
+        "User support technicians",
+        "Computer network technicians",
+        "Computer programmers and interactive media developers",
+        "Registered nurses and registered psychiatric nurses",
+        "Licensed practical nurses"
+      ]
+    },
+    "ID-04766": {
+      "approved": 6,
+      "noApproval": 3,
+      "nocs": [
+        "Administrative officers",
+        "Information systems analysts and consultants",
+        "Social and community service workers",
+        "Computer network technicians",
+        "Sales and account representatives - wholesale trade (non-technical)"
+      ]
+    },
+    "ID-04137": {
+      "approved": 5,
+      "noApproval": 0,
+      "nocs": [
+        "Administrative officers",
+        "Administrative assistants",
+        "Restaurant and food service managers",
+        "Animal health technologists and veterinary technicians"
+      ]
+    },
+    "ID-04216": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Administrative officers",
+        "Information systems analysts and consultants",
+        "Computer network technicians"
+      ]
+    },
+    "ID-04553": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Administrative officers"
+      ]
+    },
+    "ID-04712": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Accounting and related clerks",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-02566": {
+      "approved": 3,
+      "noApproval": 3,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Recreation, sports and fitness program and service directors"
+      ]
+    },
+    "ID-02677": {
+      "approved": 2,
+      "noApproval": 3,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Accommodation, travel, tourism and related services supervisors"
+      ]
+    },
+    "ID-04657": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Administrative officers"
+      ]
+    },
+    "ID-04650": {
+      "approved": 8,
+      "noApproval": 5,
+      "nocs": [
+        "No NOC applicable",
+        "Hotel front desk clerks",
+        "Web designers and developers",
+        "Advertising, marketing and public relations managers",
+        "Administrative officers",
+        "College and other vocational instructors"
+      ]
+    },
+    "ID-03857": {
+      "approved": 3,
+      "noApproval": 1,
+      "nocs": [
+        "Sales and account representatives - wholesale trade (non-technical)",
+        "Other customer and information services representatives",
+        "English as a Second Language (ESL) or other second language training",
+        "Accommodation, travel, tourism and related services supervisors"
+      ]
+    },
+    "ID-03469": {
+      "approved": 6,
+      "noApproval": 8,
+      "nocs": [
+        "Supervisors, general office and administrative support workers",
+        "General office support workers"
+      ]
+    },
+    "ID-03938": {
+      "approved": 11,
+      "noApproval": 1,
+      "nocs": [
+        "Supervisors, general office and administrative support workers",
+        "Sales and account representatives - wholesale trade (non-technical)",
+        "Administrative officers",
+        "Early childhood educators and assistants",
+        "English as a Second Language (ESL) or other second language training",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Supervisors, supply chain, tracking and scheduling co-ordination occupations",
+        "Other customer and information services representatives"
+      ]
+    },
+    "ID-04276": {
+      "approved": 5,
+      "noApproval": 0,
+      "nocs": [
+        "Supervisors, general office and administrative support workers",
+        "Administrative officers",
+        "Professional occupations in advertising, marketing and public relations"
+      ]
+    },
+    "ID-03981": {
+      "approved": 9,
+      "noApproval": 1,
+      "nocs": [
+        "Administrative officers",
+        "Other customer and information services representatives",
+        "Professional occupations in advertising, marketing and public relations",
+        "Accommodation Service Managers",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-00649": {
+      "approved": 17,
+      "noApproval": 5,
+      "nocs": [
+        "Other technical and co-ordinating occupations in motion pictures, broadcasting and the performing arts",
+        "Estheticians, electrologists and related occupations",
+        "Theatre, fashion, exhibit and other creative designers",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-04243": {
+      "approved": 2,
+      "noApproval": 4,
+      "nocs": [
+        "Administrative officers",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03818": {
+      "approved": 3,
+      "noApproval": 1,
+      "nocs": [
+        "Advertising, marketing and public relations managers",
+        "Supervisors, general office and administrative support workers"
+      ]
+    },
+    "ID-04423": {
+      "approved": 2,
+      "noApproval": 4,
+      "nocs": [
+        "Actors and comedians"
+      ]
+    },
+    "ID-02461": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Registered nurses and registered psychiatric nurses",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03742": {
+      "approved": 4,
+      "noApproval": 9,
+      "nocs": [
+        "Home support workers, housekeepers and related occupations",
+        "English as a Second Language (ESL) or other second language training",
+        "Nurse aides, orderlies and patient service associates"
+      ]
+    },
+    "ID-04643": {
+      "approved": 7,
+      "noApproval": 1,
+      "nocs": [
+        "Payroll clerks",
+        "Construction managers",
+        "Medical administrative assistants",
+        "Social and community service workers",
+        "Early childhood educators and assistants",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03420": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "Pet groomers and animal care workers"
+      ]
+    },
+    "ID-03126": {
+      "approved": 20,
+      "noApproval": 4,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Administrative officers",
+        "Social and community service workers",
+        "Professional occupations in advertising, marketing and public relations",
+        "Computer network technicians",
+        "Early childhood educators and assistants",
+        "Accommodation, travel, tourism and related services supervisors",
+        "General office support workers",
+        "College and other vocational instructors"
+      ]
+    },
+    "ID-03649": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "Cardiology technologists and electrophysiological diagnostic technologists, n.e.c.",
+        "Medical laboratory technicians and pathologists' assistants"
+      ]
+    },
+    "ID-02392": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "Other trades and related occupations, n.e.c."
+      ]
+    },
+    "ID-04288": {
+      "approved": 6,
+      "noApproval": 5,
+      "nocs": [
+        "Social and community service workers",
+        "Elementary and secondary school teacher assistants",
+        "Estheticians, electrologists and related occupations",
+        "Home support workers, housekeepers and related occupations",
+        "Medical administrative assistants",
+        "Program leaders and instructors in recreation, sport and fitness"
+      ]
+    },
+    "ID-04230": {
+      "approved": 4,
+      "noApproval": 1,
+      "nocs": [
+        "Social and community service workers",
+        "English as a Second Language (ESL) or other second language training",
+        "Early childhood educators and assistants",
+        "Medical administrative assistants"
+      ]
+    },
+    "ID-04693": {
+      "approved": 5,
+      "noApproval": 4,
+      "nocs": [
+        "Home child care providers",
+        "Supervisors, general office and administrative support workers",
+        "Early childhood educators and assistants",
+        "English as a Second Language (ESL) or other second language training",
+        "Home support workers, housekeepers and related occupations",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Social and community service workers"
+      ]
+    },
+    "ID-04224": {
+      "approved": 1,
+      "noApproval": 6,
+      "nocs": [
+        "Home child care providers",
+        "English as a Second Language (ESL) or other second language training",
+        "Light duty cleaners"
+      ]
+    },
+    "ID-01973": {
+      "approved": 2,
+      "noApproval": 2,
+      "nocs": [
+        "Carpenters",
+        "Construction trades helpers and labourers"
+      ]
+    },
+    "ID-01529": {
+      "approved": 3,
+      "noApproval": 8,
+      "nocs": [
+        "Family, marriage and other related counsellors",
+        "Practitioners of natural healing",
+        "Social and community service workers"
+      ]
+    },
+    "ID-03789": {
+      "approved": 4,
+      "noApproval": 4,
+      "nocs": [
+        "Social and community service workers",
+        "English as a Second Language (ESL) or other second language training",
+        "Nurse aides, orderlies and patient service associates",
+        "Massage therapists",
+        "Administrative officers"
+      ]
+    },
+    "ID-03856": {
+      "approved": 2,
+      "noApproval": 7,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03036": {
+      "approved": 25,
+      "noApproval": 0,
+      "nocs": [
+        "Supervisors, general office and administrative support workers",
+        "Food and beverage servers",
+        "Database analysts and data administrators",
+        "Professional occupations in advertising, marketing and public relations",
+        "Sales and account representatives - wholesale trade (non-technical)",
+        "Web designers and developers",
+        "Computer programmers and interactive media developers",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Administrative officers",
+        "Translators, terminologists and interpreters"
+      ]
+    },
+    "ID-03760": {
+      "approved": 3,
+      "noApproval": 5,
+      "nocs": [
+        "Administrative assistants",
+        "Administrative officers",
+        "Supervisors, supply chain, tracking and scheduling co-ordination occupations",
+        "Paralegal and related occupations"
+      ]
+    },
+    "ID-01737": {
+      "approved": 4,
+      "noApproval": 0,
+      "nocs": [
+        "Supervisors, general office and administrative support workers",
+        "Social and community service workers",
+        "Supervisors, supply chain, tracking and scheduling co-ordination occupations",
+        "Elementary and secondary school teacher assistants"
+      ]
+    },
+    "ID-00019": {
+      "approved": 3,
+      "noApproval": 10,
+      "nocs": [
+        "Other religious occupations",
+        "Outdoor sport and recreational guides",
+        "Early childhood educators and assistants",
+        "Paramedical occupations"
+      ]
+    },
+    "ID-04587": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "Professional occupations in advertising, marketing and public relations",
+        "Administrative officers",
+        "Accounting and related clerks"
+      ]
+    },
+    "ID-03983": {
+      "approved": 2,
+      "noApproval": 1,
+      "nocs": [
+        "Other instructors",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-04218": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Administrative officers",
+        "Other administrative services managers"
+      ]
+    },
+    "ID-04254": {
+      "approved": 5,
+      "noApproval": 0,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Home support workers, housekeepers and related occupations",
+        "Home child care providers",
+        "Other instructors"
+      ]
+    },
+    "ID-04735": {
+      "approved": 2,
+      "noApproval": 1,
+      "nocs": [
+        "Advertising, marketing and public relations managers",
+        "Accounting technicians and bookkeepers"
+      ]
+    },
+    "ID-03921": {
+      "approved": 8,
+      "noApproval": 3,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors",
+        "Administrative officers",
+        "Web designers and developers",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03403": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Painters, sculptors and other visual artists"
+      ]
+    },
+    "ID-03556": {
+      "approved": 1,
+      "noApproval": 5,
+      "nocs": [
+        "Information systems testing technicians",
+        "Information systems analysts and consultants"
+      ]
+    },
+    "ID-03500": {
+      "approved": 5,
+      "noApproval": 0,
+      "nocs": [
+        "Dental assistants",
+        "Receptionists",
+        "Social and community service workers",
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-03952": {
+      "approved": 1,
+      "noApproval": 3,
+      "nocs": [
+        "Other professional occupations in health diagnosing and treating",
+        "Coaches",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-00283": {
+      "approved": 6,
+      "noApproval": 3,
+      "nocs": [
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-04508": {
+      "approved": 2,
+      "noApproval": 8,
+      "nocs": [
+        "Early childhood educators and assistants"
+      ]
+    },
+    "ID-00735": {
+      "approved": 4,
+      "noApproval": 4,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-04371": {
+      "approved": 1,
+      "noApproval": 4,
+      "nocs": [
+        "Accommodation, travel, tourism and related services supervisors",
+        "Concrete finishers",
+        "Cooks",
+        "Welders and related machine operators"
+      ]
+    },
+    "ID-00638": {
+      "approved": 8,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-04103": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-04176": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Social and community service workers"
+      ]
+    },
+    "ID-00550": {
+      "approved": 3,
+      "noApproval": 11,
+      "nocs": [
+        "Social and community service workers"
+      ]
+    },
+    "ID-03974": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Dancers"
+      ]
+    },
+    "ID-03906": {
+      "approved": 2,
+      "noApproval": 1,
+      "nocs": [
+        "Computer programmers and interactive media developers",
+        "Administrative officers"
+      ]
+    },
+    "ID-02902": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Outdoor sport and recreational guides"
+      ]
+    },
+    "ID-03915": {
+      "approved": 7,
+      "noApproval": 2,
+      "nocs": [
+        "Heavy equipment operators (except crane)"
+      ]
+    },
+    "ID-04515": {
+      "approved": 5,
+      "noApproval": 3,
+      "nocs": [
+        "Crane operators",
+        "Contractors and supervisors, heavy equipment operator crews"
+      ]
+    },
+    "ID-01829": {
+      "approved": 4,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-04476": {
+      "approved": 3,
+      "noApproval": 8,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-04482": {
+      "approved": 3,
+      "noApproval": 3,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03455": {
+      "approved": 5,
+      "noApproval": 8,
+      "nocs": [
+        "Other trades and related occupations, n.e.c.",
+        "Inspectors in public and environmental health and occupational health and safety"
+      ]
+    },
+    "ID-02105": {
+      "approved": 6,
+      "noApproval": 7,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03490": {
+      "approved": 3,
+      "noApproval": 1,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03432": {
+      "approved": 2,
+      "noApproval": 4,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03266": {
+      "approved": 4,
+      "noApproval": 5,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03154": {
+      "approved": 2,
+      "noApproval": 4,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03858": {
+      "approved": 2,
+      "noApproval": 4,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-00731": {
+      "approved": 5,
+      "noApproval": 5,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-00718": {
+      "approved": 5,
+      "noApproval": 4,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-00724": {
+      "approved": 1,
+      "noApproval": 9,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03535": {
+      "approved": 4,
+      "noApproval": 4,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03314": {
+      "approved": 2,
+      "noApproval": 4,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03810": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03999": {
+      "approved": 4,
+      "noApproval": 4,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-04662": {
+      "approved": 3,
+      "noApproval": 5,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-04749": {
+      "approved": 2,
+      "noApproval": 2,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-03289": {
+      "approved": 4,
+      "noApproval": 3,
+      "nocs": [
+        "Air pilots, flight engineers and flying instructors"
+      ]
+    },
+    "ID-04412": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "Other administrative services managers"
+      ]
+    },
+    "ID-03927": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Social and community service workers"
+      ]
+    },
+    "ID-04464": {
+      "approved": 2,
+      "noApproval": 2,
+      "nocs": [
+        "Social and community service workers",
+        "Supervisors, general office and administrative support workers"
+      ]
+    },
+    "ID-04535": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-01682": {
+      "approved": 8,
+      "noApproval": 2,
+      "nocs": [
+        "Accounting and related clerks",
+        "Medical administrative assistants",
+        "Motor vehicle body repairers",
+        "Plumbers",
+        "Refrigeration and air conditioning mechanics",
+        "Carpenters",
+        "Electricians (except industrial and power system)",
+        "Chefs"
+      ]
+    },
+    "ID-04313": {
+      "approved": 4,
+      "noApproval": 1,
+      "nocs": [
+        "Graphic designers and illustrators",
+        "Graphic arts technicians"
+      ]
+    },
+    "ID-02629": {
+      "approved": 4,
+      "noApproval": 2,
+      "nocs": [
+        "Electricians (except industrial and power system)",
+        "Electronic service technicians (household and business equipment)"
+      ]
+    },
+    "ID-04255": {
+      "approved": 7,
+      "noApproval": 16,
+      "nocs": [
+        "Construction managers",
+        "Information systems analysts and consultants",
+        "Receptionists",
+        "Advertising, marketing and public relations managers",
+        "Supervisors, general office and administrative support workers",
+        "Early childhood educators and assistants",
+        "English as a Second Language (ESL) or other second language training",
+        "Home support workers, housekeepers and related occupations",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Accounting and related clerks",
+        "General office support workers",
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-04158": {
+      "approved": 2,
+      "noApproval": 6,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-00989": {
+      "approved": 1,
+      "noApproval": 3,
+      "nocs": [
+        "Massage therapists"
+      ]
+    },
+    "ID-04583": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Home building and renovation managers"
+      ]
+    },
+    "ID-03465": {
+      "approved": 5,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-03576": {
+      "approved": 5,
+      "noApproval": 1,
+      "nocs": [
+        "Hairstylists and barbers",
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-03912": {
+      "approved": 2,
+      "noApproval": 4,
+      "nocs": [
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-03898": {
+      "approved": 33,
+      "noApproval": 0,
+      "nocs": [
+        "Administrative officers",
+        "Professional occupations in advertising, marketing and public relations",
+        "Supervisors, mail and message distribution occupations",
+        "English as a Second Language (ESL) or other second language training",
+        "Food and beverage servers",
+        "Retail salespersons",
+        "Hotel front desk clerks",
+        "Advertising, marketing and public relations managers",
+        "General office support workers",
+        "Web designers and developers",
+        "Other administrative services managers"
+      ]
+    },
+    "ID-03600": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Retail salespersons",
+        "Other trades helpers and labourers"
+      ]
+    },
+    "ID-03977": {
+      "approved": 22,
+      "noApproval": 0,
+      "nocs": [
+        "Other customer and information services representatives",
+        "Professional occupations in advertising, marketing and public relations",
+        "Supervisors, general office and administrative support workers",
+        "Translators, terminologists and interpreters",
+        "College and other vocational instructors"
+      ]
+    },
+    "ID-04124": {
+      "approved": 9,
+      "noApproval": 0,
+      "nocs": [
+        "Information systems analysts and consultants",
+        "Database analysts and data administrators",
+        "Professional occupations in advertising, marketing and public relations",
+        "Web designers and developers"
+      ]
+    },
+    "ID-04667": {
+      "approved": 6,
+      "noApproval": 1,
+      "nocs": [
+        "Information systems analysts and consultants",
+        "Professional occupations in advertising, marketing and public relations",
+        "Database analysts and data administrators"
+      ]
+    },
+    "ID-02018": {
+      "approved": 8,
+      "noApproval": 7,
+      "nocs": [
+        "No NOC applicable",
+        "Early childhood educators and assistants",
+        "Elementary and secondary school teacher assistants",
+        "Inspectors in public and environmental health and occupational health and safety",
+        "Nurse aides, orderlies and patient service associates",
+        "Dietitians and nutritionists",
+        "English as a Second Language (ESL) or other second language training",
+        "Other administrative services managers",
+        "Social and community service workers"
+      ]
+    },
+    "ID-04219": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Dental assistants"
+      ]
+    },
+    "ID-04468": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Dental assistants"
+      ]
+    },
+    "ID-03368": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Dental hygienists and dental therapists"
+      ]
+    },
+    "ID-04002": {
+      "approved": 5,
+      "noApproval": 1,
+      "nocs": [
+        "Professional occupations in advertising, marketing and public relations",
+        "English as a Second Language (ESL) or other second language training",
+        "Professional occupations in business management consulting"
+      ]
+    },
+    "ID-04356": {
+      "approved": 6,
+      "noApproval": 1,
+      "nocs": [
+        "Professional occupations in advertising, marketing and public relations",
+        "English as a Second Language (ESL) or other second language training",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Other instructors"
+      ]
+    },
+    "ID-04557": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Professional occupations in advertising, marketing and public relations"
+      ]
+    },
+    "ID-03892": {
+      "approved": 6,
+      "noApproval": 2,
+      "nocs": [
+        "Advertising, marketing and public relations managers",
+        "Elementary and secondary school teacher assistants",
+        "English as a Second Language (ESL) or other second language training",
+        "Accommodation, travel, tourism and related services supervisors",
+        "College and other vocational instructors"
+      ]
+    },
+    "ID-03861": {
+      "approved": 9,
+      "noApproval": 4,
+      "nocs": [
+        "Retail salespersons",
+        "Retail sales supervisors",
+        "Sales and account representatives - wholesale trade (non-technical)",
+        "English as a Second Language (ESL) or other second language training",
+        "Other instructors"
+      ]
+    },
+    "ID-04308": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-04136": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Supervisors, supply chain, tracking and scheduling co-ordination occupations",
+        "Software engineers and designers"
+      ]
+    },
+    "ID-00276": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Opticians"
+      ]
+    },
+    "ID-01816": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "Other trades and related occupations, n.e.c."
+      ]
+    },
+    "ID-00705": {
+      "approved": 6,
+      "noApproval": 7,
+      "nocs": [
+        "Other trades and related occupations, n.e.c."
+      ]
+    },
+    "ID-02647": {
+      "approved": 5,
+      "noApproval": 3,
+      "nocs": [
+        "Other professional occupations in health diagnosing and treating"
+      ]
+    },
+    "ID-04092": {
+      "approved": 2,
+      "noApproval": 6,
+      "nocs": [
+        "Painters, sculptors and other visual artists"
+      ]
+    },
+    "ID-04081": {
+      "approved": 3,
+      "noApproval": 1,
+      "nocs": [
+        "Early childhood educators and assistants",
+        "English as a Second Language (ESL) or other second language training",
+        "Accommodation, travel, tourism and related services supervisors"
+      ]
+    },
+    "ID-04232": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Early childhood educators and assistants",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03916": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Elementary and secondary school teacher assistants",
+        "Other religious occupations"
+      ]
+    },
+    "ID-02099": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Other technical occupations in therapy and assessment",
+        "Massage therapists"
+      ]
+    },
+    "ID-03930": {
+      "approved": 6,
+      "noApproval": 2,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "College and other vocational instructors",
+        "Database analysts and data administrators",
+        "Information systems analysts and consultants"
+      ]
+    },
+    "ID-03985": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03959": {
+      "approved": 2,
+      "noApproval": 2,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03960": {
+      "approved": 1,
+      "noApproval": 4,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-04185": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-04546": {
+      "approved": 0,
+      "noApproval": 1,
+      "nocs": []
+    },
+    "ID-04079": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03958": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-01524": {
+      "approved": 6,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Program leaders and instructors in recreation, sport and fitness"
+      ]
+    },
+    "ID-03953": {
+      "approved": 2,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-04484": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Paralegal and related occupations"
+      ]
+    },
+    "ID-03979": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03986": {
+      "approved": 2,
+      "noApproval": 3,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03936": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-04767": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": []
+    },
+    "ID-03809": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Agricultural service contractors, farm supervisors and specialized livestock workers"
+      ]
+    },
+    "ID-01446": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Pet groomers and animal care workers"
+      ]
+    },
+    "ID-03954": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03968": {
+      "approved": 4,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Accommodation, travel, tourism and related services supervisors",
+        "General office support workers"
+      ]
+    },
+    "ID-03970": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03955": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03969": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03978": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03980": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03975": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-04315": {
+      "approved": 2,
+      "noApproval": 1,
+      "nocs": [
+        "College and other vocational instructors"
+      ]
+    },
+    "ID-04361": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-04191": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Home child care providers",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-00657": {
+      "approved": 4,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-01163": {
+      "approved": 2,
+      "noApproval": 2,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-04310": {
+      "approved": 3,
+      "noApproval": 2,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-03733": {
+      "approved": 7,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-03732": {
+      "approved": 6,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-03574": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-04375": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-04489": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-04466": {
+      "approved": 1,
+      "noApproval": 4,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-04652": {
+      "approved": 0,
+      "noApproval": 11,
+      "nocs": [
+        "Retail salespersons",
+        "Food and beverage servers",
+        "Retail sales supervisors",
+        "Retail and wholesale trade managers"
+      ]
+    },
+    "ID-04328": {
+      "approved": 3,
+      "noApproval": 1,
+      "nocs": [
+        "Professional occupations in advertising, marketing and public relations",
+        "Social and community service workers",
+        "Other business services managers"
+      ]
+    },
+    "ID-00938": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Program leaders and instructors in recreation, sport and fitness"
+      ]
+    },
+    "ID-00973": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-02706": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Social and community service workers"
+      ]
+    },
+    "ID-03961": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-04538": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": []
+    },
+    "ID-03966": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03972": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03987": {
+      "approved": 1,
+      "noApproval": 3,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03993": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03984": {
+      "approved": 5,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training",
+        "Hotel front desk clerks",
+        "Accommodation, travel, tourism and related services supervisors",
+        "Customs, ship and other brokers",
+        "Sales and account representatives - wholesale trade (non-technical)"
+      ]
+    },
+    "ID-03982": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-03608": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-00878": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-02172": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-00622": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Hairstylists and barbers",
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-00617": {
+      "approved": 6,
+      "noApproval": 0,
+      "nocs": [
+        "Hairstylists and barbers",
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-04763": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-04122": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Medical administrative assistants"
+      ]
+    },
+    "ID-03114": {
+      "approved": 1,
+      "noApproval": 16,
+      "nocs": [
+        "Construction trades helpers and labourers",
+        "General office support workers",
+        "Food counter attendants, kitchen helpers and related support occupations",
+        "Administrative officers",
+        "Education policy researchers, consultants and program officers",
+        "Professional occupations in advertising, marketing and public relations",
+        "Human resources professionals",
+        "Accounting and related clerks"
+      ]
+    },
+    "ID-01892": {
+      "approved": 2,
+      "noApproval": 2,
+      "nocs": [
+        "Chefs",
+        "Dietitians and nutritionists"
+      ]
+    },
+    "ID-02048": {
+      "approved": 9,
+      "noApproval": 0,
+      "nocs": [
+        "Hotel front desk clerks",
+        "Accommodation, travel, tourism and related services supervisors"
+      ]
+    },
+    "ID-04600": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Hotel front desk clerks"
+      ]
+    },
+    "ID-04700": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Accommodation Service Managers"
+      ]
+    },
+    "ID-04370": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "Practitioners of natural healing"
+      ]
+    },
+    "ID-04419": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "College and other vocational instructors"
+      ]
+    },
+    "ID-03765": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Employment insurance, immigration, border services and revenue officers"
+      ]
+    },
+    "ID-03734": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Dietitians and nutritionists"
+      ]
+    },
+    "ID-04396": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "English as a Second Language (ESL) or other second language training"
+      ]
+    },
+    "ID-02465": {
+      "approved": 4,
+      "noApproval": 17,
+      "nocs": [
+        "Construction trades helpers and labourers",
+        "Welders and related machine operators",
+        "Plumbers",
+        "Steamfitters, pipefitters and sprinkler system installers"
+      ]
+    },
+    "ID-04133": {
+      "approved": 2,
+      "noApproval": 1,
+      "nocs": [
+        "Massage therapists",
+        "Other personal service occupations"
+      ]
+    },
+    "ID-00529": {
+      "approved": 5,
+      "noApproval": 0,
+      "nocs": [
+        "Landscape and horticulture technicians and specialists"
+      ]
+    },
+    "ID-02287": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "Early childhood educators and assistants"
+      ]
+    },
+    "ID-03687": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Early childhood educators and assistants"
+      ]
+    },
+    "ID-04479": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Other professional occupations in health diagnosing and treating"
+      ]
+    },
+    "ID-04286": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Massage therapists"
+      ]
+    },
+    "ID-00209": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Medical laboratory technicians and pathologists' assistants"
+      ]
+    },
+    "ID-04589": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Medical administrative assistants"
+      ]
+    },
+    "ID-03754": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Medical administrative assistants"
+      ]
+    },
+    "ID-00042": {
+      "approved": 7,
+      "noApproval": 0,
+      "nocs": [
+        "Musicians and singers"
+      ]
+    },
+    "ID-03951": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-03814": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Dietitians and nutritionists"
+      ]
+    },
+    "ID-03791": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Pet groomers and animal care workers"
+      ]
+    },
+    "ID-04309": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Dietitians and nutritionists",
+        "College and other vocational instructors"
+      ]
+    },
+    "ID-03762": {
+      "approved": 1,
+      "noApproval": 2,
+      "nocs": [
+        "Dancers"
+      ]
+    },
+    "ID-03908": {
+      "approved": 6,
+      "noApproval": 0,
+      "nocs": [
+        "Other professional occupations in health diagnosing and treating"
+      ]
+    },
+    "ID-04182": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Program leaders and instructors in recreation, sport and fitness"
+      ]
+    },
+    "ID-01784": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-04408": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Musicians and singers",
+        "Authors and writers"
+      ]
+    },
+    "ID-03515": {
+      "approved": 1,
+      "noApproval": 1,
+      "nocs": [
+        "Paramedical occupations"
+      ]
+    },
+    "ID-04584": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Hairstylists and barbers",
+        "Other technical and co-ordinating occupations in motion pictures, broadcasting and the performing arts",
+        "Estheticians, electrologists and related occupations"
+      ]
+    },
+    "ID-03627": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations",
+        "Hairstylists and barbers"
+      ]
+    },
+    "ID-03060": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Other instructors"
+      ]
+    },
+    "ID-03617": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Pet groomers and animal care workers"
+      ]
+    },
+    "ID-00049": {
+      "approved": 2,
+      "noApproval": 0,
+      "nocs": [
+        "Dancers"
+      ]
+    },
+    "ID-03136": {
+      "approved": 3,
+      "noApproval": 0,
+      "nocs": [
+        "Other instructors"
+      ]
+    },
+    "ID-04242": {
+      "approved": 1,
+      "noApproval": 0,
+      "nocs": [
+        "Estheticians, electrologists and related occupations"
+      ]
+    }
+  },
+  "formsCount": 60,
+  "forms": [
+    {
+      "t": "Application – Add or Close a Location (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/application-add-or-close-a-location.docx"
+    },
+    {
+      "t": "Application – Institution and Contact Change (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/application-institution-and-contact-change.docx"
+    },
+    {
+      "t": "Application – New Certification (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/application-new-certification.docx"
+    },
+    {
+      "t": "Application – New Program (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/application-new-program.docx"
+    },
+    {
+      "t": "Application – Program Change (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/application-program-change.docx"
+    },
+    {
+      "t": "Notice of Appeal (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/notice-of-appeal.pdf"
+    },
+    {
+      "t": "Language Proficiency Requirements Assessment Form (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/language-proficiency-requirements-assessment-form.docx"
+    },
+    {
+      "t": "Orientation Session Request – Pre-assessment form (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/orientation-session-request-pre-assessment.docx"
+    },
+    {
+      "t": "Pre-Authorized Debit (PAD) Application (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/pre-authorized-debit-pad-application.pdf"
+    },
+    {
+      "t": "Request for Confirmation of Program Class (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/request-for-confirmation-of-program-class.docx"
+    },
+    {
+      "t": "Request for Reconsideration (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/request-for-reconsideration.pdf"
+    },
+    {
+      "t": "Attendance Policy – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/attendance-policy-sample.docx"
+    },
+    {
+      "t": "Business Plan – Template (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/business_plan_template.docx"
+    },
+    {
+      "t": "Course Outline – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/course_outline_sample.docx"
+    },
+    {
+      "t": "Dismissal Policy – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/dismissal-policy-sample.docx"
+    },
+    {
+      "t": "Dispute Resolution Policy – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/dispute-resolution-policy-sample.docx"
+    },
+    {
+      "t": "Grade Appeal Policy – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/grade-appeal-policy-sample.docx"
+    },
+    {
+      "t": "Irrevocable Letter of Credit (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/irrevocable_letter_of_credit_template.pdf"
+    },
+    {
+      "t": "Program Evaluation Report Template (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/program-evaluation-report-template.docx"
+    },
+    {
+      "t": "Program Outline – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/program-outline-sample.docx"
+    },
+    {
+      "t": "Respectful and Fair Treatment of Students Policy - Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/respectful-and-fair-treatment-of-students-policy-sample.docx"
+    },
+    {
+      "t": "Sexual Misconduct Policy – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/sexual-misconduct-policy-sample.docx"
+    },
+    {
+      "t": "Student Enrolment Contract – Approved Program – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/student-enrolment-contract-approved-program-sample.docx"
+    },
+    {
+      "t": "Student Enrolment Contract - Program that Does Not Require Approval - Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/student-enrolment-contract-program-that-does-not-require-approval-sample.docx"
+    },
+    {
+      "t": "Student Statement of Rights – English Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/student-statement-of-rights-english-sample.docx"
+    },
+    {
+      "t": "Student Statement of Rights – Bengali – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Student%20Statement%20of%20Rights%20-%20Bengali%20-%20Sample.docx"
+    },
+    {
+      "t": "Student Statement of Rights – Chinese (Traditional) – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Student%20Statement%20of%20Rights%20-%20Chinese%20-%20Sample.docx"
+    },
+    {
+      "t": "Student Statement of Rights – French (Canadian) – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Student%20Statement%20of%20Rights%20-%20French%20%28Canadian%29%20-%20Sample.docx"
+    },
+    {
+      "t": "Student Statement of Rights – Hindi – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Student%20Statement%20of%20Rights%20-%20Hindi%20-%20Sample.docx"
+    },
+    {
+      "t": "Student Statement of Rights – Japanese – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Student%20Statement%20of%20Rights%20-%20Japanese%20-%20Sample.docx"
+    },
+    {
+      "t": "Student Statement of Rights – Korean - Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Student%20Statement%20of%20Rights%20-%20Korean%20-%20Sample.docx"
+    },
+    {
+      "t": "Student Statement of Rights – Portuguese (Brazilian) – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Student%20Statement%20of%20Rights%20-%20Portuguese%20%28Brazilian%29%20-%20Sample.docx"
+    },
+    {
+      "t": "Student Statement of Rights – Punjabi (Gurmukhi) – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Student%20Statement%20of%20Rights%20-%20Punjabi%20%28Gurmukhi%29%20-%20Sample.docx"
+    },
+    {
+      "t": "Student Statement of Rights – Spanish (Latin American) – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Student%20Statement%20of%20Rights%20-%20Spanish%20%28Latin%20America%29%20-%20Sample.docx"
+    },
+    {
+      "t": "Student Statement of Rights – Urdu – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Student%20Statement%20of%20Rights%20-%20Urdu%20-%20Sample.docx"
+    },
+    {
+      "t": "Surety Bond (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/surety-bond.pdf"
+    },
+    {
+      "t": "Tuition Refund Policy – Approved Program Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/tuition-refund-policy-approved-program-sample.docx"
+    },
+    {
+      "t": "Work Experience Agreement – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/work_experience_agreement_sample.docx"
+    },
+    {
+      "t": "Work Experience Policy – Sample (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/work_experience_policy_sample.docx"
+    },
+    {
+      "t": "Annual Fees Calculator (XLSX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/annual-fees-calculator.xlsx"
+    },
+    {
+      "t": "Commissioner Practice Directive for Oral Hearing Requests (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Commissioner%20Practice%20Directive%20for%20Oral%20Hearing%20Requests.pdf"
+    },
+    {
+      "t": "Commissioner's Rules of Practice and Procedure - Appeals (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/commissioners-rules-of-practice-and-procedure-appeals.pdf"
+    },
+    {
+      "t": "Compliance Tips (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/compliance-tips.pdf"
+    },
+    {
+      "t": "Guide for Institutions Appointed by the Registrar to Offer Comparable Programs (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Guide-for-Institutions-Appointed-to-Offer-Comparable-Programs.pdf"
+    },
+    {
+      "t": "Guidelines for Subject Matter Experts and Program Evaluators (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/guidelines-for-subject-matter-experts-and-program-evaluators.pdf"
+    },
+    {
+      "t": "Private Training Institutions Regulatory Unit Portal Guide (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/private-training-institutions-regulatory-unit-portal-reference-guide.pdf"
+    },
+    {
+      "t": "Private Training Act Policy Manual (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/private-training-act-policy-manual.pdf"
+    },
+    {
+      "t": "Private Training Act Policy Manual - Annotated Amendment 2025 (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/private-training-act-policy-manual-annotated-2025.pdf"
+    },
+    {
+      "t": "Registrar's Rules of Practice and Procedure for Reconsiderations (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/registrars-rules-of-practice-and-procedure.pdf"
+    },
+    {
+      "t": "Sexual Violence and Misconduct Policy Guidelines",
+      "href": "http://www2.gov.bc.ca/assets/gov/education/post-secondary-education/institution-resources-administration/5233_sexual_violence_and_misconduct_policy_guidelines_web.pdf"
+    },
+    {
+      "t": "Starting a Private Training Institution in BC (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/starting-a-private-training-institution-in-bc.pdf"
+    },
+    {
+      "t": "Student Data Report Reference Guide (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/student-data-report-reference-guide.pdf"
+    },
+    {
+      "t": "Student Enrolment Contract – Program that Does Not Require Approval – Guidelines (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Student%20Enrolment%20Contract%20-%20Program%20that%20Does%20Not%20Require%20Approval%20-%20Guidelines.docx"
+    },
+    {
+      "t": "What to Expect When You're Inspected (PDF)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/what-to-expect-when-you're-inspected.pdf"
+    },
+    {
+      "t": "Admission Requirements Guide (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/admission-requirements-guide.docx"
+    },
+    {
+      "t": "Distance and Combined Delivery Methods Guide (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/distance-and-combined-delivery-methods-guide.docx"
+    },
+    {
+      "t": "Distance Education Best Practices Guide (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/distance-education-best-practices-guide.docx"
+    },
+    {
+      "t": "Intake Models and Class Size Guide (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/Intake%20Models%20and%20Class%20Size%20Guide%20%28DOCX%29.docx"
+    },
+    {
+      "t": "Language Proficiency Requirements Guide (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/language-proficiency-requirements-guide.docx"
+    },
+    {
+      "t": "Learning Objectives Guide (DOCX)",
+      "href": "/sites/www.privatetraininginstitutions.gov.bc.ca/files/files/learning_objectives_guide.docx"
+    }
+  ]
+}

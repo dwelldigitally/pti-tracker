@@ -1,0 +1,115 @@
+{
+  "name": "LearnLynk - Personalize Outreach (self-hosted, local CSV)",
+  "nodes": [
+    {
+      "id": "trig",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [0, 0],
+      "parameters": {}
+    },
+    {
+      "id": "readcsv",
+      "name": "Read input CSV",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [200, 0],
+      "parameters": {
+        "operation": "read",
+        "fileSelector": "C:/Users/malho/learnlynk-dev/learnlynk/sales/prospects/outreach-input.csv",
+        "options": {}
+      }
+    },
+    {
+      "id": "parse",
+      "name": "Parse CSV rows",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1,
+      "position": [400, 0],
+      "parameters": {
+        "operation": "csv",
+        "binaryPropertyName": "data",
+        "options": {}
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Personalize (Claude)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [600, 0],
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "x-api-key", "value": "={{ $env.ANTHROPIC_API_KEY }}" },
+            { "name": "anthropic-version", "value": "2023-06-01" },
+            { "name": "content-type", "value": "application/json" }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "json",
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: 'claude-haiku-4-5-20251001', max_tokens: 400, system: 'You write cold-outreach openers for LearnLynk, a Canadian admissions and PTIRU-compliance platform for BC private career colleges. Founder-to-owner voice, plain, specific, no hype, no exclamation marks. Return STRICT JSON: email_subject (<=5 words lowercase), email_opener (2 short sentences <55 words using the real program/tuition/tech data), linkedin_note (<=300 chars). Never invent facts; never assert an inferred thing as certain.', messages: [ { role: 'user', content: 'SCHOOL: ' + $json.school + ' (' + $json.city + ', BC), ' + $json.cert_type + ' PTIRU. Flagship: ' + ($json.flagship_program||'unknown') + ' at $' + ($json.flagship_tuition||'?') + '. ' + $json.program_count + ' programs. Cert renews ' + ($json.cert_expiry||'unknown') + '. Segment: ' + $json.segment + ' ' + ($json.competitor?('('+$json.competitor+')'):'') + '. If competitor: name it and cite a concrete gap. If greenfield: generalize, do not assert spreadsheets as fact. Write the JSON.' } ] }) }}"
+      }
+    },
+    {
+      "id": "build",
+      "name": "Build row",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [800, 0],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            { "id": "a1", "name": "email", "value": "={{ $('Parse CSV rows').item.json.email }}", "type": "string" },
+            { "id": "a2", "name": "school", "value": "={{ $('Parse CSV rows').item.json.school }}", "type": "string" },
+            { "id": "a3", "name": "city", "value": "={{ $('Parse CSV rows').item.json.city }}", "type": "string" },
+            { "id": "a4", "name": "segment", "value": "={{ $('Parse CSV rows').item.json.segment }}", "type": "string" },
+            { "id": "a5", "name": "competitor", "value": "={{ $('Parse CSV rows').item.json.competitor }}", "type": "string" },
+            { "id": "a6", "name": "cert_expiry", "value": "={{ $('Parse CSV rows').item.json.cert_expiry }}", "type": "string" },
+            { "id": "a7", "name": "email_subject", "value": "={{ JSON.parse($json.content[0].text).email_subject }}", "type": "string" },
+            { "id": "a8", "name": "email_opener", "value": "={{ JSON.parse($json.content[0].text).email_opener }}", "type": "string" },
+            { "id": "a9", "name": "linkedin_note", "value": "={{ JSON.parse($json.content[0].text).linkedin_note }}", "type": "string" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tocsv",
+      "name": "Build output CSV",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [1000, 0],
+      "parameters": { "operation": "csv", "binaryPropertyName": "data", "options": {} }
+    },
+    {
+      "id": "writecsv",
+      "name": "Write ready CSV",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1.1,
+      "position": [1200, 0],
+      "parameters": {
+        "operation": "write",
+        "fileName": "C:/Users/malho/learnlynk-dev/learnlynk/sales/prospects/outreach-ready.csv",
+        "dataPropertyName": "data",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": { "main": [[{ "node": "Read input CSV", "type": "main", "index": 0 }]] },
+    "Read input CSV": { "main": [[{ "node": "Parse CSV rows", "type": "main", "index": 0 }]] },
+    "Parse CSV rows": { "main": [[{ "node": "Personalize (Claude)", "type": "main", "index": 0 }]] },
+    "Personalize (Claude)": { "main": [[{ "node": "Build row", "type": "main", "index": 0 }]] },
+    "Build row": { "main": [[{ "node": "Build output CSV", "type": "main", "index": 0 }]] },
+    "Build output CSV": { "main": [[{ "node": "Write ready CSV", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}
