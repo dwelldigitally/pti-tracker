@@ -2,7 +2,15 @@ __pycache__/
 *.pyc
 .env
 .env.*
+!.env.example
 node_modules/
 .DS_Store
 .playwright-mcp/
 *.tmp
+
+# SQLite build artifact — regenerable from committed JSON via scripts/build_db.py.
+# (The raw JSON snapshots ARE committed; the .db is derived, so it's not tracked.)
+*.db
+*.db-wal
+*.db-shm
+data/test-diff.json

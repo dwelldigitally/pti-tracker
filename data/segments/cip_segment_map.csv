@@ -1,0 +1,301 @@
+cip_label,segment_key,programs,schools,needs_review
+Accounting technology/technician and bookkeeping,accounting_finance,40,16,0
+Accounting,accounting_finance,30,22,0
+Accounting and finance,accounting_finance,3,3,0
+Accounting and business/management,accounting_finance,2,2,0
+Accounting and Related Services,accounting_finance,1,1,0
+"Accounting and related services, other",accounting_finance,1,1,0
+"Finance, general",accounting_finance,1,1,0
+Insurance,accounting_finance,1,1,0
+Agroecology and sustainable agriculture,animals_environment,3,1,0
+Equestrian/equine studies,animals_environment,3,1,0
+Animal training,animals_environment,1,1,0
+Animal-assisted therapy,animals_environment,1,1,0
+Aquaculture,animals_environment,1,1,0
+Dog/pet/animal grooming,animals_environment,1,1,0
+Ecology,animals_environment,1,1,0
+Horse husbandry/equine science and management,animals_environment,1,1,0
+"Natural resources management and policy, general",animals_environment,1,1,0
+Sustainability studies,animals_environment,1,1,0
+Airline/commercial/professional pilot and flight crew,aviation,82,30,0
+Flight instructor,aviation,29,25,0
+Airline flight attendant,aviation,4,4,0
+"Aeronautics/aviation/aerospace science and technology, general",aviation,2,2,0
+"Air transportation, other",aviation,2,2,0
+Aircraft pilot (private) (not for credit),aviation,2,2,0
+Aviation/airway management and operations,aviation,2,2,0
+Airframe mechanics and aircraft maintenance technology/technician,aviation,1,1,0
+Aesthetician/esthetician and skin care specialist,beauty,81,29,0
+"Cosmetology/cosmetologist, general",beauty,39,26,0
+Makeup artist/specialist,beauty,28,16,0
+Nail technician/specialist and manicurist,beauty,24,19,0
+Barbering/barber,beauty,8,6,0
+Facial treatment specialist/facialist,beauty,8,5,0
+Hair styling/stylist and hair design,beauty,6,5,0
+"Business administration and management, general",business_mgmt,149,61,0
+"Business/commerce, general",business_mgmt,28,18,0
+International business/trade/commerce,business_mgmt,21,7,0
+"Business administration, management and operations, other",business_mgmt,16,12,0
+Business/corporate communications,business_mgmt,16,9,0
+Project management,business_mgmt,8,7,0
+Entrepreneurship/entrepreneurial studies,business_mgmt,7,7,0
+Non-profit/public/organizational management,business_mgmt,1,1,0
+Organizational leadership,business_mgmt,1,1,0
+Public administration,business_mgmt,1,1,0
+"Public administration and social service professions, other",business_mgmt,1,1,0
+Acupuncture and oriental medicine,complementary_med,61,10,0
+Traditional Chinese medicine and Chinese herbology,complementary_med,14,5,0
+Massage therapy/therapeutic massage,complementary_med,13,11,0
+Herbalism/herbalist,complementary_med,11,3,0
+Massage Therapy/Therapeutic Massage,complementary_med,7,5,0
+Osteopathic medicine/osteopathy (DO),complementary_med,7,2,0
+Naturopathic medicine/naturopathy (ND),complementary_med,5,1,0
+Asian bodywork therapy,complementary_med,4,3,0
+Hypnotherapy/hypnotherapist,complementary_med,4,2,0
+Aromatherapy,complementary_med,2,2,0
+Somatic bodywork,complementary_med,2,2,0
+Holistic health,complementary_med,2,1,0
+"Movement and mind-body therapies, other",complementary_med,1,1,0
+Family and community services,counselling_social,71,36,0
+Substance abuse/addiction counselling,counselling_social,20,16,0
+Marriage and family therapy/counselling,counselling_social,10,2,0
+Counselling psychology,counselling_social,7,4,0
+"Social work, general",counselling_social,6,4,0
+"Mental and social health services and allied professions, other",counselling_social,5,5,0
+Art therapy/therapist,counselling_social,4,2,0
+Community health services/liaison/counseling,counselling_social,3,3,0
+Mental health counselling/counsellor,counselling_social,3,3,0
+Developmental services worker,counselling_social,3,1,0
+Community organization and advocacy,counselling_social,2,2,0
+Crisis/emergency/disaster management,counselling_social,1,1,0
+Family psychology,counselling_social,1,1,0
+Gerontology,counselling_social,1,1,0
+"Human services, general",counselling_social,1,1,0
+Vocational rehabilitation counselling/counsellor,counselling_social,1,1,0
+Culinary arts/chef training,culinary,16,6,0
+Baking and pastry arts/baker/pastry chef,culinary,8,2,0
+"Culinary arts and related services, other",culinary,3,2,0
+"Cooking and related culinary arts, general",culinary,1,1,0
+Institutional food workers,culinary,1,1,0
+"Web page, digital/multimedia and information resources design",digital_media_design,72,23,0
+"Animation, interactive technology, video graphics and special effects",digital_media_design,59,14,0
+Graphic design,digital_media_design,19,11,0
+Interior design,digital_media_design,17,6,0
+Web/multimedia management and webmaster,digital_media_design,13,9,0
+Digital communication and media/multimedia,digital_media_design,5,4,0
+"Digital arts, general",digital_media_design,4,2,0
+Illustration,digital_media_design,3,3,0
+"Design and visual communications, general",digital_media_design,2,2,0
+"Modeling, virtual environments and simulation",digital_media_design,2,2,0
+"Art/art studies, general",digital_media_design,1,1,0
+Commercial and advertising art,digital_media_design,1,1,0
+"Crafts/craft design, folk art and artisanry",digital_media_design,1,1,0
+Drawing,digital_media_design,1,1,0
+"Fine/studio arts, general",digital_media_design,1,1,0
+Game and interactive media design,digital_media_design,1,1,0
+Industrial and product design,digital_media_design,1,1,0
+Intermedia/multimedia,digital_media_design,1,1,0
+"Visual and performing arts, general",digital_media_design,1,1,0
+Early childhood education and teaching,education_childhood,50,13,0
+"Teaching assistants/aides, general",education_childhood,22,21,0
+Montessori teacher education,education_childhood,11,5,0
+Child care provider/assistant,education_childhood,10,10,0
+Education,education_childhood,5,3,0
+Drama and dance teacher education,education_childhood,3,2,0
+Adult and continuing education and teaching,education_childhood,2,2,0
+Education/teaching of individuals in early childhood special education programs,education_childhood,1,1,0
+Music pedagogy,education_childhood,1,1,0
+"Teacher education and professional development, specific levels and methods, other",education_childhood,1,1,0
+Waldorf/Steiner teacher education,education_childhood,1,1,0
+Fashion/apparel design,fashion,15,6,0
+Fashion merchandising,fashion,11,5,0
+Metal and jewellery arts,fashion,2,2,0
+Costume design,fashion,1,1,0
+"Health and physical education/fitness, general",fitness_recreation,10,4,0
+Yoga teacher training/yoga therapy,fitness_recreation,10,3,0
+"Parks, recreation and leisure studies",fitness_recreation,9,4,0
+Therapeutic recreation/recreational therapy,fitness_recreation,5,5,0
+Physical fitness technician,fitness_recreation,3,2,0
+Sport and fitness administration/management,fitness_recreation,2,2,0
+"Health and physical education/fitness, other",fitness_recreation,2,1,0
+Kinesiology and exercise science,fitness_recreation,1,1,0
+Physical education teaching and coaching,fitness_recreation,1,1,0
+Medical office assistant/specialist,health_support,38,25,0
+Health aide,health_support,34,17,0
+Home health aide/home attendant,health_support,21,16,0
+Pharmacy technician/assistant,health_support,19,9,0
+"Licensed practical/vocational nurse training (LPN, LVN, RPN, Cert., Dipl., AAS)",health_support,15,8,0
+Dental assisting/assistant,health_support,14,7,0
+Medical office management/administration,health_support,10,8,0
+Clinical nutrition/nutritionist,health_support,10,6,0
+Health unit coordinator/ward clerk,health_support,9,5,0
+Medical administrative/executive assistant and medical secretary,health_support,8,8,0
+Veterinary/animal health technology/technician and veterinary assistant,health_support,7,7,0
+Dental assisting/assistant - All examples,health_support,7,6,0
+Clinical/medical laboratory assistant,health_support,6,6,0
+Medical reception/receptionist,health_support,5,4,0
+Emergency medical technology/technician (EMT paramedic),health_support,5,3,0
+Opticianry/ophthalmic dispensing optician,health_support,5,2,0
+"Dietetics and clinical nutrition services, other",health_support,4,3,0
+Health information/medical records administration/administrator,health_support,4,3,0
+"Alternative and complementary medicine and medical systems, general",health_support,3,2,0
+Dental hygiene/hygienist,health_support,3,2,0
+"Foods, nutrition and wellness studies, general",health_support,3,2,0
+"Alternative and complementary medicine and medical systems, other",health_support,2,2,0
+Cardiovascular technology/technologist,health_support,2,2,0
+"Health and medical administrative services, other",health_support,2,2,0
+Long term care administration/management,health_support,2,2,0
+Medical transcription/transcriptionist,health_support,2,2,0
+Medical/clinical assistant,health_support,2,2,0
+Nursing assistant/aide and patient care assistant/aide,health_support,2,2,0
+Pre-nursing studies,health_support,2,2,0
+Chiropractic (DC),health_support,1,1,0
+"Dental support services and allied professions, other",health_support,1,1,0
+Dietetics/dietitian (RD),health_support,1,1,0
+Emergency care attendant (EMT ambulance),health_support,1,1,0
+"Health and wellness, general",health_support,1,1,0
+"Health professions and related clinical sciences, other",health_support,1,1,0
+Health/health care administration/management,health_support,1,1,0
+Occupational health and industrial hygiene,health_support,1,1,0
+Occupational therapist assistant,health_support,1,1,0
+Psychiatric/mental health nurse/nursing,health_support,1,1,0
+Radiologic technology/science - radiographer,health_support,1,1,0
+Sterile processing technology/technician,health_support,1,1,0
+"Hospitality administration/management, general",hospitality_tourism,90,36,0
+Hotel/motel administration/management,hospitality_tourism,43,27,0
+Tourism and travel services management,hospitality_tourism,28,18,0
+Tourism and travel services marketing operations,hospitality_tourism,14,7,0
+Restaurant/food services management,hospitality_tourism,8,6,0
+Meeting and event planning,hospitality_tourism,6,3,0
+"Hotel, motel, and restaurant management",hospitality_tourism,5,3,0
+"Food service, waiter/waitress and dining room management/manager",hospitality_tourism,2,1,0
+Hospitality and recreation marketing operations,hospitality_tourism,2,1,0
+Resort management,hospitality_tourism,1,1,0
+"Human resources management/personnel administration, general",hr,10,10,0
+"Human resources management and services, other",hr,7,3,0
+Computer and information systems security/information assurance,it_software,19,14,0
+Computer systems networking and telecommunications,it_software,17,12,0
+Information technology,it_software,15,7,0
+"Computer programming/programmer, general",it_software,14,9,0
+Data processing and data processing technology/technician,it_software,10,6,0
+"Computer programming, specific applications",it_software,10,5,0
+"Computer programming, vendor/product certification",it_software,10,4,0
+"System, networking and LAN/WAN management/manager",it_software,9,6,0
+Computer support specialist,it_software,9,5,0
+"Management information systems, general",it_software,8,5,0
+"Computer programming/programmer, general - All examples",it_software,7,5,0
+Computer hardware technology/technician,it_software,6,5,0
+"Computer and information sciences, general",it_software,5,4,0
+Network and system administration/administrator,it_software,4,3,0
+"Data entry/microcomputer applications, general",it_software,3,3,0
+Data modelling/warehousing and database administration,it_software,3,3,0
+Artificial intelligence,it_software,3,2,0
+Computer graphics,it_software,3,2,0
+Computer installation and repair technology/technician,it_software,3,2,0
+Computer systems networking and telecommunications - All examples,it_software,3,2,0
+Information Technology,it_software,3,1,0
+"Management information systems and services, other",it_software,2,2,0
+Computer systems analysis/analyst,it_software,2,1,0
+Communications systems installation and repair technology,it_software,1,1,0
+"Computer and information sciences and support services, general, other",it_software,1,1,0
+"Computer software and media applications, other",it_software,1,1,0
+Computer software technology/technician,it_software,1,1,0
+Computer technology/computer systems technology,it_software,1,1,0
+"Computer/information technology administration and management, other",it_software,1,1,0
+Information science/studies,it_software,1,1,0
+English as a Second Language,languages,62,53,0
+Teaching English as a second or foreign language/ESL language instructor,languages,34,20,0
+English as a second language,languages,33,31,0
+Language interpretation and translation,languages,4,3,0
+French as a second language,languages,3,2,0
+International and intercultural communication,languages,1,1,0
+"Iranian languages, literatures and linguistics",languages,1,1,0
+Legal assistant/paralegal,legal_protective,9,9,0
+Legal administrative assistant/secretary,legal_protective,7,5,0
+Security and protective services,legal_protective,4,1,0
+"Security system installation, repair and inspection technology/technician",legal_protective,3,2,0
+"Security and protective services, other",legal_protective,2,2,0
+Criminal justice/police science,legal_protective,1,1,0
+"Marketing/marketing management, general",marketing_sales,38,19,0
+Customer service support/call centre/teleservice operation,marketing_sales,32,12,0
+"Marketing, other",marketing_sales,23,9,0
+"Sales, distribution and marketing operations, general",marketing_sales,10,6,0
+Selling skills and sales operations,marketing_sales,8,5,0
+E-commerce/electronic commerce,marketing_sales,7,4,0
+International marketing,marketing_sales,5,3,0
+Retailing and retail operations,marketing_sales,4,2,0
+"Business, management, marketing and related support services, other",marketing_sales,3,3,0
+"Public relations, advertising and applied communication, general",marketing_sales,2,2,0
+Consumer merchandising/retailing management,marketing_sales,2,1,0
+"Specialized sales, merchandising and marketing operations, other",marketing_sales,1,1,0
+Vehicle and vehicle parts and accessories marketing operations,marketing_sales,1,1,0
+"Administrative assistant and secretarial science, general",office_admin,35,23,0
+General office occupations and clerical services,office_admin,22,12,0
+Receptionist,office_admin,10,3,0
+Office management and supervision,office_admin,8,5,0
+Business/office automation/technology/data entry,office_admin,5,5,0
+Executive assistant/executive secretary,office_admin,3,3,0
+"Business operations support and assistant services, other",office_admin,2,2,0
+Recording arts technology/technician,performing_arts_film,25,5,0
+Acting,performing_arts_film,23,10,0
+Cinematography and film/video production,performing_arts_film,10,5,0
+"Music, general",performing_arts_film,7,1,0
+Playwriting and screenwriting,performing_arts_film,5,5,0
+Photography,performing_arts_film,5,4,0
+Music management,performing_arts_film,5,1,0
+Ballet,performing_arts_film,4,3,0
+"Music performance, general",performing_arts_film,3,2,0
+"Film/video and photographic arts, other",performing_arts_film,2,1,0
+Broadcast journalism,performing_arts_film,1,1,0
+"Dance, general",performing_arts_film,1,1,0
+Musical theatre,performing_arts_film,1,1,0
+"Logistics, materials, and supply chain management",supply_chain,29,19,0
+"Parts, warehousing and inventory management operations",supply_chain,4,3,0
+"Traffic, customs and transportation clerk/technician",supply_chain,3,2,0
+Parts and warehousing operations and maintenance technology/technician,supply_chain,3,1,0
+Construction/heavy equipment/earthmoving equipment operation,trades_construction,43,6,0
+Electrician,trades_construction,15,6,0
+Mobile crane operation/operator,trades_construction,13,3,0
+Construction management,trades_construction,12,5,0
+"Construction trades, general",trades_construction,8,6,0
+Autobody/collision and repair technology/technician,trades_construction,7,2,0
+Architectural engineering technology/technician,trades_construction,5,4,0
+Automobile/automotive mechanics technology/technician,trades_construction,5,1,0
+Construction engineering technology/technician,trades_construction,5,1,0
+Landscaping and groundskeeping,trades_construction,5,1,0
+CAD/CADD drafting and/or design technology/technician,trades_construction,4,4,0
+Civil drafting and civil engineering CAD/CADD,trades_construction,4,3,0
+"Drafting and design technology/technician, general",trades_construction,4,2,0
+Carpentry/carpenter,trades_construction,3,3,0
+Welding technology/welder,trades_construction,3,1,0
+Building construction technology,trades_construction,2,2,0
+"Heating, ventilation, air conditioning and refrigeration engineering technology/technician",trades_construction,2,2,0
+Plumbing technology/plumber,trades_construction,2,2,0
+Architectural drafting and architectural CAD/CADD,trades_construction,2,1,0
+"Architectural sciences and technology, other",trades_construction,2,1,0
+"Architecture and related services, other",trades_construction,2,1,0
+Building/property maintenance,trades_construction,2,1,0
+Quality control technology/technician,trades_construction,2,1,0
+Alternative fuel vehicle technology/technician,trades_construction,1,1,0
+Architectural technology/technician,trades_construction,1,1,0
+Automation engineer technology/technician,trades_construction,1,1,0
+Building/home/construction inspection/inspector,trades_construction,1,1,0
+"Construction trades, other",trades_construction,1,1,0
+Energy management and systems technology/technician,trades_construction,1,1,0
+Engineering design,trades_construction,1,1,0
+"Engineering, other",trades_construction,1,1,0
+"Heating, air conditioning, ventilation and refrigeration maintenance technology/technician",trades_construction,1,1,0
+Industrial mechanics and maintenance technology,trades_construction,1,1,0
+Machine tool technology/machinist,trades_construction,1,1,0
+Nuclear engineering technology/technician,trades_construction,1,1,0
+Solar Energy System Installation and Repair Technology/Technician,trades_construction,1,1,0
+Nautical science/merchant marine officer,transportation_marine,15,1,0
+"Diver, professional and instructor",transportation_marine,13,4,0
+"Marine transportation, other",transportation_marine,2,1,0
+(blank),UNMAPPED,87,49,1
+Interpersonal relationships skills (not for credit),UNMAPPED,3,1,1
+Career exploration/awareness skills (not for credit),UNMAPPED,2,1,1
+CIP code not yet assigned or no CIP code available,UNMAPPED,1,1,1
+"Citizenship activities, other (not for credit)",UNMAPPED,1,1,1
+"Communication and media studies, other",UNMAPPED,1,1,1
+"Interpersonal and social skills, general (not for credit)",UNMAPPED,1,1,1

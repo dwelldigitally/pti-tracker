@@ -1,0 +1,271 @@
+#!/usr/bin/env python3
+"""
+diff.py — compare two snapshots in the PTI Tracker DB and list what changed.
+
+This is the engine that turns "a pile of current facts" into "this week's news".
+It reads two snapshot_dates from data/pti-tracker.db and reports MATERIAL changes
+only, grouped by institution, ready to feed the per-segment newsletter draft.
+
+    python scripts/diff.py --from 2026-06 --to 2026-06-14
+    python scripts/diff.py --from 2026-06 --to 2026-06-14 --json changes.json
+
+Director-SAFE change types (verifiable PTIRU facts — newsletter-eligible):
+    new_institution, removed_institution, cert_type_change, cert_status_change,
+    enforcement_action, new_program, removed_program, tuition_change,
+    program_count_change
+
+INTERNAL-ONLY (never in a director-facing email — homepage pixels lie):
+    tech_signal_change  (reported separately, flagged, off by default)
+
+See CLAUDE.md guardrail #1 (accuracy) and #3 (snapshot+diff model).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+import pti_data as D
+
+ROOT = Path(__file__).resolve().parent.parent
+
+# Ignore tuition wobble below this many dollars (rounding / fee reclassification).
+TUITION_MIN_DELTA = 1.0
+
+
+from pti_data import Backend, open_backend
+
+
+def require_snapshot(db: Backend, date: str) -> None:
+    if db.rows("SELECT 1 FROM snapshots WHERE snapshot_date=?", (date,)):
+        return
+    have = [r["snapshot_date"] for r in db.rows(
+        "SELECT snapshot_date FROM snapshots ORDER BY snapshot_date")]
+    sys.exit(f"ERROR: snapshot '{date}' not in DB. Available: {', '.join(have) or '(none)'}")
+
+
+def fetch_institutions(db: Backend, date: str) -> dict:
+    """Keyed by location_id (the registry grain)."""
+    rows = db.rows("""
+        SELECT location_id, institution_num, name, city, region, certificate_type,
+               certificate_status, is_active_certified, program_count
+        FROM institutions WHERE snapshot_date=?""", (date,))
+    return {r["location_id"]: r for r in rows}
+
+
+def fetch_programs(db: Backend, date: str) -> dict:
+    rows = db.rows("""
+        SELECT institution_num, program_pid, program_name, credential,
+               domestic_tuition, intl_tuition
+        FROM programs WHERE snapshot_date=?""", (date,))
+    return {(r["institution_num"], r["program_pid"]): r for r in rows}
+
+
+def fetch_enforcement(db: Backend, date: str) -> dict:
+    rows = db.rows("""
+        SELECT institution_num, event_key, action_type, action_date, details
+        FROM enforcement WHERE snapshot_date=?""", (date,))
+    return {(r["institution_num"], r["event_key"]): r for r in rows}
+
+
+def diff_institutions(old: dict, new: dict) -> list[dict]:
+    changes = []
+    for loc, n in new.items():
+        if loc not in old:
+            changes.append(_change(n, "new_institution",
+                                   f"New registry entry: {n['name']} ({n['certificate_type']}) in {n['city']}"))
+            continue
+        o = old[loc]
+        if (o["certificate_type"] or "") != (n["certificate_type"] or ""):
+            changes.append(_change(n, "cert_type_change",
+                                   f"Certificate type: '{o['certificate_type']}' -> '{n['certificate_type']}'",
+                                   before=o["certificate_type"], after=n["certificate_type"]))
+        if (o["certificate_status"] or "") != (n["certificate_status"] or ""):
+            changes.append(_change(n, "cert_status_change",
+                                   f"Status: '{o['certificate_status']}' -> '{n['certificate_status']}'",
+                                   before=o["certificate_status"], after=n["certificate_status"]))
+        pc_o, pc_n = o.get("program_count"), n.get("program_count")
+        if pc_o is not None and pc_n is not None and pc_o != pc_n:
+            changes.append(_change(n, "program_count_change",
+                                   f"Program count: {pc_o} -> {pc_n}",
+                                   before=pc_o, after=pc_n))
+    for loc, o in old.items():
+        if loc not in new:
+            changes.append(_change(o, "removed_institution",
+                                   f"Left the registry: {o['name']} ({o['certificate_type']}) in {o['city']}"))
+    return changes
+
+
+def diff_programs(old: dict, new: dict, inst_by_num: dict) -> list[dict]:
+    changes = []
+    for key, n in new.items():
+        num, _pid = key
+        if key not in old:
+            changes.append(_prog_change(num, inst_by_num, "new_program",
+                                        f"New program: {n['program_name']} ({n['credential'] or 'n/a'})"))
+            continue
+        o = old[key]
+        for field, label in (("domestic_tuition", "Domestic tuition"),
+                             ("intl_tuition", "International tuition")):
+            ov, nv = o.get(field), n.get(field)
+            if ov is None or nv is None:
+                continue
+            if abs(nv - ov) >= TUITION_MIN_DELTA:
+                changes.append(_prog_change(num, inst_by_num, "tuition_change",
+                    f"{label} for '{n['program_name']}': ${ov:,.0f} -> ${nv:,.0f}",
+                    before=ov, after=nv))
+    for key, o in old.items():
+        num, _pid = key
+        if key not in new:
+            changes.append(_prog_change(num, inst_by_num, "removed_program",
+                                        f"Program removed: {o['program_name']}"))
+    return changes
+
+
+def diff_enforcement(old: dict, new: dict, inst_by_num: dict) -> list[dict]:
+    changes = []
+    for key, n in new.items():
+        if key not in old:
+            num = n["institution_num"]
+            changes.append(_prog_change(num, inst_by_num, "enforcement_action",
+                f"Enforcement: {n['action_type']} ({n['action_date']})",
+                details=n.get("details")))
+    return changes
+
+
+def _change(inst: dict, ctype: str, summary: str, **extra) -> dict:
+    out = {
+        "institution_num": inst["institution_num"],
+        "name": inst["name"],
+        "city": inst.get("city"),
+        "region": inst.get("region"),
+        "is_active_certified": inst.get("is_active_certified", 0),
+        "change_type": ctype,
+        "summary": summary,
+        "director_safe": True,
+    }
+    out.update(extra)
+    return out
+
+
+def _prog_change(num: str, inst_by_num: dict, ctype: str, summary: str, **extra) -> dict:
+    inst = inst_by_num.get(num, {"institution_num": num, "name": f"(unknown {num})",
+                                 "city": None, "region": None, "is_active_certified": 0})
+    return _change(inst, ctype, summary, **extra)
+
+
+def collapse_institution_changes(changes: list[dict]) -> list[dict]:
+    """Fold identical institution-level changes that repeat across campus locations.
+
+    cert_type_change / cert_status_change are institution-level facts stored once
+    per campus row. When every campus of a multi-site institution changes the same
+    way, that is ONE piece of news, not three. We collapse on
+    (institution_num, change_type, before, after) and annotate the campus count.
+    A change that hits only some campuses keeps a distinct before/after, so genuine
+    single-campus events are preserved.
+    """
+    INSTITUTION_LEVEL = {"cert_type_change", "cert_status_change", "program_count_change"}
+    collapsed: list[dict] = []
+    seen: dict[tuple, dict] = {}
+    for ch in changes:
+        if ch["change_type"] not in INSTITUTION_LEVEL:
+            collapsed.append(ch)
+            continue
+        key = (ch["institution_num"], ch["change_type"],
+               str(ch.get("before")), str(ch.get("after")))
+        if key in seen:
+            seen[key]["_campus_count"] += 1
+            continue
+        ch = {**ch, "_campus_count": 1}
+        seen[key] = ch
+        collapsed.append(ch)
+    for ch in collapsed:
+        n = ch.pop("_campus_count", 1)
+        if n > 1:
+            ch["summary"] += f" (across {n} campuses)"
+    return collapsed
+
+
+def build_inst_by_num(institutions: dict) -> dict:
+    """Pick one representative row per institution_num for labelling program/enf changes."""
+    out = {}
+    for inst in institutions.values():
+        out.setdefault(inst["institution_num"], inst)
+    return out
+
+
+def run(db: Backend, date_from: str, date_to: str) -> dict:
+    require_snapshot(db, date_from)
+    require_snapshot(db, date_to)
+
+    inst_old = fetch_institutions(db, date_from)
+    inst_new = fetch_institutions(db, date_to)
+    inst_by_num_new = build_inst_by_num(inst_new)
+
+    changes = []
+    changes += diff_institutions(inst_old, inst_new)
+    changes += diff_programs(fetch_programs(db, date_from),
+                             fetch_programs(db, date_to), inst_by_num_new)
+    changes += diff_enforcement(fetch_enforcement(db, date_from),
+                                fetch_enforcement(db, date_to), inst_by_num_new)
+
+    changes = collapse_institution_changes(changes)
+
+    by_type: dict[str, int] = {}
+    for ch in changes:
+        by_type[ch["change_type"]] = by_type.get(ch["change_type"], 0) + 1
+
+    return {
+        "from": date_from,
+        "to": date_to,
+        "total_changes": len(changes),
+        "by_type": by_type,
+        "changes": changes,
+    }
+
+
+def print_report(result: dict) -> None:
+    print(f"\nPTI Tracker diff: {result['from']}  ->  {result['to']}")
+    print("=" * 60)
+    if not result["total_changes"]:
+        print("No material changes detected.")
+        return
+    print(f"{result['total_changes']} material change(s):")
+    for ctype, n in sorted(result["by_type"].items(), key=lambda x: -x[1]):
+        print(f"  {n:>4}  {ctype}")
+
+    # Group by institution for a readable, newsletter-shaped view.
+    by_inst: dict[str, list] = {}
+    for ch in result["changes"]:
+        by_inst.setdefault(f"{ch['name']} ({ch['institution_num']})", []).append(ch)
+    print("\n--- by institution ---")
+    for inst, items in sorted(by_inst.items()):
+        flag = "" if items[0]["is_active_certified"] else "  [not active-certified]"
+        print(f"\n* {inst}{flag}")
+        for ch in items:
+            print(f"    - {ch['summary']}")
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(description="Diff two PTI Tracker snapshots (Supabase by default).")
+    p.add_argument("--from", dest="date_from", required=True, help="earlier snapshot_date")
+    p.add_argument("--to", dest="date_to", required=True, help="later snapshot_date")
+    p.add_argument("--sqlite", type=Path, default=None,
+                   help="diff a local SQLite file instead of Supabase (offline mode)")
+    p.add_argument("--json", type=Path, default=None, help="also write full changes to this JSON file")
+    args = p.parse_args()
+
+    db = open_backend(args.sqlite.resolve() if args.sqlite else None)
+    try:
+        result = run(db, args.date_from, args.date_to)
+    finally:
+        db.close()
+    print_report(result)
+    if args.json:
+        args.json.write_text(json.dumps(result, indent=2), encoding="utf-8")
+        print(f"\nWrote {result['total_changes']} changes to {args.json}")
+
+
+if __name__ == "__main__":
+    main()
