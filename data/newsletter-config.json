@@ -1,6 +1,9 @@
 {
   "publication_name": "BC Private College Intelligence",
   "tagline": "Weekly market brief for certified BC career colleges",
+  "web_font_url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap",
+  "heading_font": "'Plus Jakarta Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif",
+  "body_font": "-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
   "navy": "#0F172A",
   "accent_color": "#0369A1",
   "accent_soft": "#E0F2FE",
@@ -16,7 +19,7 @@
     "link_url": "",
     "alt": ""
   },
-  "intro": "Here is what is moving in your markets this week — the schools you compete with, what changed, and the industry news that matters to your programs.",
+  "intro": "Two minutes on what moved in your corner of the BC market this week — competitors, the regulator, and the trends worth a glance. We flag it; you decide what to do with it.",
   "sender_name": "LearnLynk",
   "sender_company": "Summitview Tech Inc.",
   "mailing_address": "PASTE YOUR REAL MAILING ADDRESS HERE, BC, Canada",

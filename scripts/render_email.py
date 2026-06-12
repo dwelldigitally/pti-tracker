@@ -21,21 +21,38 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import re
 import webbrowser
 from datetime import date
 from pathlib import Path
+
+import voice
 
 ROOT = Path(__file__).resolve().parent.parent
 PAYLOADS = ROOT / "data" / "newsletter-payloads.json"
 CONFIG = ROOT / "data" / "newsletter-config.json"
 
-# Serif masthead (gravitas, email-safe everywhere) + IBM Plex Sans body w/ fallbacks
-SERIF = "Georgia, 'Times New Roman', serif"
-SANS = "'IBM Plex Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+# Fonts are config-driven (data/newsletter-config.json -> heading_font / body_font),
+# set from config in main(). SERIF = heading stack, SANS = body stack. Defaults below.
+SERIF = "'Plus Jakarta Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
+SANS = "-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+WEB_FONT_URL = "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
 
 
 def esc(s) -> str:
     return html.escape(str(s)) if s is not None else ""
+
+
+def logo_url(website: str | None) -> str | None:
+    """Dynamic per-recipient logo from their website domain via Google's favicon
+    service (free, no key, returns PNG = email-safe everywhere). 128px."""
+    if not website:
+        return None
+    domain = re.sub(r"^https?://", "", website.strip()).split("/")[0]
+    domain = re.sub(r"^www\.", "", domain)
+    if not domain or "." not in domain:
+        return None
+    return f"https://www.google.com/s2/favicons?domain={esc(domain)}&sz=128"
 
 
 def pill(text, bg, fg, c) -> str:
@@ -44,22 +61,35 @@ def pill(text, bg, fg, c) -> str:
             f'white-space:nowrap;">{esc(text)}</span>')
 
 
-def callout(items, c, title, soft, accent) -> str:
+def voiced_block(items, c, title, soft, accent, *, dark=False, regulatory=False) -> str:
+    """Render changes in marketing voice: catchy lead, verified fact, personalized nudge."""
     if not items:
         return ""
+    fact_color = "#E2E8F0" if dark else c["ink_color"]
+    nudge_color = "#94A3B8" if dark else c["muted_color"]
+    divider = "rgba(255,255,255,.12)" if dark else c["border_color"]
     rows = ""
-    for x in items:
-        prefix = (esc(x["school"]) + ": ") if x.get("school") else ""
-        rows += (f'<tr><td style="padding:5px 0;font-family:{SANS};font-size:14px;line-height:20px;'
-                 f'color:{c["ink_color"]};"><b style="color:{accent};">&rsaquo;</b>&nbsp;&nbsp;'
-                 f'{prefix}{esc(x["summary"])}</td></tr>')
+    for i, it in enumerate(items):
+        lead, fact, nudge = (voice.regulatory_copy(it) if regulatory else voice.change_copy(it, "", i))
+        link = (f' <a href="{esc(it["url"])}" style="color:{accent};text-decoration:none;">view &rsaquo;</a>'
+                if it.get("url") else "")
+        nudge_html = (f'<div style="font-family:{SANS};font-size:13px;font-style:italic;'
+                      f'color:{nudge_color};margin-top:3px;">{esc(nudge)}</div>') if nudge else ""
+        rows += (
+            f'<tr><td style="padding:10px 0;border-bottom:1px solid {divider};">'
+            f'<span style="font-family:{SANS};font-size:11px;font-weight:700;letter-spacing:.02em;'
+            f'color:{accent};">{esc(lead)}</span> '
+            f'<span style="font-family:{SANS};font-size:14px;line-height:20px;color:{fact_color};">'
+            f'{esc(fact)}{link}</span>{nudge_html}</td></tr>')
+    body = f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'
+    if dark:
+        return body
     return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
-            f'style="background:{soft};border-left:3px solid {accent};border-radius:6px;margin:12px 0;">'
-            f'<tr><td style="padding:12px 16px;">'
+            f'style="background:{soft};border-left:3px solid {accent};border-radius:6px;margin:8px 0 12px;">'
+            f'<tr><td style="padding:6px 16px 10px;">'
             f'<div style="font-family:{SANS};font-size:10px;font-weight:700;letter-spacing:.08em;'
-            f'text-transform:uppercase;color:{accent};margin-bottom:5px;">{esc(title)}</div>'
-            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'
-            f'</td></tr></table>')
+            f'text-transform:uppercase;color:{accent};margin:6px 0 0;">{esc(title)}</div>'
+            f'{body}</td></tr></table>')
 
 
 def compact_roster(comps, total, c) -> str:
@@ -82,23 +112,13 @@ def no_changes_note(label, c) -> str:
 def regulatory_section(items, c) -> str:
     if not items:
         return ""
-    rows = ""
-    for it in items[:8]:
-        link = (f' <a href="{esc(it["url"])}" style="color:{c["accent_color"]};text-decoration:none;">view &rsaquo;</a>'
-                if it.get("url") else "")
-        rows += (
-            f'<tr><td style="padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12);">'
-            f'<span style="font-family:{SANS};font-size:10px;font-weight:700;letter-spacing:.06em;'
-            f'text-transform:uppercase;color:{c["accent_color"]};">{esc(it.get("title",""))}</span>'
-            f'<div style="font-family:{SANS};font-size:14px;line-height:20px;color:#E2E8F0;margin-top:2px;">'
-            f'{esc(it["summary"])}{link}</div></td></tr>')
+    body = voiced_block(items[:8], c, "", "", c["accent_color"], dark=True, regulatory=True)
     return (
         f'<tr><td style="background:{c["navy"]};padding:18px 28px;">'
         f'<div style="font-family:{SANS};font-size:11px;font-weight:700;letter-spacing:.1em;'
         f'text-transform:uppercase;color:{c["accent_color"]};margin-bottom:4px;">Regulatory &amp; PTIRU updates</div>'
         f'<div style="font-family:{SANS};font-size:12px;color:#94A3B8;margin-bottom:8px;">Across the BC private-college sector this week</div>'
-        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'
-        f'</td></tr>')
+        f'{body}</td></tr>')
 
 
 def news_block(news, c) -> str:
@@ -123,8 +143,8 @@ def segment_card(seg, c) -> str:
               + pill(f'{int(seg["competitor_total"])} competitors', c["surface_color"], c["muted_color"], c))
     changes = seg.get("competitor_changes")
     # LEAD with what competitors did, then industry news; roster is secondary context
-    lead = (callout(changes, c, f'What {seg["label"]} competitors did',
-                    c["accent_soft"], c["accent_color"])
+    lead = (voiced_block(changes, c, f'What {seg["label"]} competitors did',
+                         c["accent_soft"], c["accent_color"])
             if changes else no_changes_note(seg["label"], c))
     inner = lead + news_block(seg.get("news"), c) + compact_roster(
         seg.get("competitors"), seg["competitor_total"], c)
@@ -138,6 +158,25 @@ def segment_card(seg, c) -> str:
         f'<div style="margin-top:8px;">{badges}</div></td></tr>'
         f'<tr><td style="padding:4px 18px 16px;">{inner}</td></tr>'
         f'</table></td></tr>')
+
+
+def prepared_for(payload, c) -> str:
+    """A 'Prepared for [logo] [School]' row — the recipient's own logo, dynamic."""
+    school = esc(payload["school_name"])
+    url = logo_url(payload.get("website"))
+    logo_cell = ""
+    if url:
+        logo_cell = (f'<td valign="middle" width="36" style="padding-right:10px;">'
+                     f'<img src="{url}" width="36" height="36" alt="{school}" '
+                     f'style="display:block;border-radius:8px;border:1px solid {c["border_color"]};'
+                     f'background:#ffffff;"></td>')
+    return (
+        f'<table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:16px;">'
+        f'<tr>{logo_cell}<td valign="middle">'
+        f'<div style="font-family:{SANS};font-size:10px;font-weight:700;letter-spacing:.08em;'
+        f'text-transform:uppercase;color:{c["muted_color"]};">Prepared for</div>'
+        f'<div style="font-family:{SERIF};font-size:16px;font-weight:700;color:{c["navy"]};">{school}</div>'
+        f'</td></tr></table>')
 
 
 def monogram(c) -> str:
@@ -160,16 +199,19 @@ def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) ->
                        f'{f"""<a href="{esc(banner["link_url"])}">{img}</a>""" if banner.get("link_url") else img}'
                        f'</td></tr>')
 
-    own = callout(payload.get("your_school_changes"), c, "Updates to your own PTIRU listing",
-                  c["danger_soft"], c["danger_color"])
+    own = voiced_block(payload.get("your_school_changes"), c, "Updates to your own PTIRU listing",
+                       c["danger_soft"], c["danger_color"])
     segments = "".join(segment_card(s, c) for s in payload.get("segments", []))
+    first = (payload.get("contact_name") or "there").split()[0]
+    n_moves = sum(len(s.get("competitor_changes") or []) for s in payload.get("segments", []))
+    hook_line = voice.hook(first, n_moves, regulatory)
 
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="x-apple-disable-message-reformatting">
 <title>{esc(c['publication_name'])}</title>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="{WEB_FONT_URL}" rel="stylesheet">
 </head>
 <body style="margin:0;padding:0;background:{c['page_bg']};font-family:{SANS};">
 <span style="display:none!important;max-height:0;overflow:hidden;opacity:0;color:{c['page_bg']};">{esc(c['intro'][:100])}</span>
@@ -195,9 +237,10 @@ def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) ->
   <!-- BODY -->
   <tr><td style="background:#ffffff;padding:24px 28px 8px;">
     <table role="presentation" width="100%">{banner_html}</table>
-    <div style="font-family:{SERIF};font-size:22px;color:{c['navy']};line-height:28px;">Hi {name},</div>
-    <div style="font-family:{SANS};font-size:15px;line-height:23px;color:{c['ink_color']};margin-top:8px;">{esc(c['intro'])}</div>
-    <div style="margin-top:14px;">{pill('Prepared for '+payload['school_name'], c['accent_soft'], c['accent_color'], c)}</div>
+    <div style="font-family:{SANS};font-size:14px;color:{c['muted_color']};">Hi {name},</div>
+    <div style="font-family:{SERIF};font-size:23px;color:{c['navy']};line-height:30px;font-weight:700;margin-top:4px;">{esc(hook_line)}</div>
+    <div style="font-family:{SANS};font-size:14px;line-height:22px;color:{c['ink_color']};margin-top:10px;">{esc(c['intro'])}</div>
+    {prepared_for(payload, c)}
   </td></tr>
 
   <tr><td style="background:#ffffff;padding:8px 28px 0;"><table role="presentation" width="100%">{f'<tr><td style="padding-bottom:8px;">{own}</td></tr>' if own else ''}</table></td></tr>
@@ -234,6 +277,11 @@ def main() -> None:
 
     data = json.loads(args.payloads.read_text(encoding="utf-8"))
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
+    # fonts are config-driven
+    global SERIF, SANS, WEB_FONT_URL
+    SERIF = cfg.get("heading_font", SERIF)
+    SANS = cfg.get("body_font", SANS)
+    WEB_FONT_URL = cfg.get("web_font_url", WEB_FONT_URL)
     regulatory = data.get("regulatory", [])
     issue_date = date.today().strftime("%B %d, %Y")
     out_dir = ROOT / "data" / "newsletters" / date.today().isoformat()

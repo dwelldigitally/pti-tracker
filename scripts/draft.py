@@ -41,7 +41,7 @@ def latest_snapshot(db: D.Backend) -> str:
 
 def school_row(db: D.Backend, snap: str, num: str) -> dict | None:
     rows = db.rows(
-        """SELECT institution_num, name, city, region, certificate_type, certificate_status
+        """SELECT institution_num, name, city, region, certificate_type, certificate_status, website
            FROM institutions WHERE snapshot_date=? AND institution_num=? LIMIT 1""",
         (snap, num))
     return rows[0] if rows else None
@@ -132,6 +132,7 @@ def build_payload(db, snap, sub, changes_by_num) -> dict:
         "institution_num": num,
         "school_name": school["name"],
         "city": school.get("city"),
+        "website": school.get("website"),
         "snapshot": snap,
         "your_school_changes": changes_by_num.get(num, []),
         "segments": [],
