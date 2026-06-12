@@ -1,0 +1,42 @@
+name: Weekly PTI Tracker
+
+# Saturday 13:00 UTC (~5–6am Pacific): scan PTIRU, diff, scan news + rule pages,
+# assemble per-recipient payloads. You then review/approve + send in MailerLite.
+# "Run workflow" button (workflow_dispatch) lets you trigger it manually any time.
+on:
+  schedule:
+    - cron: "0 13 * * 6"
+  workflow_dispatch:
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run weekly pipeline
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          MAILERLITE_API_KEY: ${{ secrets.MAILERLITE_API_KEY }}
+        run: python scripts/run_weekly.py
+
+      - name: Upload newsletter payloads (for review)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: newsletter-payloads-${{ github.run_number }}
+          path: |
+            data/newsletter-payloads.json
+            data/diff-latest.json
+          if-no-files-found: ignore
+          retention-days: 30
