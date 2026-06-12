@@ -60,7 +60,14 @@ def pick_email(row: dict) -> str | None:
     return None
 
 
-def run(csv_path: Path, load: bool) -> None:
+def email_set(path: Path | None) -> set[str]:
+    if not path:
+        return set()
+    with path.open(encoding="utf-8-sig") as f:
+        return {e for r in csv.DictReader(f) if (e := pick_email(r))}
+
+
+def run(csv_path: Path, load: bool, allow: set[str], block: set[str], replace: bool) -> None:
     db = D.open_backend()
     try:
         by_domain, by_name = build_lookup(db)
@@ -68,10 +75,17 @@ def run(csv_path: Path, load: bool) -> None:
             rows = list(csv.DictReader(f))
 
         matched, unmatched, no_email, seen = [], [], 0, set()
+        skipped_allow = skipped_block = 0
         for row in rows:
             email = pick_email(row)
             if not email:
                 no_email += 1
+                continue
+            if block and email in block:        # quarantined wrong-person email
+                skipped_block += 1
+                continue
+            if allow and email not in allow:     # not on the verified send-list
+                skipped_allow += 1
                 continue
             num = by_domain.get(domain(row.get("website"))) or by_name.get(norm_name(row.get("institute")))
             if not num:
@@ -84,6 +98,7 @@ def run(csv_path: Path, load: bool) -> None:
             matched.append((email, num, name))
 
         print(f"CSV rows: {len(rows)} | with email: {len(rows)-no_email} | "
+              f"on verified list: kept (allow-skipped {skipped_allow}, blocked {skipped_block}) | "
               f"matched to a school: {len(matched)} | unmatched: {len(unmatched)}")
         if unmatched:
             print(f"\nUnmatched institutes ({len(unmatched)}) — first 15:")
@@ -95,6 +110,9 @@ def run(csv_path: Path, load: bool) -> None:
             return
 
         now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        if replace:
+            db.execute("DELETE FROM subscribers")
+            print("  cleared existing subscribers (--replace)")
         db.executemany(
             """INSERT INTO subscribers (email, institution_num, contact_name, status, created_at, updated_at)
                VALUES (?,?,?,'implied',?,?)
@@ -110,12 +128,18 @@ def run(csv_path: Path, load: bool) -> None:
 
 def main() -> None:
     p = argparse.ArgumentParser(description="Import decision-makers into subscribers.")
-    p.add_argument("--csv", type=Path, required=True)
+    p.add_argument("--csv", type=Path, required=True, help="source CSV with website/institute for matching")
+    p.add_argument("--allowlist", type=Path, default=None, help="CSV of verified emails to include (others skipped)")
+    p.add_argument("--blocklist", type=Path, default=None, help="CSV of quarantined emails to never include")
+    p.add_argument("--replace", action="store_true", help="delete all subscribers before loading (clean resync)")
     p.add_argument("--load", action="store_true", help="write to the subscribers table (default: dry run)")
     args = p.parse_args()
     if not args.csv.exists():
         sys.exit(f"CSV not found: {args.csv}")
-    run(args.csv.resolve(), args.load)
+    run(args.csv.resolve(), args.load,
+        email_set(args.allowlist.resolve() if args.allowlist else None),
+        email_set(args.blocklist.resolve() if args.blocklist else None),
+        args.replace)
 
 
 if __name__ == "__main__":
