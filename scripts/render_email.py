@@ -62,25 +62,43 @@ def callout(items, c, title, soft, accent) -> str:
             f'</td></tr></table>')
 
 
-def competitors_table(comps, total, c) -> str:
+def compact_roster(comps, total, c) -> str:
+    """Secondary context line: who you compete with — NOT the main content."""
     if not comps:
         return ""
+    names = ", ".join(esc(x["name"]) for x in comps[:4])
+    extra = f" + {total-4} more" if total > 4 else ""
+    return (f'<div style="font-family:{SANS};font-size:12px;line-height:18px;color:{c["muted_color"]};'
+            f'margin-top:14px;padding-top:12px;border-top:1px dashed {c["border_color"]};">'
+            f'<span style="font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:10px;">'
+            f'Who you\'re up against &middot; </span>{names}{extra}</div>')
+
+
+def no_changes_note(label, c) -> str:
+    return (f'<div style="font-family:{SANS};font-size:13px;color:{c["muted_color"]};'
+            f'font-style:italic;padding:6px 0 2px;">No competitor moves in {esc(label)} this week.</div>')
+
+
+def regulatory_section(items, c) -> str:
+    if not items:
+        return ""
     rows = ""
-    for i, x in enumerate(comps[:8]):
-        bg = "#ffffff" if i % 2 else c["surface_color"]
+    for it in items[:8]:
+        link = (f' <a href="{esc(it["url"])}" style="color:{c["accent_color"]};text-decoration:none;">view &rsaquo;</a>'
+                if it.get("url") else "")
         rows += (
-            f'<tr><td style="padding:9px 12px;background:{bg};border-radius:6px 0 0 6px;'
-            f'font-family:{SANS};font-size:14px;color:{c["ink_color"]};font-weight:600;">{esc(x["name"])}'
-            f'<div style="font-size:12px;color:{c["muted_color"]};font-weight:400;">{esc(x.get("city") or "BC")}</div></td>'
-            f'<td align="right" style="padding:9px 12px;background:{bg};border-radius:0 6px 6px 0;">'
-            f'{pill(str(int(x["program_count"]))+" prog", c["accent_soft"], c["accent_color"], c)}</td></tr>'
-            f'<tr><td colspan="2" style="font-size:0;line-height:3px;">&nbsp;</td></tr>')
-    more = ""
-    if total > 8:
-        more = (f'<div style="font-family:{SANS};font-size:12px;color:{c["muted_color"]};'
-                f'padding:2px 12px;">+ {total-8} more competing schools in this market</div>')
-    return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:4px 0;">'
-            f'{rows}</table>{more}')
+            f'<tr><td style="padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12);">'
+            f'<span style="font-family:{SANS};font-size:10px;font-weight:700;letter-spacing:.06em;'
+            f'text-transform:uppercase;color:{c["accent_color"]};">{esc(it.get("title",""))}</span>'
+            f'<div style="font-family:{SANS};font-size:14px;line-height:20px;color:#E2E8F0;margin-top:2px;">'
+            f'{esc(it["summary"])}{link}</div></td></tr>')
+    return (
+        f'<tr><td style="background:{c["navy"]};padding:18px 28px;">'
+        f'<div style="font-family:{SANS};font-size:11px;font-weight:700;letter-spacing:.1em;'
+        f'text-transform:uppercase;color:{c["accent_color"]};margin-bottom:4px;">Regulatory &amp; PTIRU updates</div>'
+        f'<div style="font-family:{SANS};font-size:12px;color:#94A3B8;margin-bottom:8px;">Across the BC private-college sector this week</div>'
+        f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'
+        f'</td></tr>')
 
 
 def news_block(news, c) -> str:
@@ -103,10 +121,13 @@ def segment_card(seg, c) -> str:
     badges = (pill(f'{int(seg["your_program_count"])} of your programs', c["accent_soft"], c["accent_color"], c)
               + '&nbsp;&nbsp;'
               + pill(f'{int(seg["competitor_total"])} competitors', c["surface_color"], c["muted_color"], c))
-    inner = (callout(seg.get("competitor_changes"), c, "What changed in this market",
-                     c["accent_soft"], c["accent_color"])
-             + competitors_table(seg.get("competitors"), seg["competitor_total"], c)
-             + news_block(seg.get("news"), c))
+    changes = seg.get("competitor_changes")
+    # LEAD with what competitors did, then industry news; roster is secondary context
+    lead = (callout(changes, c, f'What {seg["label"]} competitors did',
+                    c["accent_soft"], c["accent_color"])
+            if changes else no_changes_note(seg["label"], c))
+    inner = lead + news_block(seg.get("news"), c) + compact_roster(
+        seg.get("competitors"), seg["competitor_total"], c)
     return (
         f'<tr><td style="padding:0 0 16px;">'
         f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
@@ -126,7 +147,7 @@ def monogram(c) -> str:
             f'font-size:20px;font-weight:700;color:#ffffff;">BC</td></tr></table>')
 
 
-def render_email(payload: dict, cfg: dict, issue_date: str) -> str:
+def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) -> str:
     c = cfg
     name = esc(payload.get("contact_name") or "there")
     school = esc(payload["school_name"])
@@ -181,8 +202,10 @@ def render_email(payload: dict, cfg: dict, issue_date: str) -> str:
 
   <tr><td style="background:#ffffff;padding:8px 28px 0;"><table role="presentation" width="100%">{f'<tr><td style="padding-bottom:8px;">{own}</td></tr>' if own else ''}</table></td></tr>
 
-  <tr><td style="background:#ffffff;padding:12px 28px 4px;">
-    <div style="font-family:{SANS};font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:{c['muted_color']};border-bottom:2px solid {c['navy']};padding-bottom:8px;">Your markets this week</div>
+  {regulatory_section(regulatory, c)}
+
+  <tr><td style="background:#ffffff;padding:18px 28px 4px;">
+    <div style="font-family:{SANS};font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:{c['muted_color']};border-bottom:2px solid {c['navy']};padding-bottom:8px;">What your competitors did, by market</div>
   </td></tr>
   <tr><td style="background:#ffffff;padding:16px 28px 8px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{segments}</table></td></tr>
 
@@ -211,6 +234,7 @@ def main() -> None:
 
     data = json.loads(args.payloads.read_text(encoding="utf-8"))
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
+    regulatory = data.get("regulatory", [])
     issue_date = date.today().strftime("%B %d, %Y")
     out_dir = ROOT / "data" / "newsletters" / date.today().isoformat()
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -218,7 +242,7 @@ def main() -> None:
     written = []
     for payload in data["payloads"]:
         path = out_dir / f"{payload['email'].replace('@', '_at_').replace('/', '_')}.html"
-        path.write_text(render_email(payload, cfg, issue_date), encoding="utf-8")
+        path.write_text(render_email(payload, cfg, issue_date, regulatory), encoding="utf-8")
         written.append(path)
     print(f"Rendered {len(written)} email(s) -> {out_dir}")
     if args.open and written:

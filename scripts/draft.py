@@ -80,13 +80,47 @@ def segment_news(db: D.Backend, segment_key: str) -> list[dict]:
         (segment_key, NEWS_PER_SEGMENT))
 
 
-def index_changes(db: D.Backend, date_from: str, date_to: str) -> dict:
-    """Run the diff once and bucket every change by institution_num."""
+def index_changes(db: D.Backend, date_from: str, date_to: str) -> tuple[dict, list]:
+    """Run the diff once. Return (changes bucketed by institution_num, all changes)."""
     result = diffmod.run(db, date_from, date_to)
     by_num: dict[str, list] = defaultdict(list)
     for ch in result["changes"]:
         by_num[ch["institution_num"]].append({"type": ch["change_type"], "summary": ch["summary"]})
-    return by_num
+    return by_num, result["changes"]
+
+
+# PTIRU/regulatory change types that belong in the global section (sector-wide news)
+REGULATORY_TYPES = {"enforcement_action", "removed_institution", "new_institution",
+                    "cert_type_change", "cert_status_change"}
+
+
+def regulatory_updates(db: D.Backend, all_changes: list) -> list[dict]:
+    """Build the GLOBAL 'Regulatory & PTIRU updates' section (same for everyone):
+    PTIRU rule-page changes + sector-wide enforcement / closures / certification moves."""
+    items: list[dict] = []
+
+    # 1. PTIRU rule-page changes (compare the two most recent rule scans)
+    scans = [r["scan_date"] for r in db.rows(
+        "SELECT DISTINCT scan_date FROM rule_snapshots ORDER BY scan_date DESC")]
+    if len(scans) >= 2:
+        newer, older = scans[0], scans[1]
+        for r in db.rows("""
+            SELECT s.label, s.url FROM rule_snapshots a
+            JOIN rule_snapshots b ON a.source_key=b.source_key
+            JOIN rule_sources s ON s.source_key=a.source_key
+            WHERE a.scan_date=? AND b.scan_date=? AND a.content_hash IS NOT NULL
+              AND b.content_hash IS NOT NULL AND a.content_hash <> b.content_hash""",
+            (older, newer)):
+            items.append({"kind": "rule", "title": "PTIRU page updated",
+                          "summary": r["label"], "url": r["url"]})
+
+    # 2. sector-wide enforcement, closures, new entrants, certification changes
+    PRIORITY = {"enforcement_action": 0, "removed_institution": 1, "cert_status_change": 2,
+                "cert_type_change": 3, "new_institution": 4}
+    sector = [ch for ch in all_changes if ch["change_type"] in REGULATORY_TYPES]
+    for ch in sorted(sector, key=lambda c: PRIORITY.get(c["change_type"], 9)):
+        items.append({"kind": "ptiru", "title": ch["name"], "summary": ch["summary"]})
+    return items
 
 
 def build_payload(db, snap, sub, changes_by_num) -> dict:
@@ -148,7 +182,11 @@ def run(date_from, date_to, sqlite_path, out_path) -> None:
     db = D.open_backend(sqlite_path)
     try:
         snap = date_to or latest_snapshot(db)
-        changes_by_num = index_changes(db, date_from, date_to) if (date_from and date_to) else {}
+        if date_from and date_to:
+            changes_by_num, all_changes = index_changes(db, date_from, date_to)
+        else:
+            changes_by_num, all_changes = {}, []
+        regulatory = regulatory_updates(db, all_changes)
         subs = db.rows(
             "SELECT email, institution_num, contact_name FROM subscribers WHERE status <> 'unsubscribed'")
         if not subs:
@@ -161,8 +199,10 @@ def run(date_from, date_to, sqlite_path, out_path) -> None:
         "snapshot": snap,
         "diff_window": {"from": date_from, "to": date_to} if date_from else None,
         "recipient_count": len(payloads),
+        "regulatory": regulatory,
         "payloads": payloads,
     }, indent=2), encoding="utf-8")
+    print(f"Regulatory/PTIRU updates this period: {len(regulatory)}")
     print(f"Assembled {len(payloads)} per-recipient payload(s) -> {out_path}")
     if payloads:
         preview(payloads[0])
