@@ -1,0 +1,4 @@
+# PTI Tracker — Python dependencies (Python 3.11+)
+# stdlib covers urllib, sqlite3, csv, json, hashlib, concurrent.futures.
+psycopg[binary]>=3.1     # Supabase/Postgres driver (load_supabase.py, diff.py, ...)
+defusedxml>=0.7          # safe XML parsing for the news RSS scanner
