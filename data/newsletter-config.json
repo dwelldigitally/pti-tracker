@@ -26,7 +26,7 @@
   "from_email": "news@CHANGE-TO-YOUR-VERIFIED-DOMAIN.com",
   "sender_email": "hello@CHANGE-TO-YOUR-VERIFIED-DOMAIN.com",
   "unsubscribe_base": "https://gufmxxwoybmuoksgmpnx.supabase.co/functions/v1/unsubscribe",
-  "mailing_address": "PASTE YOUR REAL MAILING ADDRESS HERE, BC, Canada",
+  "mailing_address": "7079 195A St, Surrey, BC V4N 5Z6, Canada",
   "footer_note": "You are receiving this market brief because you operate a certified private training institution in BC. This is business-to-business market intelligence about your own segment.",
   "unsubscribe_token": "{$unsubscribe}"
 }
