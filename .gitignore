@@ -15,3 +15,5 @@ node_modules/
 *.db-shm
 data/test-diff.json
 data/newsletter-payloads.json
+data/newsletters/
+cut-newsletter*.png

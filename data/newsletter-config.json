@@ -1,0 +1,25 @@
+{
+  "publication_name": "BC Private College Intelligence",
+  "tagline": "Weekly market brief for certified BC career colleges",
+  "navy": "#0F172A",
+  "accent_color": "#0369A1",
+  "accent_soft": "#E0F2FE",
+  "ink_color": "#0F172A",
+  "muted_color": "#64748B",
+  "surface_color": "#F1F5F9",
+  "page_bg": "#E8ECF1",
+  "border_color": "#E2E8F0",
+  "danger_color": "#B91C1C",
+  "danger_soft": "#FEF2F2",
+  "banner": {
+    "image_url": "",
+    "link_url": "",
+    "alt": ""
+  },
+  "intro": "Here is what is moving in your markets this week — the schools you compete with, what changed, and the industry news that matters to your programs.",
+  "sender_name": "LearnLynk",
+  "sender_company": "Summitview Tech Inc.",
+  "mailing_address": "PASTE YOUR REAL MAILING ADDRESS HERE, BC, Canada",
+  "footer_note": "You are receiving this market brief because you operate a certified private training institution in BC. This is business-to-business market intelligence about your own segment.",
+  "unsubscribe_token": "{$unsubscribe}"
+}
