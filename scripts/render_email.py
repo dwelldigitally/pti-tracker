@@ -19,12 +19,15 @@ live in newsletter-config.json (banner image, headline, accent colour, address).
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
+import os
 import re
 import webbrowser
 from datetime import date
 from pathlib import Path
+from urllib.parse import quote
 
 import voice
 
@@ -41,6 +44,29 @@ WEB_FONT_URL = "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@
 
 def esc(s) -> str:
     return html.escape(str(s)) if s is not None else ""
+
+
+def apply_config_fonts(cfg: dict) -> None:
+    """Set the module font globals from config (used by main() and send.py)."""
+    global SERIF, SANS, WEB_FONT_URL
+    SERIF = cfg.get("heading_font", SERIF)
+    SANS = cfg.get("body_font", SANS)
+    WEB_FONT_URL = cfg.get("web_font_url", WEB_FONT_URL)
+
+
+def unsub_token(email: str) -> str:
+    secret = os.environ.get("UNSUBSCRIBE_SECRET", "dev-secret")
+    return hashlib.sha256((email + secret).encode("utf-8")).hexdigest()[:24]
+
+
+def unsubscribe_url(email: str, cfg: dict) -> str:
+    """Per-recipient one-click unsubscribe URL (CASL). Falls back to a mailto."""
+    base = cfg.get("unsubscribe_base") or ""
+    if base.startswith("http"):
+        return f"{base}?email={quote(email)}&token={unsub_token(email)}"
+    if base.startswith("mailto:"):
+        return base
+    return f"mailto:{cfg.get('sender_email', 'unsubscribe@example.com')}?subject=Unsubscribe%20{quote(email)}"
 
 
 def logo_url(website: str | None) -> str | None:
@@ -259,7 +285,7 @@ def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) ->
       {esc(c['footer_note'])}<br><br>
       <span style="color:#E2E8F0;font-weight:600;">{esc(c['sender_name'])}</span> &middot; {esc(c['sender_company'])}<br>
       {esc(c['mailing_address'])}<br>
-      <a href="{esc(c['unsubscribe_token'])}" style="color:#94A3B8;text-decoration:underline;">Unsubscribe</a>
+      <a href="{esc(unsubscribe_url(payload['email'], c))}" style="color:#94A3B8;text-decoration:underline;">Unsubscribe</a>
     </div>
   </td></tr>
 
@@ -277,11 +303,7 @@ def main() -> None:
 
     data = json.loads(args.payloads.read_text(encoding="utf-8"))
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
-    # fonts are config-driven
-    global SERIF, SANS, WEB_FONT_URL
-    SERIF = cfg.get("heading_font", SERIF)
-    SANS = cfg.get("body_font", SANS)
-    WEB_FONT_URL = cfg.get("web_font_url", WEB_FONT_URL)
+    apply_config_fonts(cfg)
     regulatory = data.get("regulatory", [])
     issue_date = date.today().strftime("%B %d, %Y")
     out_dir = ROOT / "data" / "newsletters" / date.today().isoformat()

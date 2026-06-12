@@ -217,8 +217,21 @@ def main() -> None:
     p.add_argument("--sqlite", type=Path, default=None, help="use a local SQLite file instead of Supabase")
     args = p.parse_args()
     if bool(args.date_from) != bool(args.date_to):
-        sys.exit("Provide both --from and --to, or neither (baseline mode).")
-    run(args.date_from, args.date_to, args.sqlite.resolve() if args.sqlite else None, args.out.resolve())
+        sys.exit("Provide both --from and --to, or neither (auto-detect).")
+    sqlite_path = args.sqlite.resolve() if args.sqlite else None
+    date_from, date_to = args.date_from, args.date_to
+    # auto-detect: diff the two most recent snapshots (so weekly + send stay consistent)
+    if not date_from and not date_to:
+        db = D.open_backend(sqlite_path)
+        try:
+            snaps = [r["snapshot_date"] for r in db.rows(
+                "SELECT snapshot_date FROM snapshots ORDER BY snapshot_date DESC")]
+        finally:
+            db.close()
+        if len(snaps) >= 2:
+            date_to, date_from = snaps[0], snaps[1]
+            print(f"Auto window: {date_from} -> {date_to}")
+    run(date_from, date_to, sqlite_path, args.out.resolve())
 
 
 if __name__ == "__main__":

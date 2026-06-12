@@ -77,9 +77,12 @@ def main() -> None:
         print("\nNo previous snapshot — baseline mode (roster + news, no change detection).")
         step("Assemble per-recipient payloads", "draft.py", "--out", "data/newsletter-payloads.json")
 
+    # render the briefs as a DRY RUN (no send) — this is what you review before approving
+    step("Render briefs for review (dry run)", "send.py")
+
     print(f"\n{'='*60}\n✓ Weekly run complete for '{snap}'.")
-    print("  Payloads: data/newsletter-payloads.json")
-    print("  Next: the MailerLite send step (once the account/template are set up).")
+    print("  Briefs to review: data/newsletters/<today>/index.html")
+    print("  To send after review: run the 'Send Newsletter' workflow (or: python scripts/send.py --send)")
 
 
 if __name__ == "__main__":

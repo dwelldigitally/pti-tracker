@@ -1,0 +1,34 @@
+name: Send Newsletter
+
+# The approval gate. The weekly run (Saturday) renders the briefs for review.
+# After you've reviewed them, click "Run workflow" here to actually send via Resend.
+# Requires: a "type SEND to confirm" input, plus RESEND_API_KEY + a verified
+# sending domain (newsletter-config.json from_email).
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: 'Type SEND to confirm you reviewed the briefs and want to send'
+        required: true
+        default: ""
+
+jobs:
+  send:
+    if: ${{ github.event.inputs.confirm == 'SEND' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Rebuild this week's payloads
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: python scripts/draft.py --out data/newsletter-payloads.json
+      - name: Send via Resend
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          UNSUBSCRIBE_SECRET: ${{ secrets.UNSUBSCRIBE_SECRET }}
+        run: python scripts/send.py --send
