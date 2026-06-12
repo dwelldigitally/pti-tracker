@@ -1,9 +1,9 @@
 {
   "publication_name": "BC Private College Intelligence",
   "tagline": "Weekly market brief for certified BC career colleges",
-  "web_font_url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap",
-  "heading_font": "'Plus Jakarta Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif",
-  "body_font": "-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
+  "web_font_url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap",
+  "heading_font": "'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif",
+  "body_font": "'Inter', -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
   "navy": "#0F172A",
   "accent_color": "#0369A1",
   "accent_soft": "#E0F2FE",
