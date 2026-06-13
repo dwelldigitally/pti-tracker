@@ -12,7 +12,10 @@ only, grouped by institution, ready to feed the per-segment newsletter draft.
 Director-SAFE change types (verifiable PTIRU facts — newsletter-eligible):
     new_institution, removed_institution, cert_type_change, cert_status_change,
     enforcement_action, new_program, removed_program, tuition_change,
-    program_count_change
+    program_count_change,
+    new_campus, closed_campus            (an existing school opens/closes a location)
+    program_to_new_campus, program_off_campus
+                                         (a program spreads to / leaves a campus)
 
 INTERNAL-ONLY (never in a director-facing email — homepage pixels lie):
     tech_signal_change  (reported separately, flagged, off by default)
@@ -24,6 +27,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from collections import defaultdict
 from pathlib import Path
 
 import pti_data as D
@@ -71,10 +75,18 @@ def fetch_enforcement(db: Backend, date: str) -> dict:
 
 def diff_institutions(old: dict, new: dict) -> list[dict]:
     changes = []
+    # institution_num sets tell us whether a new/removed campus belongs to a
+    # school we already knew (campus event) or a brand-new/departed school.
+    old_nums = {o["institution_num"] for o in old.values()}
+    new_nums = {n["institution_num"] for n in new.values()}
     for loc, n in new.items():
         if loc not in old:
-            changes.append(_change(n, "new_institution",
-                                   f"New registry entry: {n['name']} ({n['certificate_type']}) in {n['city']}"))
+            if n["institution_num"] in old_nums:
+                changes.append(_change(n, "new_campus",
+                                       f"Opened a new campus in {n['city']} ({n['name']})"))
+            else:
+                changes.append(_change(n, "new_institution",
+                                       f"New registry entry: {n['name']} ({n['certificate_type']}) in {n['city']}"))
             continue
         o = old[loc]
         if (o["certificate_type"] or "") != (n["certificate_type"] or ""):
@@ -92,8 +104,12 @@ def diff_institutions(old: dict, new: dict) -> list[dict]:
                                    before=pc_o, after=pc_n))
     for loc, o in old.items():
         if loc not in new:
-            changes.append(_change(o, "removed_institution",
-                                   f"Left the registry: {o['name']} ({o['certificate_type']}) in {o['city']}"))
+            if o["institution_num"] in new_nums:
+                changes.append(_change(o, "closed_campus",
+                                       f"Closed its {o['city']} campus ({o['name']})"))
+            else:
+                changes.append(_change(o, "removed_institution",
+                                       f"Left the registry: {o['name']} ({o['certificate_type']}) in {o['city']}"))
     return changes
 
 
@@ -120,6 +136,60 @@ def diff_programs(old: dict, new: dict, inst_by_num: dict) -> list[dict]:
         if key not in new:
             changes.append(_prog_change(num, inst_by_num, "removed_program",
                                         f"Program removed: {o['program_name']}"))
+    return changes
+
+
+def fetch_program_locations(db: Backend, date: str) -> list[dict]:
+    """Per-campus program rows. Empty for snapshots taken before this dataset
+    existed — the diff then simply yields no campus-program changes."""
+    return db.rows("""
+        SELECT institution_num, program_id, program_name, city
+        FROM program_locations WHERE snapshot_date=?""", (date,))
+
+
+# 'Distance' is a PTIRU delivery pseudo-location, not a physical campus.
+_NON_CAMPUS_CITIES = {"Distance", "Online", ""}
+
+
+def diff_program_locations(old_rows: list[dict], new_rows: list[dict],
+                           inst_by_num: dict) -> list[dict]:
+    """Detect a program spreading to a new campus, or being withdrawn from one.
+
+    Keyed by (institution_num, program_id, city). We only report when the program
+    already existed at OTHER campuses — a brand-new program is covered by
+    new_program, and a fully-removed program by removed_program, so this avoids
+    double-counting and isolates the genuinely campus-level news.
+    """
+    def key(r):
+        return (r["institution_num"], r["program_id"], r["city"])
+
+    old_keys = {key(r) for r in old_rows}
+    new_keys = {key(r) for r in new_rows}
+    old_cities, new_cities = defaultdict(set), defaultdict(set)
+    for r in old_rows:
+        old_cities[(r["institution_num"], r["program_id"])].add(r["city"])
+    for r in new_rows:
+        new_cities[(r["institution_num"], r["program_id"])].add(r["city"])
+    new_by_key = {key(r): r for r in new_rows}
+    old_by_key = {key(r): r for r in old_rows}
+
+    changes = []
+    for k in new_keys - old_keys:
+        num, pid, city = k
+        if city in _NON_CAMPUS_CITIES:
+            continue
+        if old_cities.get((num, pid)):  # program existed at other campuses already
+            r = new_by_key[k]
+            changes.append(_prog_change(num, inst_by_num, "program_to_new_campus",
+                f"'{r['program_name']}' now offered at the {city} campus", campus=city))
+    for k in old_keys - new_keys:
+        num, pid, city = k
+        if city in _NON_CAMPUS_CITIES:
+            continue
+        if new_cities.get((num, pid)):  # still offered elsewhere -> a campus withdrawal
+            r = old_by_key[k]
+            changes.append(_prog_change(num, inst_by_num, "program_off_campus",
+                f"'{r['program_name']}' no longer offered at the {city} campus", campus=city))
     return changes
 
 
@@ -209,6 +279,16 @@ def run(db: Backend, date_from: str, date_to: str) -> dict:
                              fetch_programs(db, date_to), inst_by_num_new)
     changes += diff_enforcement(fetch_enforcement(db, date_from),
                                 fetch_enforcement(db, date_to), inst_by_num_new)
+    changes += diff_program_locations(fetch_program_locations(db, date_from),
+                                      fetch_program_locations(db, date_to), inst_by_num_new)
+
+    # When a whole campus opens/closes, that is the headline — don't also emit a
+    # per-program line for every program at that campus (it's implied, and noisy).
+    campus_events = {(c["institution_num"], c["city"])
+                     for c in changes if c["change_type"] in ("new_campus", "closed_campus")}
+    changes = [c for c in changes if not (
+        c["change_type"] in ("program_to_new_campus", "program_off_campus")
+        and (c["institution_num"], c.get("campus")) in campus_events)]
 
     changes = collapse_institution_changes(changes)
 
