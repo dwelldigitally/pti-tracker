@@ -54,6 +54,10 @@ INSERTS = {
         competitor_systems, competitors, sis_lms, evidence
     ) VALUES (%s,%s,%s::jsonb,%s,%s::jsonb,%s::jsonb,%s::jsonb,%s::jsonb)
     ON CONFLICT DO NOTHING""",
+    "program_locations": """INSERT INTO program_locations (
+        snapshot_date, institution_num, program_id, program_name, status, city
+    ) VALUES (%s,%s,%s,%s,%s,%s)
+    ON CONFLICT DO NOTHING""",
 }
 
 

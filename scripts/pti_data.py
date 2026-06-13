@@ -134,6 +134,7 @@ FILE_SUFFIXES = {
     "competitors": "competitors-raw.json",
     "portal": "portal-full.json",
     "extras": "extras-raw.json",
+    "program_locations": "program-locations-raw.json",
 }
 
 _TAG_RE = re.compile(r"<[^>]+>")
@@ -210,6 +211,7 @@ def build_rows(source: Path, snapshot_date: str, log=print) -> dict:
     competitors = load_json(source, "competitors", required=False, log=log) or []
     portal = load_json(source, "portal", required=False, log=log) or []
     extras = load_json(source, "extras", required=False, log=log) or {}
+    program_locations = load_json(source, "program_locations", required=False, log=log) or []
 
     contacts_by_id = {c["id"]: c for c in contacts}
     prog_enf_by_id = {p["id"]: p for p in programs_enf}
@@ -225,8 +227,31 @@ def build_rows(source: Path, snapshot_date: str, log=print) -> dict:
         "enforcement": _enforcement_rows(snapshot_date, prog_enf_by_id, extras),
         "tech_signals": _tech_rows(
             snapshot_date, active_ids, techstack_by_id, competitors_by_id, portal_by_id),
+        "program_locations": _program_location_rows(snapshot_date, program_locations),
         "active_count": len(active_ids),
     }
+
+
+def _program_location_rows(snapshot_date, program_locations):
+    """One row per (program, campus-city). Dedupes repeated cities; drops blanks.
+    'Distance' is kept — PTIRU lists distance delivery as a pseudo-location."""
+    rows = []
+    for inst in program_locations:
+        num = inst.get("id")
+        for p in inst.get("programs", []):
+            pid = p.get("programID")
+            if not pid:
+                continue
+            name = clean_text(p.get("program"))
+            status = clean_text(p.get("status"))
+            seen = set()
+            for city in (p.get("offeredAt") or []):
+                city = (city or "").strip()
+                if not city or city in seen:
+                    continue
+                seen.add(city)
+                rows.append((snapshot_date, num, pid, name, status, city))
+    return rows
 
 
 def _institution_rows(snapshot_date, registry, contacts_by_id, prog_enf_by_id, active_ids):

@@ -130,6 +130,74 @@ def parse_history(html: str) -> list[dict]:
     return actions
 
 
+def strip_tags(s: str) -> str:
+    """Collapse tags + whitespace to a clean string."""
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s)).strip()
+
+
+def build_campuses(registry: list[dict]) -> list[dict]:
+    """Group active registry rows by ID-code into one record per institution
+    with its full campus list. PTIRU lists each campus as its own registry row
+    sharing the institution's ID-code (institutionNum), differing by locationId."""
+    by_code: dict[str, dict] = {}
+    for r in registry:
+        if r.get("certificateType") not in ACTIVE_TYPES:
+            continue
+        code = r.get("institutionNum")
+        nas = r.get("institutionNameAndStreet") or ""
+        m = re.search(r"<small[^>]*>(.*?)</small>", nas, re.S)
+        street = strip_tags(m.group(1)) if m else None
+        rec = by_code.setdefault(code, {"id": code, "name": r.get("institutionName"),
+                                        "campuses": []})
+        rec["campuses"].append({
+            "city": r.get("city"), "street": street,
+            "locationId": r.get("locationId"),
+            "certStatus": r.get("certificateStatus"),
+            "region": r.get("region"),
+        })
+    return list(by_code.values())
+
+
+def parse_program_locations(html: str, single_city: str | None = None) -> list[dict]:
+    """Parse /institution-program-details/<code>. PTIRU returns two layouts:
+
+    - Multi-campus: an #all-programs block where each program names the
+      campus-cities that offer it ("Offered at the following locations - ...").
+    - Single-campus: a #program-location-detail accordion of program panels with
+      no city list (there is only one campus). We fill offeredAt with single_city.
+    """
+    if 'id="all-programs"' in html:
+        block = re.search(r'id="all-programs"(.*)', html, re.S).group(1)
+        out = []
+        for pm in re.finditer(
+            r'panel-heading"\s+href="#([0-9A-Fa-f-]+)".*?'
+            r'program-name">\s*<strong>(.*?)</strong>.*?'
+            r'program-status">\s*<span>\s*Status:\s*(.*?)\s*</span>.*?'
+            r'program-locations">\s*<span>(.*?)</span>',
+            block, re.S,
+        ):
+            prog_id, name, status, loc_raw = pm.groups()
+            parts = re.split(r"</?br\s*/?>", loc_raw)
+            after = parts[1] if len(parts) > 1 else loc_raw
+            cities = [c.strip() for c in strip_tags(after).split(",") if c.strip()]
+            out.append({"programID": prog_id, "program": strip_tags(name),
+                        "status": strip_tags(status), "offeredAt": cities})
+        return out
+
+    # single-campus layout: program panels keyed by "<GUID>_all"
+    out = []
+    for pm in re.finditer(
+        r'panel-heading"\s+href="#([0-9A-Fa-f-]+)_all".*?'
+        r'accordian-heading">(.*?)<br>\s*<span[^>]*>\s*Status:\s*(.*?)\s*</span>',
+        html, re.S,
+    ):
+        prog_id, name, status = pm.groups()
+        out.append({"programID": prog_id, "program": strip_tags(name),
+                    "status": strip_tags(status),
+                    "offeredAt": [single_city] if single_city else []})
+    return out
+
+
 def _num(s):
     if not s:
         return None
@@ -211,11 +279,18 @@ def run(out_dir: Path, limit: int | None, skip_tuition: bool) -> None:
         }
         code = r["institutionNum"]
         plist = progs_by_code.get(code, [])
+        # per-campus program approvals + the campus-cities each program is offered at
+        try:
+            prog_html = fetch_html(f"/institution-program-details/{code}")
+            program_locations = parse_program_locations(prog_html, single_city=r.get("city"))
+        except Exception:
+            program_locations = []  # not fatal; brand-level programs still captured
         pe = {"id": code, "name": r.get("institutionName"),
               "enforcement": parse_history(html),
               "programCount": len(plist),
               "programs": [p.get("program") for p in plist],
-              "cips": sorted({p.get("cip") for p in plist if p.get("cip")})}
+              "cips": sorted({p.get("cip") for p in plist if p.get("cip")}),
+              "programLocations": program_locations}
         return contact, pe
 
     with cf.ThreadPoolExecutor(max_workers=WORKERS) as ex:
@@ -227,6 +302,25 @@ def run(out_dir: Path, limit: int | None, skip_tuition: bool) -> None:
     write(out_dir, "contacts", contacts)
     write(out_dir, "programs-enforcement", prog_enf)
     print(f"  contacts+enforcement: {len(contacts)} ({detail_errors} detail errors)")
+
+    # per-program campus mapping + approval status, as a standalone dataset
+    program_locations = [
+        {"id": pe["id"], "name": pe["name"], "programs": pe.get("programLocations", [])}
+        for pe in prog_enf
+    ]
+    write(out_dir, "program-locations", program_locations)
+    total_pl = sum(len(p["programs"]) for p in program_locations)
+    print(f"  program-locations: {total_pl} program rows with campus mapping")
+
+    # campus list per institution (multi-campus chains are collapsed elsewhere)
+    campuses = build_campuses(registry)
+    if limit:
+        keep = {r["institutionNum"] for r in active}
+        campuses = [c for c in campuses if c["id"] in keep]
+    write(out_dir, "campuses", campuses)
+    multi = sum(1 for c in campuses if len(c["campuses"]) > 1)
+    total_campuses = sum(len(c["campuses"]) for c in campuses)
+    print(f"  campuses: {total_campuses} across {len(campuses)} institutions ({multi} multi-campus)")
 
     if skip_tuition:
         print("  tuition: SKIPPED (--skip-tuition)")
