@@ -1,0 +1,2849 @@
+{
+ "generatedAt": "2026-06-13",
+ "totalActions": 69,
+ "byType": {
+  "Administrative Penalty": 26,
+  "Compliance Order": 29,
+  "Cancellation": 6,
+  "Refund Order": 1,
+  "Suspension": 7
+ },
+ "actions": [
+  {
+   "date": "2026-05-25",
+   "dateRaw": "May 25, 2026",
+   "school": "Glenn College",
+   "institutionNum": "ID-04356",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Business & Management",
+    "ESL / Language",
+    "Hospitality & Tourism"
+   ],
+   "details": "Glenn College (ID-04356) has contravened Private Training Regulation 41(6)(b) and 41(6)(d) by failing to ensure work experience activities are directly related to program learning objectives and regular written evaluations of the student."
+  },
+  {
+   "date": "2026-05-25",
+   "dateRaw": "May 25, 2026",
+   "school": "Glenn College",
+   "institutionNum": "ID-04356",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Business & Management",
+    "ESL / Language",
+    "Hospitality & Tourism"
+   ],
+   "details": "Glenn College (ID-04356) contravened 18(2)(b) of the Private Training Regulation, by failing to maintain course outlines, a curriculum and program outlines that enable students to meet the learning objectives of the following programs:\n? Hospitality Fundamentals 200\n? Hospitality Management Diploma\n? Digital Marketing Fundamentals 200\n? Digital Marketing Fundamentals 400"
+  },
+  {
+   "date": "2026-05-14",
+   "dateRaw": "May 14, 2026",
+   "school": "Ascentia Career Institute",
+   "institutionNum": "ID-03500",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Kelowna",
+   "segments": [
+    "Dental Assisting",
+    "Massage Therapy"
+   ],
+   "details": "Ascentia Career Institute (ID-03500) has contravened 13(c) of the Private Training Act by failing to comply with a condition on its certificate."
+  },
+  {
+   "date": "2026-05-06",
+   "dateRaw": "May 06, 2026",
+   "school": "International Gateway Language Academy & College - Kelowna",
+   "institutionNum": "ID-04650",
+   "actionType": "Cancellation",
+   "isClosure": true,
+   "city": null,
+   "segments": [],
+   "details": null
+  },
+  {
+   "date": "2026-03-12",
+   "dateRaw": "March 12, 2026",
+   "school": "Eclipse College",
+   "institutionNum": "ID-04464",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "North Vancouver",
+   "segments": [
+    "Social & Community Services"
+   ],
+   "details": "Eclipse College (ID-04464 has contravened 41(2) of the Private Training Act by making representations on its website which are false, deceptive or misleading."
+  },
+  {
+   "date": "2026-03-02",
+   "dateRaw": "March 02, 2026",
+   "school": "Canadian Flight Centre",
+   "institutionNum": "ID-00728",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Pitt Meadows",
+   "segments": [
+    "Aviation & Piloting"
+   ],
+   "details": "Canadian Flight Centre (ID-00728) has contravened 24(5)(b) of the Private Training Regulation by failing to include a list of any other mandatory fees the institution may require a student to pay other than in respect of an approved program of instruction on a student enrolment contract."
+  },
+  {
+   "date": "2026-03-02",
+   "dateRaw": "March 02, 2026",
+   "school": "Elevare Career Institute",
+   "institutionNum": "ID-03501",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Kelowna",
+   "segments": [
+    "Health Care Assistant",
+    "ESL / Language",
+    "Pharmacy"
+   ],
+   "details": "Elevare Career Institute (ID-03501) has contravened 18(2)(a)(i) of the Private Training Regulation by failing to ensure students meet admission requirements prior to enrolling in an approved program."
+  },
+  {
+   "date": "2026-02-05",
+   "dateRaw": "February 05, 2026",
+   "school": "Guildford College",
+   "institutionNum": "ID-04470",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Surrey",
+   "segments": [
+    "Accounting & Finance",
+    "Business & Management"
+   ],
+   "details": "Guildford College (ID-04470) has contravened 41(2) of the Private Training Act by making representations on its website which are false, deceptive or misleading."
+  },
+  {
+   "date": "2026-02-05",
+   "dateRaw": "February 05, 2026",
+   "school": "Guildford College",
+   "institutionNum": "ID-04470",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Surrey",
+   "segments": [
+    "Accounting & Finance",
+    "Business & Management"
+   ],
+   "details": "Guildford College (ID-04470) has contravened 28 of the Private Training\nRegulation by failing to establish a compliant tuition refund policy."
+  },
+  {
+   "date": "2026-02-05",
+   "dateRaw": "February 05, 2026",
+   "school": "Guildford College",
+   "institutionNum": "ID-04470",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Surrey",
+   "segments": [
+    "Accounting & Finance",
+    "Business & Management"
+   ],
+   "details": "Guildford College (ID-04470) has contravened 28 of the Private Training\nRegulation by failing to establish a compliant tuition refund policy."
+  },
+  {
+   "date": "2026-02-05",
+   "dateRaw": "February 05, 2026",
+   "school": "Guildford College",
+   "institutionNum": "ID-04470",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Surrey",
+   "segments": [
+    "Accounting & Finance",
+    "Business & Management"
+   ],
+   "details": "Guildford College (ID-04470) has contravened 28 of the Private Training\nRegulation by failing to establish a compliant tuition refund policy."
+  },
+  {
+   "date": "2026-02-02",
+   "dateRaw": "February 02, 2026",
+   "school": "Metro Vancouver Community College",
+   "institutionNum": "ID-04600",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Richmond",
+   "segments": [
+    "Hospitality & Tourism"
+   ],
+   "details": "Metro Vancouver Community College (ID-04600) has contravened 21(2)(b)\nof the Private Training Regulation by failing to ensure an instructor of an\napproved program meets prescribed minimum requirements."
+  },
+  {
+   "date": "2026-01-29",
+   "dateRaw": "January 29, 2026",
+   "school": "Language Studies International",
+   "institutionNum": "ID-03972",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "ESL / Language"
+   ],
+   "details": "Language Studies International (ID-03972) has contravened 21(2)(c) of the Private Training Regulation by hiring instructors of an approved program\nthat did not, at the time of hire, meet prescribed minimum requirements."
+  },
+  {
+   "date": "2026-01-21",
+   "dateRaw": "January 21, 2026",
+   "school": "Ameridian Pacific College",
+   "institutionNum": "ID-04200",
+   "actionType": "Cancellation",
+   "isClosure": true,
+   "city": null,
+   "segments": [],
+   "details": null
+  },
+  {
+   "date": "2026-01-21",
+   "dateRaw": "January 21, 2026",
+   "school": "Canada Aviation Academy",
+   "institutionNum": "ID-03858",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Abbotsford",
+   "segments": [
+    "Aviation & Piloting"
+   ],
+   "details": "Canada Aviation Academy (ID-03858) has contravened 19 of the Private Training Act by failing to establish a dispute resolution process that meets regulatory standards."
+  },
+  {
+   "date": "2025-12-16",
+   "dateRaw": "December 16, 2025",
+   "school": "DEA Canadian College",
+   "institutionNum": "ID-04255",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "North Vancouver",
+   "segments": [
+    "Web & Technology",
+    "Marketing",
+    "Business & Management",
+    "ESL / Language",
+    "Hospitality & Tourism",
+    "Accounting & Finance",
+    "Aesthetics & Beauty",
+    "Medical Office & Admin",
+    "Pharmacy"
+   ],
+   "details": "DEA Canadian College (ID-04255) has contravened 41(2) of the Private Training Act by making representations on its website which are false, misleading or deceptive."
+  },
+  {
+   "date": "2025-12-15",
+   "dateRaw": "December 15, 2025",
+   "school": "Eton College",
+   "institutionNum": "ID-03111",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Web & Technology",
+    "Accounting & Finance",
+    "Business & Management",
+    "ESL / Language",
+    "Medical Office & Admin",
+    "Hospitality & Tourism"
+   ],
+   "details": "Institution has contravened 37(3)(g) and 37(4)(a) of the Private Training Regulation by failing to include, in student records, evidence the student has met admission requirements and copies of work experience agreements."
+  },
+  {
+   "date": "2025-12-15",
+   "dateRaw": "December 15, 2025",
+   "school": "Eton College",
+   "institutionNum": "ID-03111",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Web & Technology",
+    "Accounting & Finance",
+    "Business & Management",
+    "ESL / Language",
+    "Medical Office & Admin",
+    "Hospitality & Tourism"
+   ],
+   "details": "Institution has contravened 37(3)(g) and 37(4)(a) of the Private Training Regulation by failing to include, in student records, evidence the student has met admission requirements and copies of work experience agreements."
+  },
+  {
+   "date": "2025-12-15",
+   "dateRaw": "December 15, 2025",
+   "school": "Eton College",
+   "institutionNum": "ID-03111",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Web & Technology",
+    "Accounting & Finance",
+    "Business & Management",
+    "ESL / Language",
+    "Medical Office & Admin",
+    "Hospitality & Tourism"
+   ],
+   "details": "Institution has contravened 37(3)(g) and 37(4)(a) of the Private Training Regulation by failing to include, in student records, evidence the student has met admission requirements and copies of work experience agreements."
+  },
+  {
+   "date": "2025-12-08",
+   "dateRaw": "December 08, 2025",
+   "school": "Dorset College",
+   "institutionNum": "ID-02677",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Surrey",
+   "segments": [
+    "ESL / Language",
+    "Hospitality & Tourism"
+   ],
+   "details": "Dorset College (ID-02677) contravened 42(1) of the Private Training Act of the Private Training Regulation by making false and misleading representations on its website."
+  },
+  {
+   "date": "2025-12-05",
+   "dateRaw": "December 05, 2025",
+   "school": "GEOS Languages Plus",
+   "institutionNum": "ID-03954",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "ESL / Language"
+   ],
+   "details": "GEOS Languages Plus (ID-03954) has contravened section 18(2)(f) of the Private Training Regulation by failing to ensure students enrolled in programs with 40 hours or more of instructional time receive written evaluations on a regular basis and at least once before 30% of the instructional hours of the program have been provided."
+  },
+  {
+   "date": "2025-12-05",
+   "dateRaw": "December 05, 2025",
+   "school": "GEOS Languages Plus",
+   "institutionNum": "ID-03954",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "ESL / Language"
+   ],
+   "details": "GEOS Languages Plus (ID-03954) has contravened section 17(2)(j) of the Private Training Regulation by failing to ensure information posted in on its website is accurate and current."
+  },
+  {
+   "date": "2025-12-05",
+   "dateRaw": "December 05, 2025",
+   "school": "GEOS Languages Plus",
+   "institutionNum": "ID-03954",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "ESL / Language"
+   ],
+   "details": "GEOS Languages Plus (ID-03954) has contravened section 17(2)(j) of the Private Training Regulation by failing to ensure information posted in on its website is accurate and current."
+  },
+  {
+   "date": "2025-12-05",
+   "dateRaw": "December 05, 2025",
+   "school": "GEOS Languages Plus",
+   "institutionNum": "ID-03954",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "ESL / Language"
+   ],
+   "details": "GEOS Languages Plus (ID-03954) has contravened section 17(2)(j) of the Private Training Regulation by failing to ensure information posted in on its website is accurate and current."
+  },
+  {
+   "date": "2025-12-05",
+   "dateRaw": "December 05, 2025",
+   "school": "GEOS Languages Plus",
+   "institutionNum": "ID-03954",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "ESL / Language"
+   ],
+   "details": "GEOS Languages Plus (ID-03954) has contravened section 17(2)(j) of the Private Training Regulation by failing to ensure information posted in on its website is accurate and current."
+  },
+  {
+   "date": "2025-12-01",
+   "dateRaw": "December 01, 2025",
+   "school": "Davis Academy",
+   "institutionNum": "ID-04243",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Business & Management",
+    "ESL / Language"
+   ],
+   "details": "EduGlobal College (ID-04243) has contravened section 41(2) of the Private Training Act by engaging in advertising that is false, deceptive or misleading."
+  },
+  {
+   "date": "2025-11-17",
+   "dateRaw": "November 17, 2025",
+   "school": "Canada Aviation Academy",
+   "institutionNum": "ID-03858",
+   "actionType": "Refund Order",
+   "isClosure": false,
+   "city": "Abbotsford",
+   "segments": [
+    "Aviation & Piloting"
+   ],
+   "details": "Canada Aviation Academy (ID-03858) has enrolled a student into an approved program of instruction without the student having first met the admission requirements for the program, in contravention of Private Training Regulation 18(2)(a)(i).  Pursuant to Private Training Regulation 31(c)"
+  },
+  {
+   "date": "2025-11-14",
+   "dateRaw": "November 14, 2025",
+   "school": "Kosmetae Academy",
+   "institutionNum": "ID-00638",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Abbotsford",
+   "segments": [
+    "Aesthetics & Beauty"
+   ],
+   "details": "Kosmetae Academy (ID-00638) has contravened sections 28 and 17(k) of the Private Training Regulation by failing to establish and post a compliant tuition refund policy on its website."
+  },
+  {
+   "date": "2025-10-08",
+   "dateRaw": "October 08, 2025",
+   "school": "Pacific Link College",
+   "institutionNum": "ID-03881",
+   "actionType": "Cancellation",
+   "isClosure": true,
+   "city": null,
+   "segments": [],
+   "details": null
+  },
+  {
+   "date": "2025-07-30",
+   "dateRaw": "July 30, 2025",
+   "school": "Glenn College",
+   "institutionNum": "ID-04356",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Business & Management",
+    "ESL / Language",
+    "Hospitality & Tourism"
+   ],
+   "details": "Glenn College (ID-04356) contravened 18(2)(b) of the Private Training Regulation, by failing to maintain course outlines, a curriculum and program outlines that enable students to meet the learning objectives of the following programs:\n? Hospitality Fundamentals 200\n? Hospitality Management Diploma\n? Digital Marketing Fundamentals 200\n? Digital Marketing Fundamentals 400"
+  },
+  {
+   "date": "2025-07-30",
+   "dateRaw": "July 30, 2025",
+   "school": "Glenn College",
+   "institutionNum": "ID-04356",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Business & Management",
+    "ESL / Language",
+    "Hospitality & Tourism"
+   ],
+   "details": "Glenn College (ID-04356) contravened 18(2)(b) of the Private Training Regulation, by failing to maintain course outlines, a curriculum and program outlines that enable students to meet the learning objectives of the following programs:\n? Hospitality Fundamentals 200\n? Hospitality Management Diploma\n? Digital Marketing Fundamentals 200\n? Digital Marketing Fundamentals 400"
+  },
+  {
+   "date": "2025-07-30",
+   "dateRaw": "July 30, 2025",
+   "school": "Glenn College",
+   "institutionNum": "ID-04356",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Business & Management",
+    "ESL / Language",
+    "Hospitality & Tourism"
+   ],
+   "details": "Glenn College (ID-04356) contravened 18(2)(b) of the Private Training Regulation, by failing to maintain course outlines, a curriculum and program outlines that enable students to meet the learning objectives of the following programs:\n? Hospitality Fundamentals 200\n? Hospitality Management Diploma\n? Digital Marketing Fundamentals 200\n? Digital Marketing Fundamentals 400"
+  },
+  {
+   "date": "2025-07-30",
+   "dateRaw": "July 30, 2025",
+   "school": "Glenn College",
+   "institutionNum": "ID-04356",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Business & Management",
+    "ESL / Language",
+    "Hospitality & Tourism"
+   ],
+   "details": "Glenn College (ID-04356) has contravened Private Training Regulation 41(6)(b) and 41(6)(d) by failing to ensure work experience activities are directly related to program learning objectives and regular written evaluations of the student."
+  },
+  {
+   "date": "2025-07-30",
+   "dateRaw": "July 30, 2025",
+   "school": "Glenn College",
+   "institutionNum": "ID-04356",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Business & Management",
+    "ESL / Language",
+    "Hospitality & Tourism"
+   ],
+   "details": "Glenn College (ID-04356) has contravened Private Training Regulation 41(6)(b) and 41(6)(d) by failing to ensure work experience activities are directly related to program learning objectives and regular written evaluations of the student."
+  },
+  {
+   "date": "2025-07-17",
+   "dateRaw": "July 17, 2025",
+   "school": "Vancouver Churchill College",
+   "institutionNum": "ID-04693",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Burnaby",
+   "segments": [
+    "Business & Management",
+    "Early Childhood Education",
+    "ESL / Language",
+    "Health Care Assistant",
+    "Hospitality & Tourism",
+    "Social & Community Services"
+   ],
+   "details": "Vancouver Churchill College (ID-04693) contravened 41(2) of the Private Training Act by engaging in making representations or advertisements that are false, misleading or deceptive."
+  },
+  {
+   "date": "2025-07-17",
+   "dateRaw": "July 17, 2025",
+   "school": "Vancouver Churchill College",
+   "institutionNum": "ID-04693",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Burnaby",
+   "segments": [
+    "Business & Management",
+    "Early Childhood Education",
+    "ESL / Language",
+    "Health Care Assistant",
+    "Hospitality & Tourism",
+    "Social & Community Services"
+   ],
+   "details": "Vancouver Churchill College (ID-04693) has contravened 13(c) of the Private Training Act [Act] by failing to comply with a condition attached to its certificate in relation to the advertising of its Early Childhood Education Assistant program."
+  },
+  {
+   "date": "2025-07-17",
+   "dateRaw": "July 17, 2025",
+   "school": "Vancouver Churchill College",
+   "institutionNum": "ID-04693",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Burnaby",
+   "segments": [
+    "Business & Management",
+    "Early Childhood Education",
+    "ESL / Language",
+    "Health Care Assistant",
+    "Hospitality & Tourism",
+    "Social & Community Services"
+   ],
+   "details": "Vancouver Churchill College (ID-04693) has contravened 13(c) of the Private Training Act [Act] by failing to comply with a condition attached to its certificate in relation to the advertising of its Early Childhood Education Assistant program."
+  },
+  {
+   "date": "2025-07-17",
+   "dateRaw": "July 17, 2025",
+   "school": "Vancouver Churchill College",
+   "institutionNum": "ID-04693",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Burnaby",
+   "segments": [
+    "Business & Management",
+    "Early Childhood Education",
+    "ESL / Language",
+    "Health Care Assistant",
+    "Hospitality & Tourism",
+    "Social & Community Services"
+   ],
+   "details": "Vancouver Churchill College (ID-04693) has contravened 13(c) of the Private Training Act [Act] by failing to comply with a condition attached to its certificate in relation to the advertising of its Early Childhood Education Assistant program."
+  },
+  {
+   "date": "2025-07-16",
+   "dateRaw": "July 16, 2025",
+   "school": "Dominion Herbal College",
+   "institutionNum": "ID-00283",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Burnaby",
+   "segments": [],
+   "details": "Dominion Herbal College (ID-00283) has contravened 41(2) of the Private Training Act by making statements on its website that are false, deceptive or misleading."
+  },
+  {
+   "date": "2025-07-16",
+   "dateRaw": "July 16, 2025",
+   "school": "Dominion Herbal College",
+   "institutionNum": "ID-00283",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Burnaby",
+   "segments": [],
+   "details": "Dominion Herbal College (ID-00283) has contravened 41(4) Private Training Regulation by failing to enter into agreements with both the host organization and the student in respect of a work experience component."
+  },
+  {
+   "date": "2025-07-04",
+   "dateRaw": "July 04, 2025",
+   "school": "Universal Learning Institute",
+   "institutionNum": "ID-01606",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Richmond",
+   "segments": [
+    "Accounting & Finance",
+    "Business & Management",
+    "Health Care Assistant",
+    "Office Administration",
+    "ESL / Language",
+    "International Business",
+    "Hospitality & Tourism",
+    "Medical Office & Admin"
+   ],
+   "details": "The Institution contravened Private Training Act [PTA] 41(2) by engaging in advertising that is false, deceptive or misleading by posting images on its website that depict a false image of the Institution?s facilities."
+  },
+  {
+   "date": "2025-03-18",
+   "dateRaw": "March 18, 2025",
+   "school": "Canada College of Arts & Business",
+   "institutionNum": "ID-04225",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Accounting & Finance",
+    "ESL / Language",
+    "Hospitality & Tourism"
+   ],
+   "details": "Canada College of Arts & Business (ID-04225) has contravened 41(6)(b) of the Private Training Regulation by failing to ensure work experience components include activities that are directly related to program learning objectives."
+  },
+  {
+   "date": "2025-03-18",
+   "dateRaw": "March 18, 2025",
+   "school": "Western British Columbia Polytechnic College",
+   "institutionNum": "ID-03792",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Richmond",
+   "segments": [
+    "Business & Management",
+    "ESL / Language",
+    "Web & Technology"
+   ],
+   "details": "Western British Columbia Polytechnic College (ID-03792) has contravened 21(2)(b) of the Private Training Regulation by failing to ensure instructors of approved programs meet minimum qualifications."
+  },
+  {
+   "date": "2025-03-18",
+   "dateRaw": "March 18, 2025",
+   "school": "Western British Columbia Polytechnic College",
+   "institutionNum": "ID-03792",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Richmond",
+   "segments": [
+    "Business & Management",
+    "ESL / Language",
+    "Web & Technology"
+   ],
+   "details": "Western British Columbia Polytechnic College (ID-03792) has contravened 21(2)(b) of the Private Training Regulation by failing to ensure instructors of approved programs meet minimum qualifications."
+  },
+  {
+   "date": "2025-03-18",
+   "dateRaw": "March 18, 2025",
+   "school": "Vancouver Lions Gate College Inc.",
+   "institutionNum": "ID-03951",
+   "actionType": "Suspension",
+   "isClosure": false,
+   "city": null,
+   "segments": [],
+   "details": null
+  },
+  {
+   "date": "2025-02-11",
+   "dateRaw": "February 11, 2025",
+   "school": "Insignia College",
+   "institutionNum": "ID-03468",
+   "actionType": "Suspension",
+   "isClosure": false,
+   "city": "Delta",
+   "segments": [
+    "Human Resources",
+    "ESL / Language",
+    "Aviation & Piloting",
+    "Social & Community Services"
+   ],
+   "details": "With respect to the delivery of the Hospitality Management Diploma Program, the Program, as delivered by the Institution, does not enable students to meet the learning objectives, in contravention of PTR 18(2)(b) and 18(2)(c)(i)."
+  },
+  {
+   "date": "2025-02-10",
+   "dateRaw": "February 10, 2025",
+   "school": "Canadian Tourism College",
+   "institutionNum": "ID-00304",
+   "actionType": "Cancellation",
+   "isClosure": true,
+   "city": null,
+   "segments": [],
+   "details": null
+  },
+  {
+   "date": "2025-01-21",
+   "dateRaw": "January 21, 2025",
+   "school": "Sterling College",
+   "institutionNum": "ID-03967",
+   "actionType": "Cancellation",
+   "isClosure": true,
+   "city": null,
+   "segments": [],
+   "details": null
+  },
+  {
+   "date": "2025-01-10",
+   "dateRaw": "January 10, 2025",
+   "school": "Excel Career College",
+   "institutionNum": "ID-00221",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Courtenay",
+   "segments": [
+    "Security & Protective Services",
+    "Web & Technology",
+    "Dental Assisting",
+    "Business & Management",
+    "ESL / Language",
+    "Accounting & Finance",
+    "Medical Office & Admin",
+    "Office Administration",
+    "Paralegal & Legal",
+    "Pharmacy",
+    "Social & Community Services",
+    "Supply Chain & Logistics"
+   ],
+   "details": "Excel Career College (ID-00221) has contravened 21(2)(b) of the Private Training Regulation by failing to ensure an instructor of an approved program meets minimum qualifications."
+  },
+  {
+   "date": "2024-12-11",
+   "dateRaw": "December 11, 2024",
+   "school": "Canadian Tourism College",
+   "institutionNum": "ID-00304",
+   "actionType": "Suspension",
+   "isClosure": false,
+   "city": null,
+   "segments": [],
+   "details": null
+  },
+  {
+   "date": "2024-12-02",
+   "dateRaw": "December 02, 2024",
+   "school": "Sterling College",
+   "institutionNum": "ID-03967",
+   "actionType": "Suspension",
+   "isClosure": false,
+   "city": null,
+   "segments": [],
+   "details": null
+  },
+  {
+   "date": "2024-11-06",
+   "dateRaw": "November 06, 2024",
+   "school": "Canadian Tourism College",
+   "institutionNum": "ID-00304",
+   "actionType": "Suspension",
+   "isClosure": false,
+   "city": null,
+   "segments": [],
+   "details": null
+  },
+  {
+   "date": "2024-11-06",
+   "dateRaw": "November 06, 2024",
+   "school": "Westminster College",
+   "institutionNum": "ID-03498",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Surrey",
+   "segments": [
+    "Business & Management",
+    "Social & Community Services"
+   ],
+   "details": "Westminster College (ID-03498) is contravening 41(2) of the Private Training Act by engaging in advertising that is false, deceptive and misleading."
+  },
+  {
+   "date": "2024-10-30",
+   "dateRaw": "October 30, 2024",
+   "school": "Capital College",
+   "institutionNum": "ID-03126",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Richmond",
+   "segments": [
+    "ESL / Language",
+    "Business & Management",
+    "Social & Community Services",
+    "Marketing",
+    "Web & Technology",
+    "Early Childhood Education",
+    "Hospitality & Tourism",
+    "Office Administration"
+   ],
+   "details": "Capital College (ID-03126) has contravened 19 of the Private Training Act by failing to establish a dispute resolution process for student complaints that meets regulatory standards."
+  },
+  {
+   "date": "2024-10-29",
+   "dateRaw": "October 29, 2024",
+   "school": "Sterling College",
+   "institutionNum": "ID-03967",
+   "actionType": "Suspension",
+   "isClosure": false,
+   "city": null,
+   "segments": [],
+   "details": null
+  },
+  {
+   "date": "2024-10-18",
+   "dateRaw": "October 18, 2024",
+   "school": "North South College of Business and Technology Inc.",
+   "institutionNum": "ID-04638",
+   "actionType": "Cancellation",
+   "isClosure": true,
+   "city": null,
+   "segments": [],
+   "details": null
+  },
+  {
+   "date": "2024-09-04",
+   "dateRaw": "September 04, 2024",
+   "school": "Crescent Bay College Inc.",
+   "institutionNum": "ID-04538",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Surrey",
+   "segments": [],
+   "details": "Cambie College (ID-04538) has contravened section 41(2) of the Private\nTraining Act by engaging in advertising that is false, misleading or\ndeceptive."
+  },
+  {
+   "date": "2024-08-08",
+   "dateRaw": "August 08, 2024",
+   "school": "VCAD",
+   "institutionNum": "ID-03581",
+   "actionType": "Suspension",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Animation & Digital Arts",
+    "Acting & Performing Arts",
+    "Interior Design",
+    "Web & Technology"
+   ],
+   "details": "VCAD (ID-03581) has contravened 21(2)(b) of the Private Training Regulation by failing to ensure instructors meet minimum qualifications."
+  },
+  {
+   "date": "2024-07-26",
+   "dateRaw": "July 26, 2024",
+   "school": "Vancouver International College",
+   "institutionNum": "ID-03977",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Office Administration",
+    "Marketing",
+    "Business & Management",
+    "ESL / Language"
+   ],
+   "details": "Vancouver International College (ID-03977), has contravened s.14 (1) (b) of the Private Training Act and s. 57 (d) of the Private Training Regulation by implementing a change in the location from which a program is offered without obtaining the prior consent of the registrar."
+  },
+  {
+   "date": "2024-07-18",
+   "dateRaw": "July 18, 2024",
+   "school": "Ashton College",
+   "institutionNum": "ID-02275",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Accounting & Finance",
+    "Human Resources",
+    "Culinary & Food Service",
+    "Business & Management",
+    "Social & Community Services",
+    "ESL / Language",
+    "Office Administration",
+    "Medical Office & Admin"
+   ],
+   "details": "Ashton College (ID-02275) has contravened section 41(2) of the Private Training Act by engaging in advertising that is false, deceptive and misleading."
+  },
+  {
+   "date": "2024-07-12",
+   "dateRaw": "July 12, 2024",
+   "school": "CDI College of Business, Technology & Health Care",
+   "institutionNum": "ID-03162",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "New Westminster",
+   "segments": [
+    "Accounting & Finance",
+    "Business & Management",
+    "Dental Assisting",
+    "Web & Technology",
+    "Early Childhood Education",
+    "Animation & Digital Arts",
+    "Health Care Assistant",
+    "Hospitality & Tourism",
+    "Human Resources",
+    "Office Administration",
+    "Security & Protective Services",
+    "Supply Chain & Logistics",
+    "Medical Office & Admin",
+    "Paralegal & Legal",
+    "Pharmacy",
+    "Massage Therapy",
+    "Social & Community Services"
+   ],
+   "details": "CDI College of Business, Technology & Health Care (ID-03162) has contravened 18(2)(a)(ii) of the Private Training Regulation by failing to maintain admission requirements that make it likely that a student who meets those requirements will meet learning objectives of the program. The Registrar is ordering the institution to submit a copy of its updated admissions tests and admission requirements, including the English Language Proficiency Policy by August 12, 2024."
+  },
+  {
+   "date": "2024-07-12",
+   "dateRaw": "July 12, 2024",
+   "school": "CDI College of Business, Technology & Health Care",
+   "institutionNum": "ID-03162",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "New Westminster",
+   "segments": [
+    "Accounting & Finance",
+    "Business & Management",
+    "Dental Assisting",
+    "Web & Technology",
+    "Early Childhood Education",
+    "Animation & Digital Arts",
+    "Health Care Assistant",
+    "Hospitality & Tourism",
+    "Human Resources",
+    "Office Administration",
+    "Security & Protective Services",
+    "Supply Chain & Logistics",
+    "Medical Office & Admin",
+    "Paralegal & Legal",
+    "Pharmacy",
+    "Massage Therapy",
+    "Social & Community Services"
+   ],
+   "details": "CDI College of Business, Technology & Health Care (ID-03162) has contravened 21(2)(b) of the Private Training Regulation by failing to ensure instructors meet minimum qualifications. CDI College of Business, Technology & Health Care must pay $1000 no later than 30 days after service of the administrative penalty (Private Training Act 33; Fees and Student Tuition Protection Fund Regulation 28(2)(b)."
+  },
+  {
+   "date": "2024-07-12",
+   "dateRaw": "July 12, 2024",
+   "school": "CDI College of Business, Technology & Health Care",
+   "institutionNum": "ID-03162",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "New Westminster",
+   "segments": [
+    "Accounting & Finance",
+    "Business & Management",
+    "Dental Assisting",
+    "Web & Technology",
+    "Early Childhood Education",
+    "Animation & Digital Arts",
+    "Health Care Assistant",
+    "Hospitality & Tourism",
+    "Human Resources",
+    "Office Administration",
+    "Security & Protective Services",
+    "Supply Chain & Logistics",
+    "Medical Office & Admin",
+    "Paralegal & Legal",
+    "Pharmacy",
+    "Massage Therapy",
+    "Social & Community Services"
+   ],
+   "details": "CDI College of Business, Technology & Health Care (ID-03162) has contravened 18(2)(a)(ii) of the Private Training Regulation by failing to maintain admission requirements that make it likely that a student who meets those requirements will meet learning objectives of the program. The Registrar is ordering the institution to submit a copy of its updated admissions tests and admission requirements, including the English Language Proficiency Policy by August 12, 2024."
+  },
+  {
+   "date": "2024-07-12",
+   "dateRaw": "July 12, 2024",
+   "school": "CDI College of Business, Technology & Health Care",
+   "institutionNum": "ID-03162",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "New Westminster",
+   "segments": [
+    "Accounting & Finance",
+    "Business & Management",
+    "Dental Assisting",
+    "Web & Technology",
+    "Early Childhood Education",
+    "Animation & Digital Arts",
+    "Health Care Assistant",
+    "Hospitality & Tourism",
+    "Human Resources",
+    "Office Administration",
+    "Security & Protective Services",
+    "Supply Chain & Logistics",
+    "Medical Office & Admin",
+    "Paralegal & Legal",
+    "Pharmacy",
+    "Massage Therapy",
+    "Social & Community Services"
+   ],
+   "details": "CDI College of Business, Technology & Health Care (ID-03162) has contravened 18(2)(a)(ii) of the Private Training Regulation by failing to maintain admission requirements that make it likely that a student who meets those requirements will meet learning objectives of the program. The Registrar is ordering the institution to submit a copy of its updated admissions tests and admission requirements, including the English Language Proficiency Policy by August 12, 2024."
+  },
+  {
+   "date": "2024-07-12",
+   "dateRaw": "July 12, 2024",
+   "school": "CDI College of Business, Technology & Health Care",
+   "institutionNum": "ID-03162",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "New Westminster",
+   "segments": [
+    "Accounting & Finance",
+    "Business & Management",
+    "Dental Assisting",
+    "Web & Technology",
+    "Early Childhood Education",
+    "Animation & Digital Arts",
+    "Health Care Assistant",
+    "Hospitality & Tourism",
+    "Human Resources",
+    "Office Administration",
+    "Security & Protective Services",
+    "Supply Chain & Logistics",
+    "Medical Office & Admin",
+    "Paralegal & Legal",
+    "Pharmacy",
+    "Massage Therapy",
+    "Social & Community Services"
+   ],
+   "details": "CDI College of Business, Technology & Health Care (ID-03162) has contravened 18(2)(a)(ii) of the Private Training Regulation by failing to maintain admission requirements that make it likely that a student who meets those requirements will meet learning objectives of the program. The Registrar is ordering the institution to submit a copy of its updated admissions tests and admission requirements, including the English Language Proficiency Policy by August 12, 2024."
+  },
+  {
+   "date": "2024-07-12",
+   "dateRaw": "July 12, 2024",
+   "school": "CDI College of Business, Technology & Health Care",
+   "institutionNum": "ID-03162",
+   "actionType": "Compliance Order",
+   "isClosure": false,
+   "city": "New Westminster",
+   "segments": [
+    "Accounting & Finance",
+    "Business & Management",
+    "Dental Assisting",
+    "Web & Technology",
+    "Early Childhood Education",
+    "Animation & Digital Arts",
+    "Health Care Assistant",
+    "Hospitality & Tourism",
+    "Human Resources",
+    "Office Administration",
+    "Security & Protective Services",
+    "Supply Chain & Logistics",
+    "Medical Office & Admin",
+    "Paralegal & Legal",
+    "Pharmacy",
+    "Massage Therapy",
+    "Social & Community Services"
+   ],
+   "details": "CDI College of Business, Technology & Health Care (ID-03162) has contravened 18(2)(a)(ii) of the Private Training Regulation by failing to maintain admission requirements that make it likely that a student who meets those requirements will meet learning objectives of the program. The Registrar is ordering the institution to submit a copy of its updated admissions tests and admission requirements, including the English Language Proficiency Policy by August 12, 2024."
+  },
+  {
+   "date": "2024-07-12",
+   "dateRaw": "July 12, 2024",
+   "school": "Cloud Nine College",
+   "institutionNum": "ID-03984",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "ESL / Language",
+    "Hospitality & Tourism",
+    "International Business"
+   ],
+   "details": "Cloud Nine College (ID-03984) has contravened 41(6) of the Private Training Regulation by failing to ensure work experience activities are directly related to the learning objectives of a program. Cloud Nine College must pay $750 no later than 30 days after service of the administrative penalty (Private Training Act 33; Fees and Student Tuition Protection Fund Regulation 28(3)(g)."
+  },
+  {
+   "date": "2024-07-09",
+   "dateRaw": "July 09, 2024",
+   "school": "Arbutus College of Communication Arts, Business & Technology",
+   "institutionNum": "ID-02894",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "ESL / Language",
+    "Business & Management",
+    "Hospitality & Tourism",
+    "Medical Office & Admin",
+    "Supply Chain & Logistics",
+    "Marketing"
+   ],
+   "details": "Arbutus College of Communication Arts, Business & Technology (ID-02894) has contravened 41(6) Private Training Regulation by failing to ensure work experience activities are directly related to program learning objectives."
+  },
+  {
+   "date": "2024-06-11",
+   "dateRaw": "June 11, 2024",
+   "school": "Taylor Pro Training",
+   "institutionNum": "ID-02974",
+   "actionType": "Administrative Penalty",
+   "isClosure": false,
+   "city": "Vancouver",
+   "segments": [
+    "Business & Management",
+    "Supply Chain & Logistics",
+    "ESL / Language",
+    "Hospitality & Tourism",
+    "Culinary & Food Service",
+    "Security & Protective Services",
+    "Medical Office & Admin",
+    "Office Administration",
+    "Social & Community Services"
+   ],
+   "details": "Taylor Pro Training (ID-02974) has contravened Private Training Regulation 21(2)(b) by failing to ensure an instructor of an approved program meets minimum qualifications."
+  }
+ ],
+ "expiries": [
+  {
+   "institutionNum": "ID-03355",
+   "school": "Beauty Gateway Aesthetics & Aromatherapy School Inc.",
+   "city": "Richmond",
+   "expiry": "September 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03472",
+   "school": "Vancouver Acting School",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03661",
+   "school": "The Institute of Holistic Nutrition",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02461",
+   "school": "OMNI College",
+   "city": "Richmond",
+   "expiry": "July 31, 2025"
+  },
+  {
+   "institutionNum": "ID-03397",
+   "school": "Think Tank Training Centre",
+   "city": "North Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00731",
+   "school": "Pacific Flying Club",
+   "city": "Delta",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-01829",
+   "school": "Nu-Way Hairdressing & Esthetics School (International)",
+   "city": "Surrey",
+   "expiry": "September 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03388",
+   "school": "Royal Metro College",
+   "city": "New Westminster",
+   "expiry": "September 30, 2026"
+  },
+  {
+   "institutionNum": "ID-04064",
+   "school": "Gibson's Barber Shop and School",
+   "city": "Victoria",
+   "expiry": "September 30, 2026"
+  },
+  {
+   "institutionNum": "ID-00027",
+   "school": "Vancouver Film School",
+   "city": "Vancouver",
+   "expiry": "September 30, 2026"
+  },
+  {
+   "institutionNum": "ID-04749",
+   "school": "Aquila Aviation Ltd",
+   "city": "Abbotsford",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02902",
+   "school": "Canadian Outdoor Leadership Training - COLT",
+   "city": "Campbell River",
+   "expiry": "September 30, 2026"
+  },
+  {
+   "institutionNum": "ID-04412",
+   "school": "Centre for Indigenous Health Leadership",
+   "city": "West Vancouver",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00595",
+   "school": "En'owkin Centre",
+   "city": "Penticton",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02018",
+   "school": "College Educacentre College",
+   "city": "Vancouver",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04538",
+   "school": "Crescent Bay College Inc.",
+   "city": "Surrey",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04225",
+   "school": "Canada College of Arts & Business",
+   "city": "Vancouver",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00221",
+   "school": "Excel Career College",
+   "city": "Courtenay",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03314",
+   "school": "Glacier Air",
+   "city": "Squamish",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03966",
+   "school": "Global Village Victoria",
+   "city": "Victoria",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04556",
+   "school": "I Lander College",
+   "city": "Nanaimo",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00473",
+   "school": "ISS Language and Career College of BC",
+   "city": "Vancouver",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00542",
+   "school": "Living Systems: Family Systems Counselling, Education, Training and Research Society",
+   "city": "North Vancouver",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03733",
+   "school": "Legends Academy",
+   "city": "Abbotsford",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-01737",
+   "school": "Strava College",
+   "city": "Surrey",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02798",
+   "school": "Vancouver Academy of Dramatic Arts",
+   "city": "Vancouver",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04767",
+   "school": "Future Link College",
+   "city": "Surrey",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00597",
+   "school": "Native Education College",
+   "city": "Vancouver",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03535",
+   "school": "Sea Land Air Flight Centre",
+   "city": "Richmond",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04701",
+   "school": "True North International College",
+   "city": "Surrey",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02099",
+   "school": "Vancouver College of Massage Therapy (VCMT)",
+   "city": "Surrey",
+   "expiry": "November 30, 2026"
+  },
+  {
+   "institutionNum": "ID-04693",
+   "school": "Vancouver Churchill College",
+   "city": "Burnaby",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00973",
+   "school": "Canadian Acupressure College",
+   "city": "Nanaimo",
+   "expiry": "November 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03818",
+   "school": "ARV Canada College",
+   "city": "Richmond",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03285",
+   "school": "Kelowna College of Professional Counselling",
+   "city": "Kelowna",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03402",
+   "school": "All Body Laser Corp. Training Institute",
+   "city": "Vancouver",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03784",
+   "school": "Victoria Academy of Dramatic Arts",
+   "city": "Victoria",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03115",
+   "school": "Westcoast Adventure College",
+   "city": "Sooke",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04452",
+   "school": "Refinery House Industry Commercial Arts Institute",
+   "city": "Chilliwack",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03758",
+   "school": "Western Community College",
+   "city": "Surrey",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-01007",
+   "school": "Interior Academy",
+   "city": "Kamloops",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02465",
+   "school": "UA Piping Industry College of BC",
+   "city": "Delta",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00878",
+   "school": "Hair Art Academy",
+   "city": "Langley",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00705",
+   "school": "Diving Dynamics",
+   "city": "Kelowna",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-02894",
+   "school": "Arbutus College of Communication Arts, Business & Technology",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03892",
+   "school": "Quantum College",
+   "city": "Richmond",
+   "expiry": "November 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03455",
+   "school": "Divesafe International",
+   "city": "Campbell River",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00267",
+   "school": "Gateway College",
+   "city": "Vancouver",
+   "expiry": "November 30, 2026"
+  },
+  {
+   "institutionNum": "ID-02629",
+   "school": "Electrical Joint Training Committee",
+   "city": "Port Coquitlam",
+   "expiry": "November 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03857",
+   "school": "Wales Young Institute",
+   "city": "New Westminster",
+   "expiry": "November 30, 2026"
+  },
+  {
+   "institutionNum": "ID-02287",
+   "school": "West Coast Institute for Studies in Anthroposophy",
+   "city": "Duncan",
+   "expiry": "November 30, 2026"
+  },
+  {
+   "institutionNum": "ID-00649",
+   "school": "JCI Institute",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00718",
+   "school": "Victoria Flying Club",
+   "city": "Sidney",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03469",
+   "school": "Gastown Business College",
+   "city": "Vancouver",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00776",
+   "school": "IUOE Local 115 Training Association",
+   "city": "Burnaby",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02048",
+   "school": "Vancouver Premier College of Hotel Management Ltd.",
+   "city": "Richmond",
+   "expiry": "July 31, 2025"
+  },
+  {
+   "institutionNum": "ID-02343",
+   "school": "Canadian College of Shiatsu Therapy",
+   "city": "North Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02632",
+   "school": "Brighton College",
+   "city": "Burnaby",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03395",
+   "school": "Interior Heavy Equipment Operator School Ltd.",
+   "city": "Calgary",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03490",
+   "school": "Classic Aviation",
+   "city": "Pitt Meadows",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03524",
+   "school": "Body Intelligence",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03618",
+   "school": "SELC College",
+   "city": "Vancouver",
+   "expiry": "January 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03723",
+   "school": "Ajna Yoga Teacher Training",
+   "city": "Victoria",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03879",
+   "school": "Whistler Adventure School",
+   "city": "Whistler",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03861",
+   "school": "VGC International College",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03760",
+   "school": "Emerald College",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03930",
+   "school": "Vancouver Premier College of Arts and Science",
+   "city": "Richmond",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03961",
+   "school": "St. George International College",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03975",
+   "school": "ILSC - Vancouver",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04071",
+   "school": "Career City College",
+   "city": "Kelowna",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03980",
+   "school": "EC Vancouver",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03979",
+   "school": "St Giles Vancouver",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04198",
+   "school": "Vancouver International College of Health and Wellness Inc.",
+   "city": "Richmond",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04155",
+   "school": "CiiAT - The Canadian International Institute of Art Therapy",
+   "city": "Victoria",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04288",
+   "school": "Coastal College of British Columbia",
+   "city": "Coquitlam",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04535",
+   "school": "XLNC School of Cosmetology Inc.",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04662",
+   "school": "Vayu Aviation Ltd.",
+   "city": "Kamloops",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04370",
+   "school": "Pan Canada College",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04667",
+   "school": "Cumberland College for Applied Learning",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04766",
+   "school": "Guru Nanak Institute of Global Studies",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03734",
+   "school": "Borgie College",
+   "city": "Victoria",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03430",
+   "school": "Lost Boys - Campus VFX - Vancouver",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03959",
+   "school": "SELC Language College",
+   "city": "Vancouver",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-02204",
+   "school": "Joy Beauty School",
+   "city": "Vancouver",
+   "expiry": "August 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02392",
+   "school": "Ocean Quest Water Sports",
+   "city": "Burnaby",
+   "expiry": "August 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03608",
+   "school": "Aveda Institute Vancouver",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03509",
+   "school": "Keystone College Ltd.",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03368",
+   "school": "Vancouver College of Dental Hygiene Inc.",
+   "city": "New Westminster",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03187",
+   "school": "Vancouver School of Healing Arts",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03066",
+   "school": "Winston College",
+   "city": "New Westminster",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00529",
+   "school": "Pacific Horticulture College",
+   "city": "Victoria",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03953",
+   "school": "Global College",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02103",
+   "school": "United Pacific College",
+   "city": "Richmond",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04254",
+   "school": "Fraser Coastal International College",
+   "city": "Richmond",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03641",
+   "school": "Heritage Community College",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03972",
+   "school": "Language Studies International",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04002",
+   "school": "Bayswater Vancouver",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03987",
+   "school": "International House Vancouver",
+   "city": "New Westminster",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03883",
+   "school": "Island Coastal Aviation Inc.",
+   "city": "Pitt Meadows",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04464",
+   "school": "Eclipse College",
+   "city": "North Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04255",
+   "school": "DEA Canadian College",
+   "city": "North Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03721",
+   "school": "Infofit Educators",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04476",
+   "school": "JoinAir Helicopters Inc.",
+   "city": "Chilliwack",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04466",
+   "school": "Canadian Regal Medi-Aesthetics Institute",
+   "city": "Richmond",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04470",
+   "school": "Guildford College",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04515",
+   "school": "Matterhorn Crane & Rigging Training",
+   "city": "Quesnel",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03985",
+   "school": "LCI Language School",
+   "city": "Vancouver",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04534",
+   "school": "HBG Academy",
+   "city": "Vancouver",
+   "expiry": "July 31, 2025"
+  },
+  {
+   "institutionNum": "ID-04081",
+   "school": "VanWest College (Kelowna)",
+   "city": "Kelowna",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04589",
+   "school": "ERP College",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04408",
+   "school": "Canada YC Music Academy",
+   "city": "Richmond",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03974",
+   "school": "Pacific DanceArts",
+   "city": "Vancouver",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00042",
+   "school": "Vancouver Academy of Music",
+   "city": "Vancouver",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00045",
+   "school": "LaSalle College Vancouver",
+   "city": "Vancouver",
+   "expiry": "January 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00049",
+   "school": "Goh Ballet Academy",
+   "city": "Vancouver",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00989",
+   "school": "Okanagan Valley College of Massage Therapy Ltd.",
+   "city": "Vernon",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00283",
+   "school": "Dominion Herbal College",
+   "city": "Burnaby",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00728",
+   "school": "Canadian Flight Centre",
+   "city": "Pitt Meadows",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-01136",
+   "school": "Kutenai Art Therapy Institute",
+   "city": "Nelson",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-02105",
+   "school": "Chinook Helicopters (1982) Ltd.",
+   "city": "Abbotsford",
+   "expiry": "January 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02149",
+   "school": "Canadian College of Performing Arts",
+   "city": "Victoria",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03166",
+   "school": "Okanagan Mountain Helicopters FTU Ltd.",
+   "city": "Kelowna",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03381",
+   "school": "SAE Institute",
+   "city": "North Vancouver",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03627",
+   "school": "Bob's Hair & Beauty Bar",
+   "city": "Surrey",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03126",
+   "school": "Capital College",
+   "city": "Richmond",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03642",
+   "school": "Vancouver Animation School",
+   "city": "Burnaby",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03926",
+   "school": "Canadian National Institute of Business",
+   "city": "Surrey",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03762",
+   "school": "Victoria Academy of Ballet",
+   "city": "Victoria",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04125",
+   "school": "D & H College",
+   "city": "Richmond",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03938",
+   "school": "VanWest College (Vancouver)",
+   "city": "Vancouver",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03662",
+   "school": "Western Maritime Institute",
+   "city": "Surrey",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04136",
+   "school": "Canadian Khalsa College",
+   "city": "Langley",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04158",
+   "school": "Body Bar Laser Academy",
+   "city": "Surrey",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04308",
+   "school": "Royal Bridge College",
+   "city": "Port Coquitlam",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04461",
+   "school": "BV Conservatory",
+   "city": "Victoria",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04137",
+   "school": "Avalon Community College",
+   "city": "Surrey",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04508",
+   "school": "Canadian Southwestern College",
+   "city": "Richmond",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04587",
+   "school": "Resilient College Ltd.",
+   "city": "Vancouver",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04763",
+   "school": "Sonu Beauty College Limited",
+   "city": "Delta",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-01258",
+   "school": "Senniyo Aesthetics International School of Canada Inc.",
+   "city": "Richmond",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-03664",
+   "school": "Create Career College",
+   "city": "Burnaby",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00657",
+   "school": "Academy of Excellence Hair Design & Aesthetics Ltd.",
+   "city": "Victoria",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-03539",
+   "school": "Canadian Aviation College",
+   "city": "Pitt Meadows",
+   "expiry": "January 31, 2027"
+  },
+  {
+   "institutionNum": "ID-01860",
+   "school": "Pacific Rim Early Childhood Institute Inc.",
+   "city": "Cobble Hill",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-02056",
+   "school": "York Community College Ltd",
+   "city": "Surrey",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-03147",
+   "school": "Stenberg College",
+   "city": "Surrey",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-03232",
+   "school": "Northwest Culinary Academy of Vancouver",
+   "city": "Vancouver",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-03266",
+   "school": "Pacific Rim Aviation Academy Inc.",
+   "city": "Pitt Meadows",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-02572",
+   "school": "Institute of Technology Development Canada",
+   "city": "North Vancouver",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-03497",
+   "school": "Orane International College",
+   "city": "Surrey",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-03294",
+   "school": "Vancouver College of Counsellor Training",
+   "city": "Vancouver",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-03555",
+   "school": "Canadian College",
+   "city": "Vancouver",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-03921",
+   "school": "Acadia College",
+   "city": "Surrey",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-04040",
+   "school": "ACE Community College (ACC)",
+   "city": "Surrey",
+   "expiry": "February 28, 2026"
+  },
+  {
+   "institutionNum": "ID-03602",
+   "school": "Edison College Canada",
+   "city": "Victoria",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-04242",
+   "school": "Urban Body Laser Training Academy",
+   "city": "Vancouver",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-04079",
+   "school": "Canadian College of English Language",
+   "city": "Vancouver",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-04269",
+   "school": "Canada International Royal Arts College",
+   "city": "Vancouver",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-04582",
+   "school": "Vancouver Davis College Ltd.",
+   "city": "Richmond",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-04657",
+   "school": "ICCS College of Canada Ltd.",
+   "city": "Coquitlam",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-04626",
+   "school": "Alison College",
+   "city": "Calgary NE",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-00165",
+   "school": "Academy of Learning College - Richmond",
+   "city": "Richmond",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04712",
+   "school": "Weston College",
+   "city": "Burnaby",
+   "expiry": "February 28, 2027"
+  },
+  {
+   "institutionNum": "ID-00181",
+   "school": "Granville College",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00285",
+   "school": "Tzu Chi International College of Traditional Chinese Medicine (TCICTCM)",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00556",
+   "school": "Montessori Training Centre of British Columbia",
+   "city": "Richmond",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00182",
+   "school": "Sprott Shaw College",
+   "city": "New Westminster",
+   "expiry": "March 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00702",
+   "school": "Pacific Design Academy",
+   "city": "Victoria",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00647",
+   "school": "New Image College",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00570",
+   "school": "Cornerstone International Community College of Canada",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00831",
+   "school": "West Coast College of Massage Therapy - New Westminster",
+   "city": "New Westminster",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00714",
+   "school": "Coastal Pacific Aviation Ltd.",
+   "city": "Abbotsford",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00912",
+   "school": "Victoria Conservatory of Music",
+   "city": "Victoria",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-01349",
+   "school": "Vancouver Institute of Media Arts (VanArts)",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-01365",
+   "school": "Kootenay Columbia College",
+   "city": "Burnaby",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-01606",
+   "school": "Universal Learning Institute",
+   "city": "Richmond",
+   "expiry": "March 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02647",
+   "school": "Canadian College of Naturopathic Medicine - Boucher",
+   "city": "New Westminster",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-02566",
+   "school": "Metropolitan Community College",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-02360",
+   "school": "Oshio College of Acupuncture and Herbology",
+   "city": "Saanich",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-02706",
+   "school": "Innerstart Training and Education",
+   "city": "New Westminster",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-02852",
+   "school": "Cambria College",
+   "city": "Surrey",
+   "expiry": "March 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02677",
+   "school": "Dorset College",
+   "city": "Surrey",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03010",
+   "school": "Multihexa College BC",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-02974",
+   "school": "Taylor Pro Training",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03114",
+   "school": "Kitamaat Valley Education Society",
+   "city": "Kitimat",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03111",
+   "school": "Eton College",
+   "city": "Vancouver",
+   "expiry": "March 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03328",
+   "school": "Edenbrook College",
+   "city": "Surrey",
+   "expiry": "March 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03087",
+   "school": "Vancouver Beijing College of Chinese Medicine",
+   "city": "Richmond",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03403",
+   "school": "Vancouver Island School of Art",
+   "city": "Victoria",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03445",
+   "school": "Pacific Rim College",
+   "city": "Victoria",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03468",
+   "school": "Insignia College",
+   "city": "Delta",
+   "expiry": "March 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03500",
+   "school": "Ascentia Career Institute",
+   "city": "Kelowna",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03501",
+   "school": "Elevare Career Institute",
+   "city": "Kelowna",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03754",
+   "school": "Medical Reception College Ltd.",
+   "city": "Calgary",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03791",
+   "school": "Animal Haven Grooming",
+   "city": "Surrey",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03834",
+   "school": "Canadian Vocational Training Centre",
+   "city": "Prince George",
+   "expiry": "March 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03981",
+   "school": "OIEG Oxford International Education Group",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04133",
+   "school": "Sena College of Massage Therapy",
+   "city": "Kelowna",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04286",
+   "school": "Pacific Coastal College of Massage Therapy",
+   "city": "Edmonton",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03970",
+   "school": "SSLC College",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03977",
+   "school": "Vancouver International College",
+   "city": "Vancouver",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04313",
+   "school": "NPC College of Arts and Design",
+   "city": "Richmond",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00208",
+   "school": "Vancouver Career College",
+   "city": "New Westminster",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-04479",
+   "school": "Manual Osteopathic College of Canada",
+   "city": "Edmonton",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00677",
+   "school": "Operators Training School",
+   "city": "Langley",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-04600",
+   "school": "Metro Vancouver Community College",
+   "city": "Richmond",
+   "expiry": "March 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00735",
+   "school": "Professional Flight Centre",
+   "city": "Delta",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-01422",
+   "school": "Rhodes Wellness College Ltd.",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-01540",
+   "school": "Langley Flying School Inc.",
+   "city": "Langley",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-02951",
+   "school": "CAT College for Arts and Technology",
+   "city": "Kelowna",
+   "expiry": "April 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03117",
+   "school": "Drake Medox College",
+   "city": "Vancouver",
+   "expiry": "April 30, 2026"
+  },
+  {
+   "institutionNum": "ID-01564",
+   "school": "Pacific Institute of Culinary Arts",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-03473",
+   "school": "Academy of Learning College - Surrey",
+   "city": "Surrey",
+   "expiry": "April 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03162",
+   "school": "CDI College of Business, Technology & Health Care",
+   "city": "New Westminster",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-03556",
+   "school": "Hitek Computer School",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-03588",
+   "school": "Madlab School of Fitness",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-03581",
+   "school": "VCAD",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-03498",
+   "school": "Westminster College",
+   "city": "Surrey",
+   "expiry": "April 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03843",
+   "school": "ILAC International College",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-03858",
+   "school": "Canada Aviation Academy",
+   "city": "Abbotsford",
+   "expiry": "April 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03876",
+   "school": "Columbia Paramedic Academy",
+   "city": "Langley",
+   "expiry": "April 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03898",
+   "school": "Tamwood Careers",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-03954",
+   "school": "GEOS Languages Plus",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-03958",
+   "school": "EF International Language Campus",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-03960",
+   "school": "Tamwood Language Centres",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-03984",
+   "school": "Cloud Nine College",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-03993",
+   "school": "International Language Academy of Canada (ILAC)",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-04243",
+   "school": "Davis Academy",
+   "city": "Vancouver",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-00745",
+   "school": "Automotive Training Centre",
+   "city": "Surrey",
+   "expiry": "May 31, 2027"
+  },
+  {
+   "institutionNum": "ID-00209",
+   "school": "West Coast College of Health Care",
+   "city": "Surrey",
+   "expiry": "May 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04475",
+   "school": "Vancouver Aviation College",
+   "city": "Pitt Meadows",
+   "expiry": "April 30, 2027"
+  },
+  {
+   "institutionNum": "ID-01524",
+   "school": "Canadian Sports Business Academy",
+   "city": "Whistler",
+   "expiry": "May 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03289",
+   "school": "Skyquest Aviation Ltd.",
+   "city": "Langley",
+   "expiry": "May 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04230",
+   "school": "Eureka College of Canada",
+   "city": "Langley",
+   "expiry": "May 31, 2027"
+  },
+  {
+   "institutionNum": "ID-03968",
+   "school": "Inlingua Victoria College of Languages",
+   "city": "Victoria",
+   "expiry": "May 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04471",
+   "school": "Canada Education Technology College",
+   "city": "Richmond",
+   "expiry": "May 31, 2027"
+  },
+  {
+   "institutionNum": "ID-04489",
+   "school": "Beauty College of Canada",
+   "city": "Richmond",
+   "expiry": "May 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00201",
+   "school": "Academy of Learning College - Vancouver - Broadway",
+   "city": "Vancouver",
+   "expiry": "June 30, 2026"
+  },
+  {
+   "institutionNum": "ID-00202",
+   "school": "Academy of Learning College - Victoria",
+   "city": "Victoria",
+   "expiry": "June 30, 2026"
+  },
+  {
+   "institutionNum": "ID-01763",
+   "school": "BC Helicopters Ltd.",
+   "city": "Abbotsford",
+   "expiry": "June 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03574",
+   "school": "Neha Hair Dressing School",
+   "city": "Delta",
+   "expiry": "June 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03763",
+   "school": "InFocus Film School Inc.",
+   "city": "Vancouver",
+   "expiry": "June 30, 2026"
+  },
+  {
+   "institutionNum": "ID-03792",
+   "school": "Western British Columbia Polytechnic College",
+   "city": "Richmond",
+   "expiry": "June 30, 2026"
+  },
+  {
+   "institutionNum": "ID-04438",
+   "school": "Institute of Holistic Sexology",
+   "city": "Victoria",
+   "expiry": "June 30, 2026"
+  },
+  {
+   "institutionNum": "ID-04216",
+   "school": "Jura Institute of Technology (JIT)",
+   "city": "Surrey",
+   "expiry": "June 30, 2026"
+  },
+  {
+   "institutionNum": "ID-04643",
+   "school": "Swenam College",
+   "city": "Burnaby",
+   "expiry": "June 30, 2026"
+  },
+  {
+   "institutionNum": "ID-00340",
+   "school": "Focus College",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00193",
+   "school": "Discovery Community College",
+   "city": "Campbell River",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00545",
+   "school": "Vancouver Art Therapy Institute",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00659",
+   "school": "Blanche Macdonald Centre",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00638",
+   "school": "Kosmetae Academy",
+   "city": "Abbotsford",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-00724",
+   "school": "Southern Interior Flight Centre",
+   "city": "Kelowna",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-01529",
+   "school": "Orca Institute",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02275",
+   "school": "Ashton College",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-02684",
+   "school": "Central College",
+   "city": "New Westminster",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-01682",
+   "school": "Cambridge College",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03036",
+   "school": "Greystone College of Business and Technology",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03154",
+   "school": "Principal Air",
+   "city": "Abbotsford",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03167",
+   "school": "Canscribe Career College",
+   "city": "Kelowna",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03387",
+   "school": "IH Career College",
+   "city": "New Westminster",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03467",
+   "school": "O'Brien Training",
+   "city": "Prince George",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03515",
+   "school": "AET Paramedic Academy",
+   "city": "North Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03563",
+   "school": "Mirage Spa Education Inc.",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03936",
+   "school": "Kaplan International Languages",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03906",
+   "school": "CodeCore College",
+   "city": "Prince George",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03952",
+   "school": "Can Quest International College Inc.",
+   "city": "North Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03999",
+   "school": "Montair",
+   "city": "Pitt Meadows",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04191",
+   "school": "Vancouver Island College",
+   "city": "Nanaimo",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04003",
+   "school": "On The Mic Training",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04224",
+   "school": "Sunny International College",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04220",
+   "school": "RPI College",
+   "city": "North Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04275",
+   "school": "The Cut Fashion Design Academy",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04276",
+   "school": "Vancouver Premier College of Business and Management Ltd",
+   "city": "Richmond",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04315",
+   "school": "Royal Byng College",
+   "city": "Richmond",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04310",
+   "school": "Beautywave School and Supply Inc.",
+   "city": "Surrey",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04356",
+   "school": "Glenn College",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04375",
+   "school": "CMA College",
+   "city": "Mayne Island",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04528",
+   "school": "Vancoderm Academy",
+   "city": "North Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04423",
+   "school": "Story Institute",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04652",
+   "school": "Fine Vintage Ltd.",
+   "city": "Vancouver",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04675",
+   "school": "Ashford Career College",
+   "city": "Coquitlam",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04700",
+   "school": "Tianen College",
+   "city": "Port Coquitlam",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04735",
+   "school": "Ritz Training College",
+   "city": "Richmond",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04217",
+   "school": "Maryland College Inc",
+   "city": "Abbotsford",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04231",
+   "school": "Walker Crane Group Ltd.",
+   "city": "Abbotsford",
+   "expiry": "May 31, 2027"
+  },
+  {
+   "institutionNum": "ID-01776",
+   "school": "M.C. College",
+   "city": "Edmonton",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03550",
+   "school": "Seabird College",
+   "city": "Agassiz",
+   "expiry": "October 31, 2026"
+  },
+  {
+   "institutionNum": "ID-03432",
+   "school": "International Flight Centre Inc.",
+   "city": "Delta",
+   "expiry": "December 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04210",
+   "school": "Saint Community College Ltd.",
+   "city": "Richmond",
+   "expiry": "July 31, 2026"
+  },
+  {
+   "institutionNum": "ID-04119",
+   "school": "Canadian College of Technology and Business",
+   "city": "Vancouver",
+   "expiry": "December 31, 2026"
+  }
+ ]
+}
