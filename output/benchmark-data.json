@@ -1,0 +1,6127 @@
+{
+  "generatedAt": "2026-06-13",
+  "totalPrograms": 2457,
+  "categories": [
+    {
+      "id": "web-design-tech",
+      "label": "Web & Technology",
+      "programCount": 194,
+      "thinData": false,
+      "domestic": {
+        "count": 163,
+        "min": 3854,
+        "p10": 8238,
+        "p25": 12600,
+        "p50": 18000,
+        "p75": 22589,
+        "p90": 27000,
+        "max": 36750,
+        "mean": 17874,
+        "histogram": [
+          {
+            "from": 3854,
+            "to": 6595,
+            "count": 10
+          },
+          {
+            "from": 6595,
+            "to": 9337,
+            "count": 14
+          },
+          {
+            "from": 9337,
+            "to": 12078,
+            "count": 9
+          },
+          {
+            "from": 12078,
+            "to": 14819,
+            "count": 22
+          },
+          {
+            "from": 14819,
+            "to": 17561,
+            "count": 23
+          },
+          {
+            "from": 17561,
+            "to": 20302,
+            "count": 25
+          },
+          {
+            "from": 20302,
+            "to": 23043,
+            "count": 22
+          },
+          {
+            "from": 23043,
+            "to": 25785,
+            "count": 19
+          },
+          {
+            "from": 25785,
+            "to": 28526,
+            "count": 11
+          },
+          {
+            "from": 28526,
+            "to": 31267,
+            "count": 4
+          },
+          {
+            "from": 31267,
+            "to": 34009,
+            "count": 1
+          },
+          {
+            "from": 34009,
+            "to": 36750,
+            "count": 3
+          }
+        ]
+      },
+      "international": {
+        "count": 165,
+        "min": 2500,
+        "p10": 10400,
+        "p25": 14700,
+        "p50": 22500,
+        "p75": 29000,
+        "p90": 34220,
+        "max": 51500,
+        "mean": 21889,
+        "histogram": [
+          {
+            "from": 2500,
+            "to": 6583,
+            "count": 5
+          },
+          {
+            "from": 6583,
+            "to": 10667,
+            "count": 12
+          },
+          {
+            "from": 10667,
+            "to": 14750,
+            "count": 25
+          },
+          {
+            "from": 14750,
+            "to": 18833,
+            "count": 23
+          },
+          {
+            "from": 18833,
+            "to": 22917,
+            "count": 20
+          },
+          {
+            "from": 22917,
+            "to": 27000,
+            "count": 32
+          },
+          {
+            "from": 27000,
+            "to": 31083,
+            "count": 21
+          },
+          {
+            "from": 31083,
+            "to": 35167,
+            "count": 15
+          },
+          {
+            "from": 35167,
+            "to": 39250,
+            "count": 6
+          },
+          {
+            "from": 39250,
+            "to": 43333,
+            "count": 4
+          },
+          {
+            "from": 43333,
+            "to": 47417,
+            "count": 0
+          },
+          {
+            "from": 47417,
+            "to": 51500,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 73,
+          "median": 17500,
+          "min": 4162,
+          "max": 36750
+        },
+        {
+          "city": "Surrey",
+          "count": 27,
+          "median": 14000,
+          "min": 3854,
+          "max": 24250
+        },
+        {
+          "city": "New Westminster",
+          "count": 23,
+          "median": 19404,
+          "min": 13037,
+          "max": 27928
+        },
+        {
+          "city": "Victoria",
+          "count": 10,
+          "median": 23364,
+          "min": 4267,
+          "max": 29000
+        },
+        {
+          "city": "Burnaby",
+          "count": 9,
+          "median": 20000,
+          "min": 7900,
+          "max": 25320
+        },
+        {
+          "city": "Kelowna",
+          "count": 7,
+          "median": 17305,
+          "min": 7884,
+          "max": 28547
+        },
+        {
+          "city": "North Vancouver",
+          "count": 7,
+          "median": 28000,
+          "min": 21750,
+          "max": 28000
+        },
+        {
+          "city": "Richmond",
+          "count": 5,
+          "median": 9000,
+          "min": 4510,
+          "max": 16000
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 3854,
+          "intl": 5010
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 4162,
+          "intl": 5411
+        },
+        {
+          "city": "Victoria",
+          "credential": "Certificate",
+          "domestic": 4267,
+          "intl": 5547
+        },
+        {
+          "city": "Richmond",
+          "credential": "Certificate",
+          "domestic": 4510,
+          "intl": 4510
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 5000,
+          "intl": 11000
+        }
+      ]
+    },
+    {
+      "id": "business-admin",
+      "label": "Business & Management",
+      "programCount": 193,
+      "thinData": false,
+      "domestic": {
+        "count": 174,
+        "min": 1000,
+        "p10": 5370,
+        "p25": 8240,
+        "p50": 12480,
+        "p75": 15520,
+        "p90": 20000,
+        "max": 98000,
+        "mean": 12909,
+        "histogram": [
+          {
+            "from": 1000,
+            "to": 9083,
+            "count": 51
+          },
+          {
+            "from": 9083,
+            "to": 17167,
+            "count": 94
+          },
+          {
+            "from": 17167,
+            "to": 25250,
+            "count": 26
+          },
+          {
+            "from": 25250,
+            "to": 33333,
+            "count": 2
+          },
+          {
+            "from": 33333,
+            "to": 41417,
+            "count": 0
+          },
+          {
+            "from": 41417,
+            "to": 49500,
+            "count": 0
+          },
+          {
+            "from": 49500,
+            "to": 57583,
+            "count": 0
+          },
+          {
+            "from": 57583,
+            "to": 65667,
+            "count": 0
+          },
+          {
+            "from": 65667,
+            "to": 73750,
+            "count": 0
+          },
+          {
+            "from": 73750,
+            "to": 81833,
+            "count": 0
+          },
+          {
+            "from": 81833,
+            "to": 89917,
+            "count": 0
+          },
+          {
+            "from": 89917,
+            "to": 98000,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 182,
+        "min": 1000,
+        "p10": 6630,
+        "p25": 9900,
+        "p50": 14700,
+        "p75": 19902,
+        "p90": 24500,
+        "max": 40000,
+        "mean": 14988,
+        "histogram": [
+          {
+            "from": 1000,
+            "to": 4250,
+            "count": 13
+          },
+          {
+            "from": 4250,
+            "to": 7500,
+            "count": 8
+          },
+          {
+            "from": 7500,
+            "to": 10750,
+            "count": 36
+          },
+          {
+            "from": 10750,
+            "to": 14000,
+            "count": 27
+          },
+          {
+            "from": 14000,
+            "to": 17250,
+            "count": 34
+          },
+          {
+            "from": 17250,
+            "to": 20500,
+            "count": 23
+          },
+          {
+            "from": 20500,
+            "to": 23750,
+            "count": 16
+          },
+          {
+            "from": 23750,
+            "to": 27000,
+            "count": 18
+          },
+          {
+            "from": 27000,
+            "to": 30250,
+            "count": 3
+          },
+          {
+            "from": 30250,
+            "to": 33500,
+            "count": 3
+          },
+          {
+            "from": 33500,
+            "to": 36750,
+            "count": 0
+          },
+          {
+            "from": 36750,
+            "to": 40000,
+            "count": 1
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 61,
+          "median": 11500,
+          "min": 1420,
+          "max": 31200
+        },
+        {
+          "city": "Surrey",
+          "count": 34,
+          "median": 11000,
+          "min": 1000,
+          "max": 24000
+        },
+        {
+          "city": "New Westminster",
+          "count": 33,
+          "median": 13596,
+          "min": 4850,
+          "max": 17800
+        },
+        {
+          "city": "Richmond",
+          "count": 15,
+          "median": 12600,
+          "min": 1000,
+          "max": 98000
+        },
+        {
+          "city": "Burnaby",
+          "count": 8,
+          "median": 12480,
+          "min": 7900,
+          "max": 16500
+        },
+        {
+          "city": "Victoria",
+          "count": 7,
+          "median": 16530,
+          "min": 10500,
+          "max": 25155
+        },
+        {
+          "city": "North Vancouver",
+          "count": 3,
+          "median": 21750,
+          "min": 12500,
+          "max": 28000
+        },
+        {
+          "city": "Courtenay",
+          "count": 3,
+          "median": 18500,
+          "min": 18500,
+          "max": 20000
+        },
+        {
+          "city": "Coquitlam",
+          "count": 2,
+          "median": 16900,
+          "min": 7900,
+          "max": 16900
+        },
+        {
+          "city": "Campbell River",
+          "count": 2,
+          "median": 18080,
+          "min": 10868,
+          "max": 18080
+        },
+        {
+          "city": "Prince George",
+          "count": 2,
+          "median": 15000,
+          "min": 1400,
+          "max": 15000
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 1000,
+          "intl": 1000
+        },
+        {
+          "city": "Richmond",
+          "credential": "Certificate",
+          "domestic": 1000,
+          "intl": 1000
+        },
+        {
+          "city": "Prince George",
+          "credential": "Certificate",
+          "domestic": 1400,
+          "intl": 1400
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 1420,
+          "intl": 1420
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 1420,
+          "intl": 1420
+        }
+      ]
+    },
+    {
+      "id": "hospitality",
+      "label": "Hospitality & Tourism",
+      "programCount": 177,
+      "thinData": false,
+      "domestic": {
+        "count": 154,
+        "min": 850,
+        "p10": 5500,
+        "p25": 7600,
+        "p50": 12500,
+        "p75": 16000,
+        "p90": 20500,
+        "max": 51190,
+        "mean": 12939,
+        "histogram": [
+          {
+            "from": 850,
+            "to": 5045,
+            "count": 13
+          },
+          {
+            "from": 5045,
+            "to": 9240,
+            "count": 37
+          },
+          {
+            "from": 9240,
+            "to": 13435,
+            "count": 34
+          },
+          {
+            "from": 13435,
+            "to": 17630,
+            "count": 41
+          },
+          {
+            "from": 17630,
+            "to": 21825,
+            "count": 18
+          },
+          {
+            "from": 21825,
+            "to": 26020,
+            "count": 7
+          },
+          {
+            "from": 26020,
+            "to": 30215,
+            "count": 2
+          },
+          {
+            "from": 30215,
+            "to": 34410,
+            "count": 1
+          },
+          {
+            "from": 34410,
+            "to": 38605,
+            "count": 0
+          },
+          {
+            "from": 38605,
+            "to": 42800,
+            "count": 0
+          },
+          {
+            "from": 42800,
+            "to": 46995,
+            "count": 0
+          },
+          {
+            "from": 46995,
+            "to": 51190,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 151,
+        "min": 1050,
+        "p10": 6720,
+        "p25": 9360,
+        "p50": 15694,
+        "p75": 21020,
+        "p90": 25190,
+        "max": 51190,
+        "mean": 16192,
+        "histogram": [
+          {
+            "from": 1050,
+            "to": 5228,
+            "count": 5
+          },
+          {
+            "from": 5228,
+            "to": 9407,
+            "count": 33
+          },
+          {
+            "from": 9407,
+            "to": 13585,
+            "count": 25
+          },
+          {
+            "from": 13585,
+            "to": 17763,
+            "count": 20
+          },
+          {
+            "from": 17763,
+            "to": 21942,
+            "count": 35
+          },
+          {
+            "from": 21942,
+            "to": 26120,
+            "count": 24
+          },
+          {
+            "from": 26120,
+            "to": 30298,
+            "count": 3
+          },
+          {
+            "from": 30298,
+            "to": 34477,
+            "count": 3
+          },
+          {
+            "from": 34477,
+            "to": 38655,
+            "count": 1
+          },
+          {
+            "from": 38655,
+            "to": 42833,
+            "count": 1
+          },
+          {
+            "from": 42833,
+            "to": 47012,
+            "count": 0
+          },
+          {
+            "from": 47012,
+            "to": 51190,
+            "count": 1
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 69,
+          "median": 10750,
+          "min": 850,
+          "max": 51190
+        },
+        {
+          "city": "New Westminster",
+          "count": 26,
+          "median": 12800,
+          "min": 4806,
+          "max": 19995
+        },
+        {
+          "city": "Richmond",
+          "count": 20,
+          "median": 13000,
+          "min": 3780,
+          "max": 19230
+        },
+        {
+          "city": "Surrey",
+          "count": 13,
+          "median": 15120,
+          "min": 11650,
+          "max": 24000
+        },
+        {
+          "city": "Burnaby",
+          "count": 10,
+          "median": 14500,
+          "min": 3200,
+          "max": 18500
+        },
+        {
+          "city": "Victoria",
+          "count": 5,
+          "median": 15336,
+          "min": 7140,
+          "max": 18000
+        },
+        {
+          "city": "North Vancouver",
+          "count": 5,
+          "median": 15520,
+          "min": 12500,
+          "max": 28000
+        },
+        {
+          "city": "Kelowna",
+          "count": 4,
+          "median": 15992,
+          "min": 8412,
+          "max": 18312
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 850,
+          "intl": 1050
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 1420,
+          "intl": 1420
+        },
+        {
+          "city": "Burnaby",
+          "credential": "Certificate",
+          "domestic": 3200,
+          "intl": 3999
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 3500,
+          "intl": 4000
+        },
+        {
+          "city": "Richmond",
+          "credential": "Certificate",
+          "domestic": 3780,
+          "intl": 7020
+        }
+      ]
+    },
+    {
+      "id": "esl",
+      "label": "ESL / Language",
+      "programCount": 129,
+      "thinData": false,
+      "domestic": {
+        "count": 60,
+        "min": 250,
+        "p10": 1460,
+        "p25": 2000,
+        "p50": 4150,
+        "p75": 11362,
+        "p90": 16000,
+        "max": 29820,
+        "mean": 6965,
+        "histogram": [
+          {
+            "from": 250,
+            "to": 2714,
+            "count": 23
+          },
+          {
+            "from": 2714,
+            "to": 5178,
+            "count": 12
+          },
+          {
+            "from": 5178,
+            "to": 7643,
+            "count": 5
+          },
+          {
+            "from": 7643,
+            "to": 10107,
+            "count": 3
+          },
+          {
+            "from": 10107,
+            "to": 12571,
+            "count": 5
+          },
+          {
+            "from": 12571,
+            "to": 15035,
+            "count": 5
+          },
+          {
+            "from": 15035,
+            "to": 17499,
+            "count": 2
+          },
+          {
+            "from": 17499,
+            "to": 19963,
+            "count": 1
+          },
+          {
+            "from": 19963,
+            "to": 22428,
+            "count": 2
+          },
+          {
+            "from": 22428,
+            "to": 24892,
+            "count": 0
+          },
+          {
+            "from": 24892,
+            "to": 27356,
+            "count": 0
+          },
+          {
+            "from": 27356,
+            "to": 29820,
+            "count": 2
+          }
+        ]
+      },
+      "international": {
+        "count": 56,
+        "min": 500,
+        "p10": 1420,
+        "p25": 1980,
+        "p50": 4550,
+        "p75": 12600,
+        "p90": 18509,
+        "max": 29820,
+        "mean": 7867,
+        "histogram": [
+          {
+            "from": 500,
+            "to": 2943,
+            "count": 22
+          },
+          {
+            "from": 2943,
+            "to": 5387,
+            "count": 10
+          },
+          {
+            "from": 5387,
+            "to": 7830,
+            "count": 4
+          },
+          {
+            "from": 7830,
+            "to": 10273,
+            "count": 2
+          },
+          {
+            "from": 10273,
+            "to": 12717,
+            "count": 5
+          },
+          {
+            "from": 12717,
+            "to": 15160,
+            "count": 3
+          },
+          {
+            "from": 15160,
+            "to": 17603,
+            "count": 2
+          },
+          {
+            "from": 17603,
+            "to": 20047,
+            "count": 3
+          },
+          {
+            "from": 20047,
+            "to": 22490,
+            "count": 2
+          },
+          {
+            "from": 22490,
+            "to": 24933,
+            "count": 0
+          },
+          {
+            "from": 24933,
+            "to": 27377,
+            "count": 1
+          },
+          {
+            "from": 27377,
+            "to": 29820,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 25,
+          "median": 2700,
+          "min": 1300,
+          "max": 29820
+        },
+        {
+          "city": "Richmond",
+          "count": 12,
+          "median": 4320,
+          "min": 600,
+          "max": 16000
+        },
+        {
+          "city": "New Westminster",
+          "count": 7,
+          "median": 4000,
+          "min": 2295,
+          "max": 28800
+        },
+        {
+          "city": "Surrey",
+          "count": 5,
+          "median": 4800,
+          "min": 1595,
+          "max": 20700
+        },
+        {
+          "city": "North Vancouver",
+          "count": 5,
+          "median": 3168,
+          "min": 2000,
+          "max": 6930
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Courtenay",
+          "credential": "Certificate",
+          "domestic": 250,
+          "intl": 500
+        },
+        {
+          "city": "Richmond",
+          "credential": "Certificate",
+          "domestic": 600,
+          "intl": 1000
+        },
+        {
+          "city": "Richmond",
+          "credential": "Diploma",
+          "domestic": 1200,
+          "intl": 1200
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 1300,
+          "intl": 1300
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 1380,
+          "intl": 1380
+        }
+      ]
+    },
+    {
+      "id": "aesthetics-beauty",
+      "label": "Aesthetics & Beauty",
+      "programCount": 120,
+      "thinData": false,
+      "domestic": {
+        "count": 93,
+        "min": 1000,
+        "p10": 1990,
+        "p25": 3490,
+        "p50": 6500,
+        "p75": 11900,
+        "p90": 16999,
+        "max": 19900,
+        "mean": 7845,
+        "histogram": [
+          {
+            "from": 1000,
+            "to": 2575,
+            "count": 14
+          },
+          {
+            "from": 2575,
+            "to": 4150,
+            "count": 21
+          },
+          {
+            "from": 4150,
+            "to": 5725,
+            "count": 8
+          },
+          {
+            "from": 5725,
+            "to": 7300,
+            "count": 13
+          },
+          {
+            "from": 7300,
+            "to": 8875,
+            "count": 3
+          },
+          {
+            "from": 8875,
+            "to": 10450,
+            "count": 5
+          },
+          {
+            "from": 10450,
+            "to": 12025,
+            "count": 6
+          },
+          {
+            "from": 12025,
+            "to": 13600,
+            "count": 5
+          },
+          {
+            "from": 13600,
+            "to": 15175,
+            "count": 4
+          },
+          {
+            "from": 15175,
+            "to": 16750,
+            "count": 2
+          },
+          {
+            "from": 16750,
+            "to": 18325,
+            "count": 8
+          },
+          {
+            "from": 18325,
+            "to": 19900,
+            "count": 4
+          }
+        ]
+      },
+      "international": {
+        "count": 74,
+        "min": 1590,
+        "p10": 2100,
+        "p25": 3950,
+        "p50": 10000,
+        "p75": 17999,
+        "p90": 21990,
+        "max": 32500,
+        "mean": 11939,
+        "histogram": [
+          {
+            "from": 1590,
+            "to": 4166,
+            "count": 21
+          },
+          {
+            "from": 4166,
+            "to": 6742,
+            "count": 7
+          },
+          {
+            "from": 6742,
+            "to": 9318,
+            "count": 7
+          },
+          {
+            "from": 9318,
+            "to": 11893,
+            "count": 4
+          },
+          {
+            "from": 11893,
+            "to": 14469,
+            "count": 6
+          },
+          {
+            "from": 14469,
+            "to": 17045,
+            "count": 8
+          },
+          {
+            "from": 17045,
+            "to": 19621,
+            "count": 7
+          },
+          {
+            "from": 19621,
+            "to": 22197,
+            "count": 7
+          },
+          {
+            "from": 22197,
+            "to": 24773,
+            "count": 0
+          },
+          {
+            "from": 24773,
+            "to": 27348,
+            "count": 1
+          },
+          {
+            "from": 27348,
+            "to": 29924,
+            "count": 3
+          },
+          {
+            "from": 29924,
+            "to": 32500,
+            "count": 3
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 22,
+          "median": 6800,
+          "min": 1000,
+          "max": 19900
+        },
+        {
+          "city": "North Vancouver",
+          "count": 16,
+          "median": 3390,
+          "min": 1390,
+          "max": 17990
+        },
+        {
+          "city": "Surrey",
+          "count": 15,
+          "median": 7000,
+          "min": 3749,
+          "max": 14990
+        },
+        {
+          "city": "Coquitlam",
+          "count": 14,
+          "median": 3950,
+          "min": 1500,
+          "max": 14000
+        },
+        {
+          "city": "Abbotsford",
+          "count": 7,
+          "median": 10800,
+          "min": 2800,
+          "max": 18500
+        },
+        {
+          "city": "Richmond",
+          "count": 5,
+          "median": 6350,
+          "min": 2800,
+          "max": 9000
+        },
+        {
+          "city": "Victoria",
+          "count": 4,
+          "median": 17000,
+          "min": 17000,
+          "max": 17000
+        },
+        {
+          "city": "Kamloops",
+          "count": 3,
+          "median": 15999,
+          "min": 3999,
+          "max": 16995
+        },
+        {
+          "city": "Delta",
+          "count": 2,
+          "median": 6100,
+          "min": 5000,
+          "max": 6100
+        },
+        {
+          "city": "New Westminster",
+          "count": 2,
+          "median": 16990,
+          "min": 13990,
+          "max": 16990
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 1000,
+          "intl": null
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 1000,
+          "intl": null
+        },
+        {
+          "city": "North Vancouver",
+          "credential": "Certificate",
+          "domestic": 1390,
+          "intl": 1590
+        },
+        {
+          "city": "Coquitlam",
+          "credential": "Certificate",
+          "domestic": 1500,
+          "intl": null
+        },
+        {
+          "city": "Coquitlam",
+          "credential": "Certificate",
+          "domestic": 1500,
+          "intl": null
+        }
+      ]
+    },
+    {
+      "id": "aviation",
+      "label": "Aviation & Piloting",
+      "programCount": 111,
+      "thinData": false,
+      "domestic": {
+        "count": 101,
+        "min": 1200,
+        "p10": 2700,
+        "p25": 3770,
+        "p50": 5115,
+        "p75": 8860,
+        "p90": 22310,
+        "max": 137378,
+        "mean": 11854,
+        "histogram": [
+          {
+            "from": 1200,
+            "to": 12548,
+            "count": 82
+          },
+          {
+            "from": 12548,
+            "to": 23896,
+            "count": 10
+          },
+          {
+            "from": 23896,
+            "to": 35245,
+            "count": 1
+          },
+          {
+            "from": 35245,
+            "to": 46593,
+            "count": 1
+          },
+          {
+            "from": 46593,
+            "to": 57941,
+            "count": 4
+          },
+          {
+            "from": 57941,
+            "to": 69289,
+            "count": 0
+          },
+          {
+            "from": 69289,
+            "to": 80637,
+            "count": 1
+          },
+          {
+            "from": 80637,
+            "to": 91985,
+            "count": 0
+          },
+          {
+            "from": 91985,
+            "to": 103334,
+            "count": 0
+          },
+          {
+            "from": 103334,
+            "to": 114682,
+            "count": 0
+          },
+          {
+            "from": 114682,
+            "to": 126030,
+            "count": 1
+          },
+          {
+            "from": 126030,
+            "to": 137378,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 96,
+        "min": 1200,
+        "p10": 2400,
+        "p25": 3670,
+        "p50": 5115,
+        "p75": 9900,
+        "p90": 23023,
+        "max": 151117,
+        "mean": 12424,
+        "histogram": [
+          {
+            "from": 1200,
+            "to": 13693,
+            "count": 78
+          },
+          {
+            "from": 13693,
+            "to": 26186,
+            "count": 9
+          },
+          {
+            "from": 26186,
+            "to": 38679,
+            "count": 1
+          },
+          {
+            "from": 38679,
+            "to": 51172,
+            "count": 3
+          },
+          {
+            "from": 51172,
+            "to": 63665,
+            "count": 2
+          },
+          {
+            "from": 63665,
+            "to": 76159,
+            "count": 0
+          },
+          {
+            "from": 76159,
+            "to": 88652,
+            "count": 1
+          },
+          {
+            "from": 88652,
+            "to": 101145,
+            "count": 0
+          },
+          {
+            "from": 101145,
+            "to": 113638,
+            "count": 0
+          },
+          {
+            "from": 113638,
+            "to": 126131,
+            "count": 1
+          },
+          {
+            "from": 126131,
+            "to": 138624,
+            "count": 0
+          },
+          {
+            "from": 138624,
+            "to": 151117,
+            "count": 1
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Pitt Meadows",
+          "count": 30,
+          "median": 8500,
+          "min": 1620,
+          "max": 137378
+        },
+        {
+          "city": "Abbotsford",
+          "count": 20,
+          "median": 6865,
+          "min": 1875,
+          "max": 23023
+        },
+        {
+          "city": "Delta",
+          "count": 14,
+          "median": 4800,
+          "min": 1245,
+          "max": 8687
+        },
+        {
+          "city": "Langley",
+          "count": 9,
+          "median": 4500,
+          "min": 1200,
+          "max": 56200
+        },
+        {
+          "city": "Surrey",
+          "count": 6,
+          "median": 12550,
+          "min": 2500,
+          "max": 48250
+        },
+        {
+          "city": "Kelowna",
+          "count": 5,
+          "median": 4030,
+          "min": 2100,
+          "max": 5000
+        },
+        {
+          "city": "Sidney",
+          "count": 5,
+          "median": 5900,
+          "min": 1650,
+          "max": 6095
+        },
+        {
+          "city": "Richmond",
+          "count": 4,
+          "median": 4270,
+          "min": 3530,
+          "max": 4950
+        },
+        {
+          "city": "Chilliwack",
+          "count": 3,
+          "median": 3550,
+          "min": 2700,
+          "max": 5200
+        },
+        {
+          "city": "Kamloops",
+          "count": 3,
+          "median": 3900,
+          "min": 3600,
+          "max": 5500
+        },
+        {
+          "city": "Squamish",
+          "count": 2,
+          "median": 5700,
+          "min": 4850,
+          "max": 5700
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Langley",
+          "credential": "Certificate",
+          "domestic": 1200,
+          "intl": 1200
+        },
+        {
+          "city": "Delta",
+          "credential": "Certificate",
+          "domestic": 1245,
+          "intl": 1245
+        },
+        {
+          "city": "Delta",
+          "credential": "Certificate",
+          "domestic": 1400,
+          "intl": 1400
+        },
+        {
+          "city": "Pitt Meadows",
+          "credential": "Certificate",
+          "domestic": 1620,
+          "intl": 1620
+        },
+        {
+          "city": "Sidney",
+          "credential": "Certificate",
+          "domestic": 1650,
+          "intl": 1650
+        }
+      ]
+    },
+    {
+      "id": "admin-office",
+      "label": "Office Administration",
+      "programCount": 96,
+      "thinData": false,
+      "domestic": {
+        "count": 95,
+        "min": 1823,
+        "p10": 4960,
+        "p25": 7100,
+        "p50": 10182,
+        "p75": 12868,
+        "p90": 16035,
+        "max": 30000,
+        "mean": 10554,
+        "histogram": [
+          {
+            "from": 1823,
+            "to": 4171,
+            "count": 5
+          },
+          {
+            "from": 4171,
+            "to": 6519,
+            "count": 14
+          },
+          {
+            "from": 6519,
+            "to": 8867,
+            "count": 20
+          },
+          {
+            "from": 8867,
+            "to": 11215,
+            "count": 26
+          },
+          {
+            "from": 11215,
+            "to": 13563,
+            "count": 8
+          },
+          {
+            "from": 13563,
+            "to": 15912,
+            "count": 11
+          },
+          {
+            "from": 15912,
+            "to": 18260,
+            "count": 4
+          },
+          {
+            "from": 18260,
+            "to": 20608,
+            "count": 4
+          },
+          {
+            "from": 20608,
+            "to": 22956,
+            "count": 0
+          },
+          {
+            "from": 22956,
+            "to": 25304,
+            "count": 1
+          },
+          {
+            "from": 25304,
+            "to": 27652,
+            "count": 1
+          },
+          {
+            "from": 27652,
+            "to": 30000,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 92,
+        "min": 2000,
+        "p10": 6425,
+        "p25": 8900,
+        "p50": 11300,
+        "p75": 16500,
+        "p90": 20301,
+        "max": 30000,
+        "mean": 12813,
+        "histogram": [
+          {
+            "from": 2000,
+            "to": 4333,
+            "count": 3
+          },
+          {
+            "from": 4333,
+            "to": 6667,
+            "count": 8
+          },
+          {
+            "from": 6667,
+            "to": 9000,
+            "count": 15
+          },
+          {
+            "from": 9000,
+            "to": 11333,
+            "count": 21
+          },
+          {
+            "from": 11333,
+            "to": 13667,
+            "count": 7
+          },
+          {
+            "from": 13667,
+            "to": 16000,
+            "count": 13
+          },
+          {
+            "from": 16000,
+            "to": 18333,
+            "count": 6
+          },
+          {
+            "from": 18333,
+            "to": 20667,
+            "count": 12
+          },
+          {
+            "from": 20667,
+            "to": 23000,
+            "count": 3
+          },
+          {
+            "from": 23000,
+            "to": 25333,
+            "count": 1
+          },
+          {
+            "from": 25333,
+            "to": 27667,
+            "count": 1
+          },
+          {
+            "from": 27667,
+            "to": 30000,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 35,
+          "median": 10000,
+          "min": 5850,
+          "max": 25190
+        },
+        {
+          "city": "New Westminster",
+          "count": 16,
+          "median": 11096,
+          "min": 4650,
+          "max": 19995
+        },
+        {
+          "city": "Surrey",
+          "count": 14,
+          "median": 10473,
+          "min": 3250,
+          "max": 14817
+        },
+        {
+          "city": "Victoria",
+          "count": 12,
+          "median": 11385,
+          "min": 6203,
+          "max": 26000
+        },
+        {
+          "city": "Richmond",
+          "count": 7,
+          "median": 6271,
+          "min": 2000,
+          "max": 30000
+        },
+        {
+          "city": "Kelowna",
+          "count": 3,
+          "median": 9171,
+          "min": 1823,
+          "max": 16987
+        },
+        {
+          "city": "Burnaby",
+          "count": 3,
+          "median": 6900,
+          "min": 4250,
+          "max": 8700
+        },
+        {
+          "city": "Prince George",
+          "count": 2,
+          "median": 5950,
+          "min": 4200,
+          "max": 5950
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Kelowna",
+          "credential": "Certificate",
+          "domestic": 1823,
+          "intl": null
+        },
+        {
+          "city": "Richmond",
+          "credential": "Certificate",
+          "domestic": 2000,
+          "intl": 2000
+        },
+        {
+          "city": "Richmond",
+          "credential": "Certificate",
+          "domestic": 2400,
+          "intl": 2400
+        },
+        {
+          "city": "Surrey",
+          "credential": "Diploma",
+          "domestic": 3250,
+          "intl": 5250
+        },
+        {
+          "city": "Calgary NE",
+          "credential": "Certificate",
+          "domestic": 3990,
+          "intl": 3990
+        }
+      ]
+    },
+    {
+      "id": "animation-digital-arts",
+      "label": "Animation & Digital Arts",
+      "programCount": 89,
+      "thinData": false,
+      "domestic": {
+        "count": 87,
+        "min": 750,
+        "p10": 8757,
+        "p25": 12750,
+        "p50": 22500,
+        "p75": 32000,
+        "p90": 37900,
+        "max": 50750,
+        "mean": 23052,
+        "histogram": [
+          {
+            "from": 750,
+            "to": 4917,
+            "count": 3
+          },
+          {
+            "from": 4917,
+            "to": 9083,
+            "count": 7
+          },
+          {
+            "from": 9083,
+            "to": 13250,
+            "count": 13
+          },
+          {
+            "from": 13250,
+            "to": 17417,
+            "count": 7
+          },
+          {
+            "from": 17417,
+            "to": 21583,
+            "count": 10
+          },
+          {
+            "from": 21583,
+            "to": 25750,
+            "count": 9
+          },
+          {
+            "from": 25750,
+            "to": 29917,
+            "count": 11
+          },
+          {
+            "from": 29917,
+            "to": 34083,
+            "count": 11
+          },
+          {
+            "from": 34083,
+            "to": 38250,
+            "count": 8
+          },
+          {
+            "from": 38250,
+            "to": 42417,
+            "count": 3
+          },
+          {
+            "from": 42417,
+            "to": 46583,
+            "count": 2
+          },
+          {
+            "from": 46583,
+            "to": 50750,
+            "count": 3
+          }
+        ]
+      },
+      "international": {
+        "count": 87,
+        "min": 2050,
+        "p10": 7195,
+        "p25": 14750,
+        "p50": 28750,
+        "p75": 35900,
+        "p90": 47539,
+        "max": 67750,
+        "mean": 27658,
+        "histogram": [
+          {
+            "from": 2050,
+            "to": 7525,
+            "count": 9
+          },
+          {
+            "from": 7525,
+            "to": 13000,
+            "count": 9
+          },
+          {
+            "from": 13000,
+            "to": 18475,
+            "count": 6
+          },
+          {
+            "from": 18475,
+            "to": 23950,
+            "count": 12
+          },
+          {
+            "from": 23950,
+            "to": 29425,
+            "count": 9
+          },
+          {
+            "from": 29425,
+            "to": 34900,
+            "count": 16
+          },
+          {
+            "from": 34900,
+            "to": 40375,
+            "count": 10
+          },
+          {
+            "from": 40375,
+            "to": 45850,
+            "count": 5
+          },
+          {
+            "from": 45850,
+            "to": 51325,
+            "count": 5
+          },
+          {
+            "from": 51325,
+            "to": 56800,
+            "count": 3
+          },
+          {
+            "from": 56800,
+            "to": 62275,
+            "count": 1
+          },
+          {
+            "from": 62275,
+            "to": 67750,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 52,
+          "median": 22500,
+          "min": 2785,
+          "max": 47080
+        },
+        {
+          "city": "North Vancouver",
+          "count": 12,
+          "median": 26750,
+          "min": 4950,
+          "max": 50750
+        },
+        {
+          "city": "Burnaby",
+          "count": 9,
+          "median": 32000,
+          "min": 25000,
+          "max": 32000
+        },
+        {
+          "city": "Kelowna",
+          "count": 8,
+          "median": 20250,
+          "min": 750,
+          "max": 31500
+        },
+        {
+          "city": "New Westminster",
+          "count": 3,
+          "median": 14964,
+          "min": 14964,
+          "max": 19200
+        },
+        {
+          "city": "Victoria",
+          "count": 2,
+          "median": 21000,
+          "min": 10950,
+          "max": 21000
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Kelowna",
+          "credential": "Certificate",
+          "domestic": 750,
+          "intl": null
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 2785,
+          "intl": 3185
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 2850,
+          "intl": 2850
+        },
+        {
+          "city": "North Vancouver",
+          "credential": "Certificate",
+          "domestic": 4950,
+          "intl": 5500
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 5695,
+          "intl": 7195
+        }
+      ]
+    },
+    {
+      "id": "accounting",
+      "label": "Accounting & Finance",
+      "programCount": 77,
+      "thinData": false,
+      "domestic": {
+        "count": 72,
+        "min": 1898,
+        "p10": 5000,
+        "p25": 7500,
+        "p50": 10695,
+        "p75": 14500,
+        "p90": 17173,
+        "max": 28000,
+        "mean": 11334,
+        "histogram": [
+          {
+            "from": 1898,
+            "to": 4073,
+            "count": 6
+          },
+          {
+            "from": 4073,
+            "to": 6248,
+            "count": 3
+          },
+          {
+            "from": 6248,
+            "to": 8424,
+            "count": 14
+          },
+          {
+            "from": 8424,
+            "to": 10599,
+            "count": 13
+          },
+          {
+            "from": 10599,
+            "to": 12774,
+            "count": 9
+          },
+          {
+            "from": 12774,
+            "to": 14949,
+            "count": 10
+          },
+          {
+            "from": 14949,
+            "to": 17124,
+            "count": 9
+          },
+          {
+            "from": 17124,
+            "to": 19299,
+            "count": 3
+          },
+          {
+            "from": 19299,
+            "to": 21475,
+            "count": 1
+          },
+          {
+            "from": 21475,
+            "to": 23650,
+            "count": 2
+          },
+          {
+            "from": 23650,
+            "to": 25825,
+            "count": 1
+          },
+          {
+            "from": 25825,
+            "to": 28000,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 73,
+        "min": 1898,
+        "p10": 6250,
+        "p25": 10000,
+        "p50": 13260,
+        "p75": 17638,
+        "p90": 22420,
+        "max": 40000,
+        "mean": 14578,
+        "histogram": [
+          {
+            "from": 1898,
+            "to": 5073,
+            "count": 6
+          },
+          {
+            "from": 5073,
+            "to": 8248,
+            "count": 3
+          },
+          {
+            "from": 8248,
+            "to": 11424,
+            "count": 15
+          },
+          {
+            "from": 11424,
+            "to": 14599,
+            "count": 17
+          },
+          {
+            "from": 14599,
+            "to": 17774,
+            "count": 14
+          },
+          {
+            "from": 17774,
+            "to": 20949,
+            "count": 6
+          },
+          {
+            "from": 20949,
+            "to": 24124,
+            "count": 6
+          },
+          {
+            "from": 24124,
+            "to": 27299,
+            "count": 3
+          },
+          {
+            "from": 27299,
+            "to": 30475,
+            "count": 1
+          },
+          {
+            "from": 30475,
+            "to": 33650,
+            "count": 0
+          },
+          {
+            "from": 33650,
+            "to": 36825,
+            "count": 0
+          },
+          {
+            "from": 36825,
+            "to": 40000,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Surrey",
+          "count": 15,
+          "median": 9032,
+          "min": 3620,
+          "max": 16800
+        },
+        {
+          "city": "Vancouver",
+          "count": 13,
+          "median": 12484,
+          "min": 3450,
+          "max": 25190
+        },
+        {
+          "city": "Richmond",
+          "count": 11,
+          "median": 8661,
+          "min": 2200,
+          "max": 16000
+        },
+        {
+          "city": "Burnaby",
+          "count": 9,
+          "median": 10200,
+          "min": 3975,
+          "max": 18500
+        },
+        {
+          "city": "Victoria",
+          "count": 8,
+          "median": 13031,
+          "min": 7279,
+          "max": 20960
+        },
+        {
+          "city": "New Westminster",
+          "count": 7,
+          "median": 10400,
+          "min": 4000,
+          "max": 14194
+        },
+        {
+          "city": "Kelowna",
+          "count": 4,
+          "median": 9900,
+          "min": 1898,
+          "max": 16838
+        },
+        {
+          "city": "North Vancouver",
+          "count": 2,
+          "median": 28000,
+          "min": 21750,
+          "max": 28000
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Kelowna",
+          "credential": "Certificate",
+          "domestic": 1898,
+          "intl": 1898
+        },
+        {
+          "city": "Richmond",
+          "credential": "Certificate",
+          "domestic": 2200,
+          "intl": 2200
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 3450,
+          "intl": 3450
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 3620,
+          "intl": 4120
+        },
+        {
+          "city": "Burnaby",
+          "credential": "Certificate",
+          "domestic": 3975,
+          "intl": 3975
+        }
+      ]
+    },
+    {
+      "id": "social-community",
+      "label": "Social & Community Services",
+      "programCount": 75,
+      "thinData": false,
+      "domestic": {
+        "count": 63,
+        "min": 1550,
+        "p10": 4850,
+        "p25": 7920,
+        "p50": 10000,
+        "p75": 14156,
+        "p90": 17744,
+        "max": 30000,
+        "mean": 11241,
+        "histogram": [
+          {
+            "from": 1550,
+            "to": 3921,
+            "count": 3
+          },
+          {
+            "from": 3921,
+            "to": 6292,
+            "count": 7
+          },
+          {
+            "from": 6292,
+            "to": 8663,
+            "count": 9
+          },
+          {
+            "from": 8663,
+            "to": 11033,
+            "count": 19
+          },
+          {
+            "from": 11033,
+            "to": 13404,
+            "count": 9
+          },
+          {
+            "from": 13404,
+            "to": 15775,
+            "count": 8
+          },
+          {
+            "from": 15775,
+            "to": 18146,
+            "count": 2
+          },
+          {
+            "from": 18146,
+            "to": 20517,
+            "count": 2
+          },
+          {
+            "from": 20517,
+            "to": 22888,
+            "count": 1
+          },
+          {
+            "from": 22888,
+            "to": 25258,
+            "count": 0
+          },
+          {
+            "from": 25258,
+            "to": 27629,
+            "count": 2
+          },
+          {
+            "from": 27629,
+            "to": 30000,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 61,
+        "min": 1550,
+        "p10": 4850,
+        "p25": 10500,
+        "p50": 13189,
+        "p75": 18270,
+        "p90": 22899,
+        "max": 30000,
+        "mean": 14209,
+        "histogram": [
+          {
+            "from": 1550,
+            "to": 3921,
+            "count": 2
+          },
+          {
+            "from": 3921,
+            "to": 6292,
+            "count": 7
+          },
+          {
+            "from": 6292,
+            "to": 8663,
+            "count": 1
+          },
+          {
+            "from": 8663,
+            "to": 11033,
+            "count": 10
+          },
+          {
+            "from": 11033,
+            "to": 13404,
+            "count": 12
+          },
+          {
+            "from": 13404,
+            "to": 15775,
+            "count": 4
+          },
+          {
+            "from": 15775,
+            "to": 18146,
+            "count": 8
+          },
+          {
+            "from": 18146,
+            "to": 20517,
+            "count": 8
+          },
+          {
+            "from": 20517,
+            "to": 22888,
+            "count": 2
+          },
+          {
+            "from": 22888,
+            "to": 25258,
+            "count": 4
+          },
+          {
+            "from": 25258,
+            "to": 27629,
+            "count": 2
+          },
+          {
+            "from": 27629,
+            "to": 30000,
+            "count": 1
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 19,
+          "median": 9590,
+          "min": 4450,
+          "max": 26400
+        },
+        {
+          "city": "Surrey",
+          "count": 12,
+          "median": 8500,
+          "min": 1550,
+          "max": 30000
+        },
+        {
+          "city": "New Westminster",
+          "count": 9,
+          "median": 15595,
+          "min": 9675,
+          "max": 19344
+        },
+        {
+          "city": "Campbell River",
+          "count": 8,
+          "median": 13046,
+          "min": 8987,
+          "max": 17744
+        },
+        {
+          "city": "Victoria",
+          "count": 3,
+          "median": 16481,
+          "min": 13127,
+          "max": 22800
+        },
+        {
+          "city": "Langley",
+          "count": 2,
+          "median": 10000,
+          "min": 3990,
+          "max": 10000
+        },
+        {
+          "city": "North Vancouver",
+          "count": 2,
+          "median": 7500,
+          "min": 4850,
+          "max": 7500
+        },
+        {
+          "city": "Richmond",
+          "count": 2,
+          "median": 12000,
+          "min": 8851,
+          "max": 12000
+        },
+        {
+          "city": "Kelowna",
+          "count": 2,
+          "median": 10890,
+          "min": 8950,
+          "max": 10890
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 1550,
+          "intl": 1550
+        },
+        {
+          "city": "Agassiz",
+          "credential": "Certificate",
+          "domestic": 3750,
+          "intl": 3750
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 3875,
+          "intl": 4375
+        },
+        {
+          "city": "Langley",
+          "credential": "Certificate",
+          "domestic": 3990,
+          "intl": 3990
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 4450,
+          "intl": 4450
+        }
+      ]
+    },
+    {
+      "id": "construction-trades",
+      "label": "Construction & Trades",
+      "programCount": 65,
+      "thinData": false,
+      "domestic": {
+        "count": 53,
+        "min": 1500,
+        "p10": 4247,
+        "p25": 5700,
+        "p50": 10800,
+        "p75": 18000,
+        "p90": 28500,
+        "max": 37000,
+        "mean": 13175,
+        "histogram": [
+          {
+            "from": 1500,
+            "to": 4458,
+            "count": 8
+          },
+          {
+            "from": 4458,
+            "to": 7417,
+            "count": 8
+          },
+          {
+            "from": 7417,
+            "to": 10375,
+            "count": 9
+          },
+          {
+            "from": 10375,
+            "to": 13333,
+            "count": 7
+          },
+          {
+            "from": 13333,
+            "to": 16292,
+            "count": 3
+          },
+          {
+            "from": 16292,
+            "to": 19250,
+            "count": 5
+          },
+          {
+            "from": 19250,
+            "to": 22208,
+            "count": 4
+          },
+          {
+            "from": 22208,
+            "to": 25167,
+            "count": 2
+          },
+          {
+            "from": 25167,
+            "to": 28125,
+            "count": 1
+          },
+          {
+            "from": 28125,
+            "to": 31083,
+            "count": 3
+          },
+          {
+            "from": 31083,
+            "to": 34042,
+            "count": 2
+          },
+          {
+            "from": 34042,
+            "to": 37000,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 22,
+        "min": 1500,
+        "p10": 3925,
+        "p25": 6300,
+        "p50": 11950,
+        "p75": 17000,
+        "p90": 21400,
+        "max": 28950,
+        "mean": 11836,
+        "histogram": [
+          {
+            "from": 1500,
+            "to": 3788,
+            "count": 2
+          },
+          {
+            "from": 3788,
+            "to": 6075,
+            "count": 3
+          },
+          {
+            "from": 6075,
+            "to": 8363,
+            "count": 5
+          },
+          {
+            "from": 8363,
+            "to": 10650,
+            "count": 1
+          },
+          {
+            "from": 10650,
+            "to": 12938,
+            "count": 3
+          },
+          {
+            "from": 12938,
+            "to": 15225,
+            "count": 0
+          },
+          {
+            "from": 15225,
+            "to": 17513,
+            "count": 4
+          },
+          {
+            "from": 17513,
+            "to": 19800,
+            "count": 0
+          },
+          {
+            "from": 19800,
+            "to": 22088,
+            "count": 2
+          },
+          {
+            "from": 22088,
+            "to": 24375,
+            "count": 1
+          },
+          {
+            "from": 24375,
+            "to": 26663,
+            "count": 0
+          },
+          {
+            "from": 26663,
+            "to": 28950,
+            "count": 1
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Calgary",
+          "count": 13,
+          "median": 8000,
+          "min": 1595,
+          "max": 28950
+        },
+        {
+          "city": "Prince George",
+          "count": 12,
+          "median": 19500,
+          "min": 5000,
+          "max": 31400
+        },
+        {
+          "city": "Burnaby",
+          "count": 9,
+          "median": 9900,
+          "min": 1500,
+          "max": 17000
+        },
+        {
+          "city": "Langley",
+          "count": 7,
+          "median": 10800,
+          "min": 4247,
+          "max": 31899
+        },
+        {
+          "city": "Abbotsford",
+          "count": 5,
+          "median": 9450,
+          "min": 4450,
+          "max": 17450
+        },
+        {
+          "city": "Quesnel",
+          "count": 5,
+          "median": 15000,
+          "min": 9000,
+          "max": 37000
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Burnaby",
+          "credential": "Certificate",
+          "domestic": 1500,
+          "intl": 1500
+        },
+        {
+          "city": "Calgary",
+          "credential": "Certificate",
+          "domestic": 1595,
+          "intl": 1595
+        },
+        {
+          "city": "Calgary",
+          "credential": "Certificate",
+          "domestic": 2995,
+          "intl": null
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 3425,
+          "intl": 3925
+        },
+        {
+          "city": "Burnaby",
+          "credential": "Certificate",
+          "domestic": 3500,
+          "intl": null
+        }
+      ]
+    },
+    {
+      "id": "acupuncture-wellness",
+      "label": "Acupuncture & Eastern Medicine",
+      "programCount": 65,
+      "thinData": false,
+      "domestic": {
+        "count": 62,
+        "min": 1988,
+        "p10": 8800,
+        "p25": 10000,
+        "p50": 11115,
+        "p75": 13775,
+        "p90": 30000,
+        "max": 56059,
+        "mean": 14405,
+        "histogram": [
+          {
+            "from": 1988,
+            "to": 6494,
+            "count": 3
+          },
+          {
+            "from": 6494,
+            "to": 11000,
+            "count": 27
+          },
+          {
+            "from": 11000,
+            "to": 15506,
+            "count": 23
+          },
+          {
+            "from": 15506,
+            "to": 20012,
+            "count": 1
+          },
+          {
+            "from": 20012,
+            "to": 24518,
+            "count": 1
+          },
+          {
+            "from": 24518,
+            "to": 29024,
+            "count": 0
+          },
+          {
+            "from": 29024,
+            "to": 33529,
+            "count": 3
+          },
+          {
+            "from": 33529,
+            "to": 38035,
+            "count": 1
+          },
+          {
+            "from": 38035,
+            "to": 42541,
+            "count": 0
+          },
+          {
+            "from": 42541,
+            "to": 47047,
+            "count": 1
+          },
+          {
+            "from": 47047,
+            "to": 51553,
+            "count": 1
+          },
+          {
+            "from": 51553,
+            "to": 56059,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 61,
+        "min": 2593,
+        "p10": 8800,
+        "p25": 10000,
+        "p50": 11798,
+        "p75": 15675,
+        "p90": 24000,
+        "max": 73119,
+        "mean": 16276,
+        "histogram": [
+          {
+            "from": 2593,
+            "to": 8470,
+            "count": 3
+          },
+          {
+            "from": 8470,
+            "to": 14347,
+            "count": 35
+          },
+          {
+            "from": 14347,
+            "to": 20225,
+            "count": 15
+          },
+          {
+            "from": 20225,
+            "to": 26102,
+            "count": 2
+          },
+          {
+            "from": 26102,
+            "to": 31979,
+            "count": 0
+          },
+          {
+            "from": 31979,
+            "to": 37856,
+            "count": 0
+          },
+          {
+            "from": 37856,
+            "to": 43733,
+            "count": 2
+          },
+          {
+            "from": 43733,
+            "to": 49610,
+            "count": 1
+          },
+          {
+            "from": 49610,
+            "to": 55488,
+            "count": 0
+          },
+          {
+            "from": 55488,
+            "to": 61365,
+            "count": 1
+          },
+          {
+            "from": 61365,
+            "to": 67242,
+            "count": 1
+          },
+          {
+            "from": 67242,
+            "to": 73119,
+            "count": 1
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Burnaby",
+          "count": 15,
+          "median": 12934,
+          "min": 10704,
+          "max": 14161
+        },
+        {
+          "city": "Saanich",
+          "count": 12,
+          "median": 8800,
+          "min": 8800,
+          "max": 8800
+        },
+        {
+          "city": "Richmond",
+          "count": 11,
+          "median": 13775,
+          "min": 6000,
+          "max": 30000
+        },
+        {
+          "city": "New Westminster",
+          "count": 10,
+          "median": 10000,
+          "min": 10000,
+          "max": 51292
+        },
+        {
+          "city": "Victoria",
+          "count": 8,
+          "median": 11115,
+          "min": 10982,
+          "max": 24000
+        },
+        {
+          "city": "Vancouver",
+          "count": 5,
+          "median": 32926,
+          "min": 1988,
+          "max": 56059
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 1988,
+          "intl": 2593
+        },
+        {
+          "city": "Nanaimo",
+          "credential": "Diploma",
+          "domestic": 4870,
+          "intl": 4495
+        },
+        {
+          "city": "Richmond",
+          "credential": "Diploma",
+          "domestic": 6000,
+          "intl": 6000
+        },
+        {
+          "city": "Saanich",
+          "credential": "Diploma",
+          "domestic": 8800,
+          "intl": 8800
+        },
+        {
+          "city": "Saanich",
+          "credential": "Diploma",
+          "domestic": 8800,
+          "intl": 8800
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing",
+      "programCount": 61,
+      "thinData": false,
+      "domestic": {
+        "count": 54,
+        "min": 4320,
+        "p10": 6900,
+        "p25": 9800,
+        "p50": 11990,
+        "p75": 13500,
+        "p90": 15600,
+        "max": 25320,
+        "mean": 11801,
+        "histogram": [
+          {
+            "from": 4320,
+            "to": 6070,
+            "count": 2
+          },
+          {
+            "from": 6070,
+            "to": 7820,
+            "count": 5
+          },
+          {
+            "from": 7820,
+            "to": 9570,
+            "count": 5
+          },
+          {
+            "from": 9570,
+            "to": 11320,
+            "count": 14
+          },
+          {
+            "from": 11320,
+            "to": 13070,
+            "count": 9
+          },
+          {
+            "from": 13070,
+            "to": 14820,
+            "count": 11
+          },
+          {
+            "from": 14820,
+            "to": 16570,
+            "count": 7
+          },
+          {
+            "from": 16570,
+            "to": 18320,
+            "count": 0
+          },
+          {
+            "from": 18320,
+            "to": 20070,
+            "count": 0
+          },
+          {
+            "from": 20070,
+            "to": 21820,
+            "count": 0
+          },
+          {
+            "from": 21820,
+            "to": 23570,
+            "count": 0
+          },
+          {
+            "from": 23570,
+            "to": 25320,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 56,
+        "min": 2500,
+        "p10": 8250,
+        "p25": 10500,
+        "p50": 12995,
+        "p75": 16000,
+        "p90": 18250,
+        "max": 34220,
+        "mean": 13372,
+        "histogram": [
+          {
+            "from": 2500,
+            "to": 5143,
+            "count": 2
+          },
+          {
+            "from": 5143,
+            "to": 7787,
+            "count": 3
+          },
+          {
+            "from": 7787,
+            "to": 10430,
+            "count": 6
+          },
+          {
+            "from": 10430,
+            "to": 13073,
+            "count": 19
+          },
+          {
+            "from": 13073,
+            "to": 15717,
+            "count": 11
+          },
+          {
+            "from": 15717,
+            "to": 18360,
+            "count": 10
+          },
+          {
+            "from": 18360,
+            "to": 21003,
+            "count": 2
+          },
+          {
+            "from": 21003,
+            "to": 23647,
+            "count": 1
+          },
+          {
+            "from": 23647,
+            "to": 26290,
+            "count": 0
+          },
+          {
+            "from": 26290,
+            "to": 28933,
+            "count": 0
+          },
+          {
+            "from": 28933,
+            "to": 31577,
+            "count": 1
+          },
+          {
+            "from": 31577,
+            "to": 34220,
+            "count": 1
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 35,
+          "median": 11990,
+          "min": 6900,
+          "max": 16500
+        },
+        {
+          "city": "Surrey",
+          "count": 8,
+          "median": 13800,
+          "min": 4320,
+          "max": 14806
+        },
+        {
+          "city": "Richmond",
+          "count": 5,
+          "median": 9600,
+          "min": 6900,
+          "max": 15600
+        },
+        {
+          "city": "Burnaby",
+          "count": 4,
+          "median": 16500,
+          "min": 9800,
+          "max": 25320
+        },
+        {
+          "city": "Kelowna",
+          "count": 2,
+          "median": 13612,
+          "min": 6737,
+          "max": 13612
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 4320,
+          "intl": 6000
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 5940,
+          "intl": 8250
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 6480,
+          "intl": 9000
+        },
+        {
+          "city": "Surrey",
+          "credential": "Diploma",
+          "domestic": 6500,
+          "intl": 10500
+        },
+        {
+          "city": "Kelowna",
+          "credential": "Certificate",
+          "domestic": 6737,
+          "intl": 6737
+        }
+      ]
+    },
+    {
+      "id": "medical-office",
+      "label": "Medical Office & Admin",
+      "programCount": 58,
+      "thinData": false,
+      "domestic": {
+        "count": 54,
+        "min": 4795,
+        "p10": 6100,
+        "p25": 8995,
+        "p50": 11689,
+        "p75": 15876,
+        "p90": 21500,
+        "max": 25190,
+        "mean": 12799,
+        "histogram": [
+          {
+            "from": 4795,
+            "to": 6495,
+            "count": 7
+          },
+          {
+            "from": 6495,
+            "to": 8194,
+            "count": 6
+          },
+          {
+            "from": 8194,
+            "to": 9894,
+            "count": 5
+          },
+          {
+            "from": 9894,
+            "to": 11593,
+            "count": 9
+          },
+          {
+            "from": 11593,
+            "to": 13293,
+            "count": 4
+          },
+          {
+            "from": 13293,
+            "to": 14993,
+            "count": 7
+          },
+          {
+            "from": 14993,
+            "to": 16692,
+            "count": 5
+          },
+          {
+            "from": 16692,
+            "to": 18392,
+            "count": 4
+          },
+          {
+            "from": 18392,
+            "to": 20091,
+            "count": 1
+          },
+          {
+            "from": 20091,
+            "to": 21791,
+            "count": 1
+          },
+          {
+            "from": 21791,
+            "to": 23490,
+            "count": 0
+          },
+          {
+            "from": 23490,
+            "to": 25190,
+            "count": 5
+          }
+        ]
+      },
+      "international": {
+        "count": 53,
+        "min": 5500,
+        "p10": 8290,
+        "p25": 10360,
+        "p50": 15143,
+        "p75": 20110,
+        "p90": 25190,
+        "max": 29635,
+        "mean": 15703,
+        "histogram": [
+          {
+            "from": 5500,
+            "to": 7511,
+            "count": 5
+          },
+          {
+            "from": 7511,
+            "to": 9523,
+            "count": 3
+          },
+          {
+            "from": 9523,
+            "to": 11534,
+            "count": 10
+          },
+          {
+            "from": 11534,
+            "to": 13545,
+            "count": 4
+          },
+          {
+            "from": 13545,
+            "to": 15556,
+            "count": 8
+          },
+          {
+            "from": 15556,
+            "to": 17568,
+            "count": 3
+          },
+          {
+            "from": 17568,
+            "to": 19579,
+            "count": 4
+          },
+          {
+            "from": 19579,
+            "to": 21590,
+            "count": 5
+          },
+          {
+            "from": 21590,
+            "to": 23601,
+            "count": 3
+          },
+          {
+            "from": 23601,
+            "to": 25613,
+            "count": 6
+          },
+          {
+            "from": 25613,
+            "to": 27624,
+            "count": 0
+          },
+          {
+            "from": 27624,
+            "to": 29635,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 14,
+          "median": 14335,
+          "min": 5500,
+          "max": 25190
+        },
+        {
+          "city": "Surrey",
+          "count": 14,
+          "median": 10360,
+          "min": 4925,
+          "max": 18000
+        },
+        {
+          "city": "New Westminster",
+          "count": 8,
+          "median": 13635,
+          "min": 4795,
+          "max": 15876
+        },
+        {
+          "city": "Victoria",
+          "count": 5,
+          "median": 12233,
+          "min": 8000,
+          "max": 17492
+        },
+        {
+          "city": "Campbell River",
+          "count": 4,
+          "median": 18702,
+          "min": 11689,
+          "max": 21500
+        },
+        {
+          "city": "Richmond",
+          "count": 3,
+          "median": 10200,
+          "min": 7956,
+          "max": 15469
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "New Westminster",
+          "credential": "Certificate",
+          "domestic": 4795,
+          "intl": 6290
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 4925,
+          "intl": 6925
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 5500,
+          "intl": 5500
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 5928,
+          "intl": 5928
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 6100,
+          "intl": 11200
+        }
+      ]
+    },
+    {
+      "id": "health-care-assistant",
+      "label": "Health Care Assistant",
+      "programCount": 57,
+      "thinData": false,
+      "domestic": {
+        "count": 47,
+        "min": 1820,
+        "p10": 3405,
+        "p25": 6700,
+        "p50": 9100,
+        "p75": 10602,
+        "p90": 13500,
+        "max": 16500,
+        "mean": 8669,
+        "histogram": [
+          {
+            "from": 1820,
+            "to": 3043,
+            "count": 2
+          },
+          {
+            "from": 3043,
+            "to": 4267,
+            "count": 8
+          },
+          {
+            "from": 4267,
+            "to": 5490,
+            "count": 0
+          },
+          {
+            "from": 5490,
+            "to": 6713,
+            "count": 2
+          },
+          {
+            "from": 6713,
+            "to": 7937,
+            "count": 7
+          },
+          {
+            "from": 7937,
+            "to": 9160,
+            "count": 7
+          },
+          {
+            "from": 9160,
+            "to": 10383,
+            "count": 6
+          },
+          {
+            "from": 10383,
+            "to": 11607,
+            "count": 6
+          },
+          {
+            "from": 11607,
+            "to": 12830,
+            "count": 3
+          },
+          {
+            "from": 12830,
+            "to": 14053,
+            "count": 2
+          },
+          {
+            "from": 14053,
+            "to": 15277,
+            "count": 2
+          },
+          {
+            "from": 15277,
+            "to": 16500,
+            "count": 2
+          }
+        ]
+      },
+      "international": {
+        "count": 48,
+        "min": 1820,
+        "p10": 3990,
+        "p25": 9580,
+        "p50": 12000,
+        "p75": 14902,
+        "p90": 18697,
+        "max": 23000,
+        "mean": 11624,
+        "histogram": [
+          {
+            "from": 1820,
+            "to": 3585,
+            "count": 2
+          },
+          {
+            "from": 3585,
+            "to": 5350,
+            "count": 6
+          },
+          {
+            "from": 5350,
+            "to": 7115,
+            "count": 3
+          },
+          {
+            "from": 7115,
+            "to": 8880,
+            "count": 0
+          },
+          {
+            "from": 8880,
+            "to": 10645,
+            "count": 5
+          },
+          {
+            "from": 10645,
+            "to": 12410,
+            "count": 11
+          },
+          {
+            "from": 12410,
+            "to": 14175,
+            "count": 7
+          },
+          {
+            "from": 14175,
+            "to": 15940,
+            "count": 8
+          },
+          {
+            "from": 15940,
+            "to": 17705,
+            "count": 0
+          },
+          {
+            "from": 17705,
+            "to": 19470,
+            "count": 3
+          },
+          {
+            "from": 19470,
+            "to": 21235,
+            "count": 2
+          },
+          {
+            "from": 21235,
+            "to": 23000,
+            "count": 1
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 14,
+          "median": 9100,
+          "min": 1820,
+          "max": 11595
+        },
+        {
+          "city": "Surrey",
+          "count": 10,
+          "median": 7370,
+          "min": 2950,
+          "max": 13420
+        },
+        {
+          "city": "New Westminster",
+          "count": 7,
+          "median": 9500,
+          "min": 3970,
+          "max": 11991
+        },
+        {
+          "city": "Richmond",
+          "count": 5,
+          "median": 7500,
+          "min": 4000,
+          "max": 16500
+        },
+        {
+          "city": "Burnaby",
+          "count": 4,
+          "median": 11000,
+          "min": 3950,
+          "max": 13500
+        },
+        {
+          "city": "Victoria",
+          "count": 2,
+          "median": 15400,
+          "min": 11920,
+          "max": 15400
+        },
+        {
+          "city": "Kelowna",
+          "count": 2,
+          "median": 9070,
+          "min": 7795,
+          "max": 9070
+        },
+        {
+          "city": "Campbell River",
+          "count": 2,
+          "median": 14805,
+          "min": 10465,
+          "max": 14805
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 1820,
+          "intl": 1820
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 2950,
+          "intl": 3950
+        },
+        {
+          "city": "Surrey",
+          "credential": "Diploma",
+          "domestic": 3150,
+          "intl": 5150
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 3380,
+          "intl": 6760
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 3405,
+          "intl": 3405
+        }
+      ]
+    },
+    {
+      "id": "acting-arts",
+      "label": "Acting & Performing Arts",
+      "programCount": 55,
+      "thinData": false,
+      "domestic": {
+        "count": 50,
+        "min": 3950,
+        "p10": 6850,
+        "p25": 8500,
+        "p50": 14900,
+        "p75": 20600,
+        "p90": 30000,
+        "max": 41961,
+        "mean": 15667,
+        "histogram": [
+          {
+            "from": 3950,
+            "to": 7118,
+            "count": 10
+          },
+          {
+            "from": 7118,
+            "to": 10285,
+            "count": 9
+          },
+          {
+            "from": 10285,
+            "to": 13453,
+            "count": 4
+          },
+          {
+            "from": 13453,
+            "to": 16620,
+            "count": 9
+          },
+          {
+            "from": 16620,
+            "to": 19788,
+            "count": 3
+          },
+          {
+            "from": 19788,
+            "to": 22956,
+            "count": 6
+          },
+          {
+            "from": 22956,
+            "to": 26123,
+            "count": 2
+          },
+          {
+            "from": 26123,
+            "to": 29291,
+            "count": 2
+          },
+          {
+            "from": 29291,
+            "to": 32458,
+            "count": 2
+          },
+          {
+            "from": 32458,
+            "to": 35626,
+            "count": 0
+          },
+          {
+            "from": 35626,
+            "to": 38793,
+            "count": 2
+          },
+          {
+            "from": 38793,
+            "to": 41961,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 53,
+        "min": 3950,
+        "p10": 9450,
+        "p25": 13070,
+        "p50": 19237,
+        "p75": 29750,
+        "p90": 39000,
+        "max": 52346,
+        "mean": 21966,
+        "histogram": [
+          {
+            "from": 3950,
+            "to": 7983,
+            "count": 3
+          },
+          {
+            "from": 7983,
+            "to": 12016,
+            "count": 8
+          },
+          {
+            "from": 12016,
+            "to": 16049,
+            "count": 10
+          },
+          {
+            "from": 16049,
+            "to": 20082,
+            "count": 9
+          },
+          {
+            "from": 20082,
+            "to": 24115,
+            "count": 3
+          },
+          {
+            "from": 24115,
+            "to": 28148,
+            "count": 4
+          },
+          {
+            "from": 28148,
+            "to": 32181,
+            "count": 5
+          },
+          {
+            "from": 32181,
+            "to": 36214,
+            "count": 4
+          },
+          {
+            "from": 36214,
+            "to": 40247,
+            "count": 4
+          },
+          {
+            "from": 40247,
+            "to": 44280,
+            "count": 0
+          },
+          {
+            "from": 44280,
+            "to": 48313,
+            "count": 1
+          },
+          {
+            "from": 48313,
+            "to": 52346,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 38,
+          "median": 14900,
+          "min": 3950,
+          "max": 41961
+        },
+        {
+          "city": "Victoria",
+          "count": 8,
+          "median": 10200,
+          "min": 8195,
+          "max": 19950
+        },
+        {
+          "city": "Richmond",
+          "count": 3,
+          "median": 15000,
+          "min": 15000,
+          "max": 30000
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Vancouver",
+          "credential": "Other",
+          "domestic": 3950,
+          "intl": 3950
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 4970,
+          "intl": 9450
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 4970,
+          "intl": 9450
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 5688,
+          "intl": 6938
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 5750,
+          "intl": 5750
+        }
+      ]
+    },
+    {
+      "id": "early-childhood-ed",
+      "label": "Early Childhood Education",
+      "programCount": 51,
+      "thinData": false,
+      "domestic": {
+        "count": 50,
+        "min": 1830,
+        "p10": 3995,
+        "p25": 6820,
+        "p50": 12406,
+        "p75": 18494,
+        "p90": 21960,
+        "max": 30604,
+        "mean": 12449,
+        "histogram": [
+          {
+            "from": 1830,
+            "to": 4228,
+            "count": 7
+          },
+          {
+            "from": 4228,
+            "to": 6626,
+            "count": 5
+          },
+          {
+            "from": 6626,
+            "to": 9024,
+            "count": 11
+          },
+          {
+            "from": 9024,
+            "to": 11421,
+            "count": 1
+          },
+          {
+            "from": 11421,
+            "to": 13819,
+            "count": 3
+          },
+          {
+            "from": 13819,
+            "to": 16217,
+            "count": 7
+          },
+          {
+            "from": 16217,
+            "to": 18615,
+            "count": 4
+          },
+          {
+            "from": 18615,
+            "to": 21013,
+            "count": 6
+          },
+          {
+            "from": 21013,
+            "to": 23411,
+            "count": 4
+          },
+          {
+            "from": 23411,
+            "to": 25808,
+            "count": 0
+          },
+          {
+            "from": 25808,
+            "to": 28206,
+            "count": 0
+          },
+          {
+            "from": 28206,
+            "to": 30604,
+            "count": 2
+          }
+        ]
+      },
+      "international": {
+        "count": 47,
+        "min": 2011,
+        "p10": 6470,
+        "p25": 9733,
+        "p50": 15726,
+        "p75": 25125,
+        "p90": 29245,
+        "max": 38108,
+        "mean": 17128,
+        "histogram": [
+          {
+            "from": 2011,
+            "to": 5019,
+            "count": 3
+          },
+          {
+            "from": 5019,
+            "to": 8027,
+            "count": 6
+          },
+          {
+            "from": 8027,
+            "to": 11035,
+            "count": 9
+          },
+          {
+            "from": 11035,
+            "to": 14043,
+            "count": 3
+          },
+          {
+            "from": 14043,
+            "to": 17051,
+            "count": 3
+          },
+          {
+            "from": 17051,
+            "to": 20060,
+            "count": 5
+          },
+          {
+            "from": 20060,
+            "to": 23068,
+            "count": 5
+          },
+          {
+            "from": 23068,
+            "to": 26076,
+            "count": 7
+          },
+          {
+            "from": 26076,
+            "to": 29084,
+            "count": 1
+          },
+          {
+            "from": 29084,
+            "to": 32092,
+            "count": 1
+          },
+          {
+            "from": 32092,
+            "to": 35100,
+            "count": 2
+          },
+          {
+            "from": 35100,
+            "to": 38108,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "New Westminster",
+          "count": 23,
+          "median": 14995,
+          "min": 3995,
+          "max": 30604
+        },
+        {
+          "city": "Surrey",
+          "count": 12,
+          "median": 13940,
+          "min": 1830,
+          "max": 22890
+        },
+        {
+          "city": "Richmond",
+          "count": 6,
+          "median": 14960,
+          "min": 2011,
+          "max": 21960
+        },
+        {
+          "city": "Cobble Hill",
+          "count": 4,
+          "median": 7945,
+          "min": 4470,
+          "max": 14800
+        },
+        {
+          "city": "Vancouver",
+          "count": 4,
+          "median": 4980,
+          "min": 3565,
+          "max": 6820
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 1830,
+          "intl": 2230
+        },
+        {
+          "city": "Richmond",
+          "credential": "Certificate",
+          "domestic": 2011,
+          "intl": 2011
+        },
+        {
+          "city": "Richmond",
+          "credential": "Diploma",
+          "domestic": 2400,
+          "intl": 2990
+        },
+        {
+          "city": "Surrey",
+          "credential": "Diploma",
+          "domestic": 3000,
+          "intl": 9000
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 3565,
+          "intl": null
+        }
+      ]
+    },
+    {
+      "id": "culinary-food",
+      "label": "Culinary & Food Service",
+      "programCount": 38,
+      "thinData": false,
+      "domestic": {
+        "count": 38,
+        "min": 1200,
+        "p10": 3899,
+        "p25": 6320,
+        "p50": 13500,
+        "p75": 20800,
+        "p90": 39800,
+        "max": 44800,
+        "mean": 16196,
+        "histogram": [
+          {
+            "from": 1200,
+            "to": 4833,
+            "count": 7
+          },
+          {
+            "from": 4833,
+            "to": 8467,
+            "count": 3
+          },
+          {
+            "from": 8467,
+            "to": 12100,
+            "count": 7
+          },
+          {
+            "from": 12100,
+            "to": 15733,
+            "count": 6
+          },
+          {
+            "from": 15733,
+            "to": 19367,
+            "count": 3
+          },
+          {
+            "from": 19367,
+            "to": 23000,
+            "count": 4
+          },
+          {
+            "from": 23000,
+            "to": 26633,
+            "count": 1
+          },
+          {
+            "from": 26633,
+            "to": 30267,
+            "count": 2
+          },
+          {
+            "from": 30267,
+            "to": 33900,
+            "count": 0
+          },
+          {
+            "from": 33900,
+            "to": 37533,
+            "count": 0
+          },
+          {
+            "from": 37533,
+            "to": 41167,
+            "count": 4
+          },
+          {
+            "from": 41167,
+            "to": 44800,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 37,
+        "min": 1200,
+        "p10": 3900,
+        "p25": 8424,
+        "p50": 13500,
+        "p75": 25800,
+        "p90": 49275,
+        "max": 57600,
+        "mean": 19619,
+        "histogram": [
+          {
+            "from": 1200,
+            "to": 5900,
+            "count": 8
+          },
+          {
+            "from": 5900,
+            "to": 10600,
+            "count": 2
+          },
+          {
+            "from": 10600,
+            "to": 15300,
+            "count": 9
+          },
+          {
+            "from": 15300,
+            "to": 20000,
+            "count": 3
+          },
+          {
+            "from": 20000,
+            "to": 24700,
+            "count": 4
+          },
+          {
+            "from": 24700,
+            "to": 29400,
+            "count": 3
+          },
+          {
+            "from": 29400,
+            "to": 34100,
+            "count": 3
+          },
+          {
+            "from": 34100,
+            "to": 38800,
+            "count": 0
+          },
+          {
+            "from": 38800,
+            "to": 43500,
+            "count": 0
+          },
+          {
+            "from": 43500,
+            "to": 48200,
+            "count": 0
+          },
+          {
+            "from": 48200,
+            "to": 52900,
+            "count": 4
+          },
+          {
+            "from": 52900,
+            "to": 57600,
+            "count": 1
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 31,
+          "median": 13950,
+          "min": 1200,
+          "max": 44800
+        },
+        {
+          "city": "Surrey",
+          "count": 4,
+          "median": 4420,
+          "min": 3899,
+          "max": 22500
+        },
+        {
+          "city": "New Westminster",
+          "count": 2,
+          "median": 6240,
+          "min": 3000,
+          "max": 6240
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Vancouver",
+          "credential": "None",
+          "domestic": 1200,
+          "intl": 1200
+        },
+        {
+          "city": "New Westminster",
+          "credential": "Certificate",
+          "domestic": 3000,
+          "intl": 3900
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 3899,
+          "intl": 3899
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 3899,
+          "intl": 3899
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 4420,
+          "intl": 5380
+        }
+      ]
+    },
+    {
+      "id": "supply-chain",
+      "label": "Supply Chain & Logistics",
+      "programCount": 29,
+      "thinData": false,
+      "domestic": {
+        "count": 29,
+        "min": 2600,
+        "p10": 8500,
+        "p25": 12090,
+        "p50": 14590,
+        "p75": 18000,
+        "p90": 24900,
+        "max": 27900,
+        "mean": 14940,
+        "histogram": [
+          {
+            "from": 2600,
+            "to": 4708,
+            "count": 1
+          },
+          {
+            "from": 4708,
+            "to": 6817,
+            "count": 0
+          },
+          {
+            "from": 6817,
+            "to": 8925,
+            "count": 3
+          },
+          {
+            "from": 8925,
+            "to": 11033,
+            "count": 3
+          },
+          {
+            "from": 11033,
+            "to": 13142,
+            "count": 3
+          },
+          {
+            "from": 13142,
+            "to": 15250,
+            "count": 6
+          },
+          {
+            "from": 15250,
+            "to": 17358,
+            "count": 5
+          },
+          {
+            "from": 17358,
+            "to": 19467,
+            "count": 5
+          },
+          {
+            "from": 19467,
+            "to": 21575,
+            "count": 0
+          },
+          {
+            "from": 21575,
+            "to": 23683,
+            "count": 0
+          },
+          {
+            "from": 23683,
+            "to": 25792,
+            "count": 2
+          },
+          {
+            "from": 25792,
+            "to": 27900,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 29,
+        "min": 2600,
+        "p10": 9600,
+        "p25": 13500,
+        "p50": 18872,
+        "p75": 23500,
+        "p90": 27500,
+        "max": 30900,
+        "mean": 18248,
+        "histogram": [
+          {
+            "from": 2600,
+            "to": 4958,
+            "count": 1
+          },
+          {
+            "from": 4958,
+            "to": 7317,
+            "count": 0
+          },
+          {
+            "from": 7317,
+            "to": 9675,
+            "count": 2
+          },
+          {
+            "from": 9675,
+            "to": 12033,
+            "count": 2
+          },
+          {
+            "from": 12033,
+            "to": 14392,
+            "count": 4
+          },
+          {
+            "from": 14392,
+            "to": 16750,
+            "count": 4
+          },
+          {
+            "from": 16750,
+            "to": 19108,
+            "count": 4
+          },
+          {
+            "from": 19108,
+            "to": 21467,
+            "count": 2
+          },
+          {
+            "from": 21467,
+            "to": 23825,
+            "count": 3
+          },
+          {
+            "from": 23825,
+            "to": 26183,
+            "count": 3
+          },
+          {
+            "from": 26183,
+            "to": 28542,
+            "count": 2
+          },
+          {
+            "from": 28542,
+            "to": 30900,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 17,
+          "median": 13700,
+          "min": 8240,
+          "max": 25190
+        },
+        {
+          "city": "Surrey",
+          "count": 7,
+          "median": 14517,
+          "min": 2600,
+          "max": 19000
+        },
+        {
+          "city": "New Westminster",
+          "count": 2,
+          "median": 17344,
+          "min": 17344,
+          "max": 17344
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Surrey",
+          "credential": "Diploma",
+          "domestic": 2600,
+          "intl": 2600
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 8240,
+          "intl": 8240
+        },
+        {
+          "city": "Surrey",
+          "credential": "Diploma",
+          "domestic": 8500,
+          "intl": 13500
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 8594,
+          "intl": 9600
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 8994,
+          "intl": 10000
+        }
+      ]
+    },
+    {
+      "id": "dental",
+      "label": "Dental Assisting",
+      "programCount": 25,
+      "thinData": false,
+      "domestic": {
+        "count": 24,
+        "min": 2000,
+        "p10": 3300,
+        "p25": 7040,
+        "p50": 10518,
+        "p75": 16877,
+        "p90": 24501,
+        "max": 69333,
+        "mean": 14927,
+        "histogram": [
+          {
+            "from": 2000,
+            "to": 7611,
+            "count": 7
+          },
+          {
+            "from": 7611,
+            "to": 13222,
+            "count": 7
+          },
+          {
+            "from": 13222,
+            "to": 18833,
+            "count": 5
+          },
+          {
+            "from": 18833,
+            "to": 24444,
+            "count": 2
+          },
+          {
+            "from": 24444,
+            "to": 30055,
+            "count": 1
+          },
+          {
+            "from": 30055,
+            "to": 35667,
+            "count": 0
+          },
+          {
+            "from": 35667,
+            "to": 41278,
+            "count": 0
+          },
+          {
+            "from": 41278,
+            "to": 46889,
+            "count": 0
+          },
+          {
+            "from": 46889,
+            "to": 52500,
+            "count": 1
+          },
+          {
+            "from": 52500,
+            "to": 58111,
+            "count": 0
+          },
+          {
+            "from": 58111,
+            "to": 63722,
+            "count": 0
+          },
+          {
+            "from": 63722,
+            "to": 69333,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 21,
+        "min": 2000,
+        "p10": 6000,
+        "p25": 10828,
+        "p50": 13700,
+        "p75": 22500,
+        "p90": 30051,
+        "max": 90133,
+        "mean": 20597,
+        "histogram": [
+          {
+            "from": 2000,
+            "to": 9344,
+            "count": 4
+          },
+          {
+            "from": 9344,
+            "to": 16689,
+            "count": 7
+          },
+          {
+            "from": 16689,
+            "to": 24033,
+            "count": 5
+          },
+          {
+            "from": 24033,
+            "to": 31378,
+            "count": 3
+          },
+          {
+            "from": 31378,
+            "to": 38722,
+            "count": 0
+          },
+          {
+            "from": 38722,
+            "to": 46067,
+            "count": 0
+          },
+          {
+            "from": 46067,
+            "to": 53411,
+            "count": 1
+          },
+          {
+            "from": 53411,
+            "to": 60755,
+            "count": 0
+          },
+          {
+            "from": 60755,
+            "to": 68100,
+            "count": 0
+          },
+          {
+            "from": 68100,
+            "to": 75444,
+            "count": 0
+          },
+          {
+            "from": 75444,
+            "to": 82789,
+            "count": 0
+          },
+          {
+            "from": 82789,
+            "to": 90133,
+            "count": 1
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "New Westminster",
+          "count": 15,
+          "median": 10518,
+          "min": 2000,
+          "max": 69333
+        },
+        {
+          "city": "Surrey",
+          "count": 2,
+          "median": 14000,
+          "min": 8115,
+          "max": 14000
+        },
+        {
+          "city": "Campbell River",
+          "count": 2,
+          "median": 23045,
+          "min": 3387,
+          "max": 23045
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "New Westminster",
+          "credential": "Certificate",
+          "domestic": 2000,
+          "intl": 2000
+        },
+        {
+          "city": "New Westminster",
+          "credential": "Certificate",
+          "domestic": 2731,
+          "intl": null
+        },
+        {
+          "city": "New Westminster",
+          "credential": "Certificate",
+          "domestic": 3300,
+          "intl": null
+        },
+        {
+          "city": "Campbell River",
+          "credential": "Certificate",
+          "domestic": 3387,
+          "intl": null
+        },
+        {
+          "city": "New Westminster",
+          "credential": "Certificate",
+          "domestic": 3539,
+          "intl": 4309
+        }
+      ]
+    },
+    {
+      "id": "international-business",
+      "label": "International Business",
+      "programCount": 21,
+      "thinData": false,
+      "domestic": {
+        "count": 21,
+        "min": 3320,
+        "p10": 6200,
+        "p25": 7225,
+        "p50": 10510,
+        "p75": 13500,
+        "p90": 16431,
+        "max": 20810,
+        "mean": 10709,
+        "histogram": [
+          {
+            "from": 3320,
+            "to": 4778,
+            "count": 1
+          },
+          {
+            "from": 4778,
+            "to": 6235,
+            "count": 2
+          },
+          {
+            "from": 6235,
+            "to": 7693,
+            "count": 3
+          },
+          {
+            "from": 7693,
+            "to": 9150,
+            "count": 3
+          },
+          {
+            "from": 9150,
+            "to": 10608,
+            "count": 2
+          },
+          {
+            "from": 10608,
+            "to": 12065,
+            "count": 2
+          },
+          {
+            "from": 12065,
+            "to": 13523,
+            "count": 4
+          },
+          {
+            "from": 13523,
+            "to": 14980,
+            "count": 0
+          },
+          {
+            "from": 14980,
+            "to": 16438,
+            "count": 2
+          },
+          {
+            "from": 16438,
+            "to": 17895,
+            "count": 1
+          },
+          {
+            "from": 17895,
+            "to": 19353,
+            "count": 0
+          },
+          {
+            "from": 19353,
+            "to": 20810,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 21,
+        "min": 3320,
+        "p10": 8225,
+        "p25": 9665,
+        "p50": 11400,
+        "p75": 14450,
+        "p90": 20810,
+        "max": 22795,
+        "mean": 12513,
+        "histogram": [
+          {
+            "from": 3320,
+            "to": 4943,
+            "count": 1
+          },
+          {
+            "from": 4943,
+            "to": 6566,
+            "count": 1
+          },
+          {
+            "from": 6566,
+            "to": 8189,
+            "count": 0
+          },
+          {
+            "from": 8189,
+            "to": 9812,
+            "count": 4
+          },
+          {
+            "from": 9812,
+            "to": 11435,
+            "count": 5
+          },
+          {
+            "from": 11435,
+            "to": 13058,
+            "count": 1
+          },
+          {
+            "from": 13058,
+            "to": 14680,
+            "count": 4
+          },
+          {
+            "from": 14680,
+            "to": 16303,
+            "count": 1
+          },
+          {
+            "from": 16303,
+            "to": 17926,
+            "count": 1
+          },
+          {
+            "from": 17926,
+            "to": 19549,
+            "count": 0
+          },
+          {
+            "from": 19549,
+            "to": 21172,
+            "count": 1
+          },
+          {
+            "from": 21172,
+            "to": 22795,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 9,
+          "median": 10995,
+          "min": 3320,
+          "max": 20810
+        },
+        {
+          "city": "Burnaby",
+          "count": 4,
+          "median": 10900,
+          "min": 6200,
+          "max": 12900
+        },
+        {
+          "city": "Richmond",
+          "count": 4,
+          "median": 8000,
+          "min": 6500,
+          "max": 13000
+        },
+        {
+          "city": "New Westminster",
+          "count": 4,
+          "median": 16431,
+          "min": 7225,
+          "max": 17431
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 3320,
+          "intl": 3320
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 5340,
+          "intl": 5340
+        },
+        {
+          "city": "Burnaby",
+          "credential": "Certificate",
+          "domestic": 6200,
+          "intl": 8250
+        },
+        {
+          "city": "Richmond",
+          "credential": "Diploma",
+          "domestic": 6500,
+          "intl": 8225
+        },
+        {
+          "city": "Richmond",
+          "credential": "Diploma",
+          "domestic": 7000,
+          "intl": 10100
+        }
+      ]
+    },
+    {
+      "id": "massage-therapy",
+      "label": "Massage Therapy",
+      "programCount": 20,
+      "thinData": false,
+      "domestic": {
+        "count": 19,
+        "min": 880,
+        "p10": 1950,
+        "p25": 3995,
+        "p50": 32875,
+        "p75": 35625,
+        "p90": 41731,
+        "max": 41731,
+        "mean": 22303,
+        "histogram": [
+          {
+            "from": 880,
+            "to": 4284,
+            "count": 5
+          },
+          {
+            "from": 4284,
+            "to": 7689,
+            "count": 1
+          },
+          {
+            "from": 7689,
+            "to": 11093,
+            "count": 1
+          },
+          {
+            "from": 11093,
+            "to": 14497,
+            "count": 1
+          },
+          {
+            "from": 14497,
+            "to": 17901,
+            "count": 0
+          },
+          {
+            "from": 17901,
+            "to": 21306,
+            "count": 1
+          },
+          {
+            "from": 21306,
+            "to": 24710,
+            "count": 0
+          },
+          {
+            "from": 24710,
+            "to": 28114,
+            "count": 0
+          },
+          {
+            "from": 28114,
+            "to": 31518,
+            "count": 0
+          },
+          {
+            "from": 31518,
+            "to": 34923,
+            "count": 4
+          },
+          {
+            "from": 34923,
+            "to": 38327,
+            "count": 4
+          },
+          {
+            "from": 38327,
+            "to": 41731,
+            "count": 2
+          }
+        ]
+      },
+      "international": {
+        "count": 15,
+        "min": 1200,
+        "p10": 1950,
+        "p25": 5194,
+        "p50": 38000,
+        "p75": 44300,
+        "p90": 51973,
+        "max": 51973,
+        "mean": 28124,
+        "histogram": [
+          {
+            "from": 1200,
+            "to": 5431,
+            "count": 4
+          },
+          {
+            "from": 5431,
+            "to": 9662,
+            "count": 1
+          },
+          {
+            "from": 9662,
+            "to": 13893,
+            "count": 1
+          },
+          {
+            "from": 13893,
+            "to": 18124,
+            "count": 0
+          },
+          {
+            "from": 18124,
+            "to": 22355,
+            "count": 0
+          },
+          {
+            "from": 22355,
+            "to": 26587,
+            "count": 0
+          },
+          {
+            "from": 26587,
+            "to": 30818,
+            "count": 0
+          },
+          {
+            "from": 30818,
+            "to": 35049,
+            "count": 1
+          },
+          {
+            "from": 35049,
+            "to": 39280,
+            "count": 1
+          },
+          {
+            "from": 39280,
+            "to": 43511,
+            "count": 3
+          },
+          {
+            "from": 43511,
+            "to": 47742,
+            "count": 2
+          },
+          {
+            "from": 47742,
+            "to": 51973,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Kelowna",
+          "count": 4,
+          "median": 33000,
+          "min": 3500,
+          "max": 36000
+        },
+        {
+          "city": "North Vancouver",
+          "count": 3,
+          "median": 2900,
+          "min": 880,
+          "max": 7100
+        },
+        {
+          "city": "Vancouver",
+          "count": 3,
+          "median": 10000,
+          "min": 1950,
+          "max": 34680
+        },
+        {
+          "city": "New Westminster",
+          "count": 3,
+          "median": 41731,
+          "min": 34750,
+          "max": 41731
+        },
+        {
+          "city": "Surrey",
+          "count": 2,
+          "median": 36042,
+          "min": 35000,
+          "max": 36042
+        },
+        {
+          "city": "Edmonton",
+          "count": 2,
+          "median": 17997,
+          "min": 13998,
+          "max": 17997
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "North Vancouver",
+          "credential": "Certificate",
+          "domestic": 880,
+          "intl": 1200
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 1950,
+          "intl": 1950
+        },
+        {
+          "city": "North Vancouver",
+          "credential": "Certificate",
+          "domestic": 2900,
+          "intl": 3865
+        },
+        {
+          "city": "Kelowna",
+          "credential": "Certificate",
+          "domestic": 3500,
+          "intl": null
+        },
+        {
+          "city": "Kelowna",
+          "credential": "Certificate",
+          "domestic": 3995,
+          "intl": 5194
+        }
+      ]
+    },
+    {
+      "id": "pharmacy",
+      "label": "Pharmacy",
+      "programCount": 19,
+      "thinData": false,
+      "domestic": {
+        "count": 19,
+        "min": 4935,
+        "p10": 6080,
+        "p25": 10000,
+        "p50": 11943,
+        "p75": 16472,
+        "p90": 18500,
+        "max": 18565,
+        "mean": 12504,
+        "histogram": [
+          {
+            "from": 4935,
+            "to": 6071,
+            "count": 1
+          },
+          {
+            "from": 6071,
+            "to": 7207,
+            "count": 1
+          },
+          {
+            "from": 7207,
+            "to": 8343,
+            "count": 0
+          },
+          {
+            "from": 8343,
+            "to": 9478,
+            "count": 1
+          },
+          {
+            "from": 9478,
+            "to": 10614,
+            "count": 3
+          },
+          {
+            "from": 10614,
+            "to": 11750,
+            "count": 2
+          },
+          {
+            "from": 11750,
+            "to": 12886,
+            "count": 4
+          },
+          {
+            "from": 12886,
+            "to": 14022,
+            "count": 1
+          },
+          {
+            "from": 14022,
+            "to": 15158,
+            "count": 1
+          },
+          {
+            "from": 15158,
+            "to": 16293,
+            "count": 0
+          },
+          {
+            "from": 16293,
+            "to": 17429,
+            "count": 2
+          },
+          {
+            "from": 17429,
+            "to": 18565,
+            "count": 3
+          }
+        ]
+      },
+      "international": {
+        "count": 19,
+        "min": 6416,
+        "p10": 8740,
+        "p25": 14530,
+        "p50": 15000,
+        "p75": 20000,
+        "p90": 23430,
+        "max": 23500,
+        "mean": 15994,
+        "histogram": [
+          {
+            "from": 6416,
+            "to": 7840,
+            "count": 1
+          },
+          {
+            "from": 7840,
+            "to": 9263,
+            "count": 1
+          },
+          {
+            "from": 9263,
+            "to": 10687,
+            "count": 2
+          },
+          {
+            "from": 10687,
+            "to": 12111,
+            "count": 0
+          },
+          {
+            "from": 12111,
+            "to": 13534,
+            "count": 0
+          },
+          {
+            "from": 13534,
+            "to": 14958,
+            "count": 5
+          },
+          {
+            "from": 14958,
+            "to": 16382,
+            "count": 2
+          },
+          {
+            "from": 16382,
+            "to": 17805,
+            "count": 1
+          },
+          {
+            "from": 17805,
+            "to": 19229,
+            "count": 1
+          },
+          {
+            "from": 19229,
+            "to": 20653,
+            "count": 2
+          },
+          {
+            "from": 20653,
+            "to": 22076,
+            "count": 1
+          },
+          {
+            "from": 22076,
+            "to": 23500,
+            "count": 3
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "New Westminster",
+          "count": 9,
+          "median": 11943,
+          "min": 10350,
+          "max": 16600
+        },
+        {
+          "city": "Surrey",
+          "count": 3,
+          "median": 14950,
+          "min": 6080,
+          "max": 18565
+        },
+        {
+          "city": "Courtenay",
+          "count": 3,
+          "median": 14000,
+          "min": 10000,
+          "max": 18500
+        },
+        {
+          "city": "Vancouver",
+          "count": 2,
+          "median": 9750,
+          "min": 9000,
+          "max": 9750
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Kelowna",
+          "credential": "Certificate",
+          "domestic": 4935,
+          "intl": 6416
+        },
+        {
+          "city": "Surrey",
+          "credential": "Diploma",
+          "domestic": 6080,
+          "intl": 8740
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 9000,
+          "intl": 9500
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 9750,
+          "intl": 10250
+        },
+        {
+          "city": "Courtenay",
+          "credential": "Diploma",
+          "domestic": 10000,
+          "intl": 15000
+        }
+      ]
+    },
+    {
+      "id": "human-resources",
+      "label": "Human Resources",
+      "programCount": 17,
+      "thinData": false,
+      "domestic": {
+        "count": 17,
+        "min": 4550,
+        "p10": 6100,
+        "p25": 9145,
+        "p50": 10795,
+        "p75": 15000,
+        "p90": 18912,
+        "max": 18912,
+        "mean": 11661,
+        "histogram": [
+          {
+            "from": 4550,
+            "to": 5747,
+            "count": 1
+          },
+          {
+            "from": 5747,
+            "to": 6944,
+            "count": 1
+          },
+          {
+            "from": 6944,
+            "to": 8141,
+            "count": 0
+          },
+          {
+            "from": 8141,
+            "to": 9337,
+            "count": 4
+          },
+          {
+            "from": 9337,
+            "to": 10534,
+            "count": 2
+          },
+          {
+            "from": 10534,
+            "to": 11731,
+            "count": 2
+          },
+          {
+            "from": 11731,
+            "to": 12928,
+            "count": 1
+          },
+          {
+            "from": 12928,
+            "to": 14125,
+            "count": 1
+          },
+          {
+            "from": 14125,
+            "to": 15322,
+            "count": 2
+          },
+          {
+            "from": 15322,
+            "to": 16518,
+            "count": 1
+          },
+          {
+            "from": 16518,
+            "to": 17715,
+            "count": 0
+          },
+          {
+            "from": 17715,
+            "to": 18912,
+            "count": 2
+          }
+        ]
+      },
+      "international": {
+        "count": 17,
+        "min": 4550,
+        "p10": 8235,
+        "p25": 11525,
+        "p50": 13720,
+        "p75": 15800,
+        "p90": 23550,
+        "max": 23550,
+        "mean": 14368,
+        "histogram": [
+          {
+            "from": 4550,
+            "to": 6133,
+            "count": 1
+          },
+          {
+            "from": 6133,
+            "to": 7717,
+            "count": 0
+          },
+          {
+            "from": 7717,
+            "to": 9300,
+            "count": 2
+          },
+          {
+            "from": 9300,
+            "to": 10883,
+            "count": 0
+          },
+          {
+            "from": 10883,
+            "to": 12467,
+            "count": 3
+          },
+          {
+            "from": 12467,
+            "to": 14050,
+            "count": 3
+          },
+          {
+            "from": 14050,
+            "to": 15633,
+            "count": 3
+          },
+          {
+            "from": 15633,
+            "to": 17217,
+            "count": 1
+          },
+          {
+            "from": 17217,
+            "to": 18800,
+            "count": 0
+          },
+          {
+            "from": 18800,
+            "to": 20383,
+            "count": 1
+          },
+          {
+            "from": 20383,
+            "to": 21967,
+            "count": 1
+          },
+          {
+            "from": 21967,
+            "to": 23550,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 5,
+          "median": 9145,
+          "min": 4550,
+          "max": 16394
+        },
+        {
+          "city": "New Westminster",
+          "count": 5,
+          "median": 10795,
+          "min": 6100,
+          "max": 18912
+        },
+        {
+          "city": "Richmond",
+          "count": 3,
+          "median": 15000,
+          "min": 10836,
+          "max": 15134
+        },
+        {
+          "city": "Surrey",
+          "count": 2,
+          "median": 13700,
+          "min": 8865,
+          "max": 13700
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 4550,
+          "intl": 4550
+        },
+        {
+          "city": "New Westminster",
+          "credential": "Certificate",
+          "domestic": 6100,
+          "intl": 8235
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 8865,
+          "intl": 11525
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 9100,
+          "intl": 11200
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 9145,
+          "intl": 11889
+        }
+      ]
+    },
+    {
+      "id": "interior-design",
+      "label": "Interior Design",
+      "programCount": 17,
+      "thinData": false,
+      "domestic": {
+        "count": 15,
+        "min": 750,
+        "p10": 5750,
+        "p25": 13290,
+        "p50": 21750,
+        "p75": 28000,
+        "p90": 41882,
+        "max": 43380,
+        "mean": 21820,
+        "histogram": [
+          {
+            "from": 750,
+            "to": 4303,
+            "count": 1
+          },
+          {
+            "from": 4303,
+            "to": 7855,
+            "count": 2
+          },
+          {
+            "from": 7855,
+            "to": 11408,
+            "count": 0
+          },
+          {
+            "from": 11408,
+            "to": 14960,
+            "count": 1
+          },
+          {
+            "from": 14960,
+            "to": 18513,
+            "count": 0
+          },
+          {
+            "from": 18513,
+            "to": 22065,
+            "count": 4
+          },
+          {
+            "from": 22065,
+            "to": 25618,
+            "count": 1
+          },
+          {
+            "from": 25618,
+            "to": 29170,
+            "count": 3
+          },
+          {
+            "from": 29170,
+            "to": 32723,
+            "count": 1
+          },
+          {
+            "from": 32723,
+            "to": 36275,
+            "count": 0
+          },
+          {
+            "from": 36275,
+            "to": 39828,
+            "count": 0
+          },
+          {
+            "from": 39828,
+            "to": 43380,
+            "count": 2
+          }
+        ]
+      },
+      "international": {
+        "count": 14,
+        "min": 5750,
+        "p10": 8450,
+        "p25": 21995,
+        "p50": 33300,
+        "p75": 40000,
+        "p90": 52747,
+        "max": 54145,
+        "mean": 29872,
+        "histogram": [
+          {
+            "from": 5750,
+            "to": 9783,
+            "count": 2
+          },
+          {
+            "from": 9783,
+            "to": 13816,
+            "count": 1
+          },
+          {
+            "from": 13816,
+            "to": 17849,
+            "count": 0
+          },
+          {
+            "from": 17849,
+            "to": 21882,
+            "count": 0
+          },
+          {
+            "from": 21882,
+            "to": 25915,
+            "count": 2
+          },
+          {
+            "from": 25915,
+            "to": 29948,
+            "count": 2
+          },
+          {
+            "from": 29948,
+            "to": 33980,
+            "count": 2
+          },
+          {
+            "from": 33980,
+            "to": 38013,
+            "count": 1
+          },
+          {
+            "from": 38013,
+            "to": 42046,
+            "count": 2
+          },
+          {
+            "from": 42046,
+            "to": 46079,
+            "count": 0
+          },
+          {
+            "from": 46079,
+            "to": 50112,
+            "count": 0
+          },
+          {
+            "from": 50112,
+            "to": 54145,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Vancouver",
+          "count": 9,
+          "median": 20625,
+          "min": 5750,
+          "max": 43380
+        },
+        {
+          "city": "Kelowna",
+          "count": 3,
+          "median": 19250,
+          "min": 750,
+          "max": 29400
+        },
+        {
+          "city": "North Vancouver",
+          "count": 2,
+          "median": 28000,
+          "min": 21750,
+          "max": 28000
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Kelowna",
+          "credential": "Certificate",
+          "domestic": 750,
+          "intl": null
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 5750,
+          "intl": 5750
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Certificate",
+          "domestic": 6995,
+          "intl": 8450
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Other",
+          "domestic": 13290,
+          "intl": 13650
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 18995,
+          "intl": 21995
+        }
+      ]
+    },
+    {
+      "id": "security-protection",
+      "label": "Security & Protective Services",
+      "programCount": 10,
+      "thinData": true,
+      "domestic": {
+        "count": 8,
+        "min": 3975,
+        "p10": 3975,
+        "p25": 8000,
+        "p50": 12952,
+        "p75": 18238,
+        "p90": 25190,
+        "max": 25190,
+        "mean": 12122,
+        "histogram": [
+          {
+            "from": 3975,
+            "to": 5743,
+            "count": 2
+          },
+          {
+            "from": 5743,
+            "to": 7511,
+            "count": 0
+          },
+          {
+            "from": 7511,
+            "to": 9279,
+            "count": 2
+          },
+          {
+            "from": 9279,
+            "to": 11047,
+            "count": 0
+          },
+          {
+            "from": 11047,
+            "to": 12815,
+            "count": 0
+          },
+          {
+            "from": 12815,
+            "to": 14583,
+            "count": 1
+          },
+          {
+            "from": 14583,
+            "to": 16350,
+            "count": 1
+          },
+          {
+            "from": 16350,
+            "to": 18118,
+            "count": 0
+          },
+          {
+            "from": 18118,
+            "to": 19886,
+            "count": 1
+          },
+          {
+            "from": 19886,
+            "to": 21654,
+            "count": 0
+          },
+          {
+            "from": 21654,
+            "to": 23422,
+            "count": 0
+          },
+          {
+            "from": 23422,
+            "to": 25190,
+            "count": 1
+          }
+        ]
+      },
+      "international": {
+        "count": 9,
+        "min": 3975,
+        "p10": 3975,
+        "p25": 11457,
+        "p50": 17662,
+        "p75": 23588,
+        "p90": 25190,
+        "max": 25190,
+        "mean": 16428,
+        "histogram": [
+          {
+            "from": 3975,
+            "to": 5743,
+            "count": 2
+          },
+          {
+            "from": 5743,
+            "to": 7511,
+            "count": 0
+          },
+          {
+            "from": 7511,
+            "to": 9279,
+            "count": 0
+          },
+          {
+            "from": 9279,
+            "to": 11047,
+            "count": 0
+          },
+          {
+            "from": 11047,
+            "to": 12815,
+            "count": 1
+          },
+          {
+            "from": 12815,
+            "to": 14583,
+            "count": 0
+          },
+          {
+            "from": 14583,
+            "to": 16350,
+            "count": 0
+          },
+          {
+            "from": 16350,
+            "to": 18118,
+            "count": 2
+          },
+          {
+            "from": 18118,
+            "to": 19886,
+            "count": 1
+          },
+          {
+            "from": 19886,
+            "to": 21654,
+            "count": 0
+          },
+          {
+            "from": 21654,
+            "to": 23422,
+            "count": 0
+          },
+          {
+            "from": 23422,
+            "to": 25190,
+            "count": 3
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "Campbell River",
+          "count": 3,
+          "median": 12952,
+          "min": 8872,
+          "max": 18238
+        },
+        {
+          "city": "Surrey",
+          "count": 2,
+          "median": 4300,
+          "min": 3975,
+          "max": 4300
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 3975,
+          "intl": 3975
+        },
+        {
+          "city": "Surrey",
+          "credential": "Certificate",
+          "domestic": 4300,
+          "intl": 5235
+        },
+        {
+          "city": "Port Coquitlam",
+          "credential": "Certificate",
+          "domestic": 8000,
+          "intl": null
+        },
+        {
+          "city": "Campbell River",
+          "credential": "Certificate",
+          "domestic": 8872,
+          "intl": 11457
+        },
+        {
+          "city": "Campbell River",
+          "credential": "Certificate",
+          "domestic": 12952,
+          "intl": 16746
+        }
+      ]
+    },
+    {
+      "id": "paralegal",
+      "label": "Paralegal & Legal",
+      "programCount": 9,
+      "thinData": true,
+      "domestic": {
+        "count": 8,
+        "min": 12000,
+        "p10": 12000,
+        "p25": 16450,
+        "p50": 20845,
+        "p75": 28040,
+        "p90": 28040,
+        "max": 28040,
+        "mean": 20797,
+        "histogram": [
+          {
+            "from": 12000,
+            "to": 13337,
+            "count": 1
+          },
+          {
+            "from": 13337,
+            "to": 14673,
+            "count": 0
+          },
+          {
+            "from": 14673,
+            "to": 16010,
+            "count": 1
+          },
+          {
+            "from": 16010,
+            "to": 17347,
+            "count": 1
+          },
+          {
+            "from": 17347,
+            "to": 18683,
+            "count": 1
+          },
+          {
+            "from": 18683,
+            "to": 20020,
+            "count": 0
+          },
+          {
+            "from": 20020,
+            "to": 21357,
+            "count": 1
+          },
+          {
+            "from": 21357,
+            "to": 22693,
+            "count": 0
+          },
+          {
+            "from": 22693,
+            "to": 24030,
+            "count": 0
+          },
+          {
+            "from": 24030,
+            "to": 25367,
+            "count": 0
+          },
+          {
+            "from": 25367,
+            "to": 26703,
+            "count": 0
+          },
+          {
+            "from": 26703,
+            "to": 28040,
+            "count": 3
+          }
+        ]
+      },
+      "international": {
+        "count": 8,
+        "min": 20000,
+        "p10": 20000,
+        "p25": 22000,
+        "p50": 27935,
+        "p75": 34957,
+        "p90": 34957,
+        "max": 34957,
+        "mean": 26916,
+        "histogram": [
+          {
+            "from": 20000,
+            "to": 21246,
+            "count": 1
+          },
+          {
+            "from": 21246,
+            "to": 22493,
+            "count": 2
+          },
+          {
+            "from": 22493,
+            "to": 23739,
+            "count": 0
+          },
+          {
+            "from": 23739,
+            "to": 24986,
+            "count": 1
+          },
+          {
+            "from": 24986,
+            "to": 26232,
+            "count": 0
+          },
+          {
+            "from": 26232,
+            "to": 27479,
+            "count": 0
+          },
+          {
+            "from": 27479,
+            "to": 28725,
+            "count": 1
+          },
+          {
+            "from": 28725,
+            "to": 29971,
+            "count": 1
+          },
+          {
+            "from": 29971,
+            "to": 31218,
+            "count": 0
+          },
+          {
+            "from": 31218,
+            "to": 32464,
+            "count": 0
+          },
+          {
+            "from": 32464,
+            "to": 33711,
+            "count": 0
+          },
+          {
+            "from": 33711,
+            "to": 34957,
+            "count": 2
+          }
+        ]
+      },
+      "byCity": [
+        {
+          "city": "New Westminster",
+          "count": 3,
+          "median": 28040,
+          "min": 20845,
+          "max": 28040
+        },
+        {
+          "city": "Surrey",
+          "count": 2,
+          "median": 16450,
+          "min": 12000,
+          "max": 16450
+        }
+      ],
+      "samplePrograms": [
+        {
+          "city": "Surrey",
+          "credential": "Diploma",
+          "domestic": 12000,
+          "intl": 20000
+        },
+        {
+          "city": "Vancouver",
+          "credential": "Diploma",
+          "domestic": 16000,
+          "intl": 22000
+        },
+        {
+          "city": "Surrey",
+          "credential": "Diploma",
+          "domestic": 16450,
+          "intl": 23775
+        },
+        {
+          "city": "Courtenay",
+          "credential": "Diploma",
+          "domestic": 18000,
+          "intl": 22000
+        },
+        {
+          "city": "New Westminster",
+          "credential": "Diploma",
+          "domestic": 20845,
+          "intl": 27935
+        }
+      ]
+    }
+  ]
+}
