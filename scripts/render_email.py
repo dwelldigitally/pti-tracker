@@ -391,10 +391,11 @@ def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) ->
 
   {regulatory_section(regulatory, c)}
 
-  <tr><td style="background:#ffffff;padding:18px 28px 4px;">
-    <div style="font-family:{SERIF};font-size:20px;font-weight:800;color:{c['navy']};border-bottom:2px solid {c['navy']};padding-bottom:10px;">What your competitors did</div>
+  <tr><td style="background:{c['surface_color']};padding:22px 28px;border-top:1px solid {c['border_color']};border-bottom:1px solid {c['border_color']};">
+    <div style="font-family:{SERIF};font-size:22px;font-weight:800;color:{c['navy']};">What your competitors did</div>
+    <div style="font-family:{SANS};font-size:13px;color:{c['muted_color']};margin-top:3px;">Moves across the markets you compete in</div>
   </td></tr>
-  <tr><td style="background:#ffffff;padding:16px 28px 8px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{segments}</table></td></tr>
+  <tr><td style="background:#ffffff;padding:18px 28px 8px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{segments}</table></td></tr>
   {overflow_line(all_segments[MAX_SEGMENTS:], c)}
   {cta_block(c)}
 
