@@ -146,25 +146,39 @@ def more_line(n, label, c) -> str:
 
 
 def cta_block(c) -> str:
-    tools_url = c.get("tools_url") or ""
-    tools_link = ""
-    if tools_url.startswith("http"):  # only render once a real URL is set
-        tools_link = (
-            f'<div style="margin-top:14px;font-family:{SANS};font-size:13px;color:{c["muted_color"]};">'
-            f'{esc(c.get("tools_text", "Or explore our free tools for BC colleges"))} '
-            f'<a href="{esc(tools_url)}" style="color:{c["accent_color"]};font-weight:700;text-decoration:none;">'
-            f'{esc(c.get("tools_label", "See the tools"))} &rsaquo;</a></div>')
+    """The conversion block. Leads with the lower-friction CTA (free tools) when
+    a tools_url is set and cta_primary='tools'; the demo is the secondary link.
+    Falls back to demo-as-primary until a real tools_url exists."""
+    demo_url, demo_label = c.get("cta_url", "#"), c.get("cta_button", "Talk to us")
+    tools_url, tools_label = (c.get("tools_url") or ""), c.get("tools_label", "See the free tools")
+    tools_ready = tools_url.startswith("http")
+
+    def button(url, label):
+        return (f'<a href="{esc(url)}" style="display:inline-block;background:{c["accent_color"]};'
+                f'color:#ffffff;font-family:{SANS};font-size:14px;font-weight:700;text-decoration:none;'
+                f'padding:13px 26px;border-radius:8px;">{esc(label)}</a>')
+
+    def secondary(text, url, label):
+        return (f'<div style="margin-top:14px;font-family:{SANS};font-size:13px;color:{c["muted_color"]};">'
+                f'{esc(text)} <a href="{esc(url)}" style="color:{c["accent_color"]};font-weight:700;'
+                f'text-decoration:none;">{esc(label)} &rsaquo;</a></div>')
+
+    if tools_ready and c.get("cta_primary", "demo") == "tools":
+        main = button(tools_url, tools_label)
+        sub = secondary(c.get("demo_secondary_text", "Want your full competitive brief?"),
+                        demo_url, demo_label)
+    else:
+        main = button(demo_url, demo_label)
+        sub = secondary(c.get("tools_text", "Or explore our free tools for BC colleges"),
+                        tools_url, tools_label) if tools_ready else ""
+
     return (
         f'<tr><td style="background:{c["accent_soft"]};padding:24px 28px;text-align:center;">'
         f'<div style="font-family:{SERIF};font-size:18px;font-weight:800;color:{c["navy"]};">'
         f'{esc(c.get("cta_headline", "Want every move across all your programs?"))}</div>'
         f'<div style="font-family:{SANS};font-size:14px;line-height:21px;color:{c["ink_color"]};margin:8px auto 16px;max-width:420px;">'
         f'{esc(c.get("cta_text", ""))}</div>'
-        f'<a href="{esc(c.get("cta_url", "#"))}" style="display:inline-block;background:{c["accent_color"]};'
-        f'color:#ffffff;font-family:{SANS};font-size:14px;font-weight:700;text-decoration:none;'
-        f'padding:13px 26px;border-radius:8px;">{esc(c.get("cta_button", "Talk to us"))}</a>'
-        f'{tools_link}'
-        f'</td></tr>')
+        f'{main}{sub}</td></tr>')
 
 
 def overflow_line(segments, c) -> str:

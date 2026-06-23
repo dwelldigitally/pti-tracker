@@ -138,15 +138,28 @@ def diff_programs(old: dict, new: dict, inst_by_num: dict) -> list[dict]:
                                         f"New program: {n['program_name']} ({n['credential'] or 'n/a'})"))
             continue
         o = old[key]
-        for field, label in (("domestic_tuition", "Domestic tuition"),
-                             ("intl_tuition", "International tuition")):
+        # Merge domestic + international into ONE change per program, so a program
+        # whose domestic AND international fees moved isn't reported as two lines.
+        def moved(field):
             ov, nv = o.get(field), n.get(field)
-            if ov is None or nv is None:
-                continue
-            if abs(nv - ov) >= TUITION_MIN_DELTA:
-                changes.append(_prog_change(num, inst_by_num, "tuition_change",
-                    f"{label} for '{n['program_name']}': ${ov:,.0f} -> ${nv:,.0f}",
-                    before=ov, after=nv))
+            return (ov, nv) if ov is not None and nv is not None and abs(nv - ov) >= TUITION_MIN_DELTA else None
+        dom, intl = moved("domestic_tuition"), moved("intl_tuition")
+        prog = n["program_name"]
+        if dom and intl and dom == intl:
+            summary = f"Tuition for '{prog}': ${dom[0]:,.0f} -> ${dom[1]:,.0f}"
+            before, after = dom
+        elif dom and intl:
+            summary = (f"Tuition for '{prog}': domestic ${dom[0]:,.0f} -> ${dom[1]:,.0f}, "
+                       f"international ${intl[0]:,.0f} -> ${intl[1]:,.0f}")
+            before, after = dom
+        elif dom:
+            summary, (before, after) = f"Domestic tuition for '{prog}': ${dom[0]:,.0f} -> ${dom[1]:,.0f}", dom
+        elif intl:
+            summary, (before, after) = f"International tuition for '{prog}': ${intl[0]:,.0f} -> ${intl[1]:,.0f}", intl
+        else:
+            continue
+        changes.append(_prog_change(num, inst_by_num, "tuition_change", summary,
+                                    before=before, after=after))
     for key, o in old.items():
         num, _pid = key
         if key not in new:
