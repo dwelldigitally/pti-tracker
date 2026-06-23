@@ -126,6 +126,11 @@ def hook(name: str, n_competitor_moves: int, regulatory: list) -> str:
     elif any("closure" in (r.get("summary", "").lower()) for r in regulatory):
         reg_flavor = " — including a school that just exited"
     if n_competitor_moves <= 0:
-        return f"{name}, here's your market map and the news worth watching this week."
-    moves = "move" if n_competitor_moves == 1 else "moves"
-    return f"{name}, {n_competitor_moves} competitor {moves} across your markets this week{reg_flavor}."
+        core = "here's your market map and the news worth watching this week"
+    else:
+        moves = "move" if n_competitor_moves == 1 else "moves"
+        core = f"{n_competitor_moves} competitor {moves} across your markets this week{reg_flavor}"
+    name = (name or "").strip()
+    if name and name.lower() != "there":
+        return f"{name}, {core}."
+    return core[:1].upper() + core[1:] + "."  # no name -> clean standalone sentence

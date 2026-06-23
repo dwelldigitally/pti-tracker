@@ -271,7 +271,8 @@ def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) ->
                        c["danger_soft"], c["danger_color"])
     all_segments = payload.get("segments", [])
     segments = "".join(segment_card(s, c) for s in all_segments[:MAX_SEGMENTS])
-    first = (payload.get("contact_name") or "there").split()[0]
+    first = (payload.get("contact_name") or "").split()
+    first = first[0] if first else ""
     n_moves = sum(len(s.get("competitor_changes") or []) for s in payload.get("segments", []))
     hook_line = voice.hook(first, n_moves, regulatory)
 
