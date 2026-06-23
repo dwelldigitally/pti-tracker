@@ -146,6 +146,14 @@ def more_line(n, label, c) -> str:
 
 
 def cta_block(c) -> str:
+    tools_url = c.get("tools_url") or ""
+    tools_link = ""
+    if tools_url.startswith("http"):  # only render once a real URL is set
+        tools_link = (
+            f'<div style="margin-top:14px;font-family:{SANS};font-size:13px;color:{c["muted_color"]};">'
+            f'{esc(c.get("tools_text", "Or explore our free tools for BC colleges"))} '
+            f'<a href="{esc(tools_url)}" style="color:{c["accent_color"]};font-weight:700;text-decoration:none;">'
+            f'{esc(c.get("tools_label", "See the tools"))} &rsaquo;</a></div>')
     return (
         f'<tr><td style="background:{c["accent_soft"]};padding:24px 28px;text-align:center;">'
         f'<div style="font-family:{SERIF};font-size:18px;font-weight:800;color:{c["navy"]};">'
@@ -155,6 +163,7 @@ def cta_block(c) -> str:
         f'<a href="{esc(c.get("cta_url", "#"))}" style="display:inline-block;background:{c["accent_color"]};'
         f'color:#ffffff;font-family:{SANS};font-size:14px;font-weight:700;text-decoration:none;'
         f'padding:13px 26px;border-radius:8px;">{esc(c.get("cta_button", "Talk to us"))}</a>'
+        f'{tools_link}'
         f'</td></tr>')
 
 

@@ -30,6 +30,9 @@
   "cta_text": "This brief shows the highlights. Your complete competitive intelligence — every competitor, every program, every change — comes with a quick LearnLynk walkthrough.",
   "cta_button": "Book a 15-min demo",
   "cta_url": "https://learnlynk.com/demo",
+  "tools_text": "Or explore our free tools for BC colleges",
+  "tools_label": "See the tools",
+  "tools_url": "PASTE-YOUR-TOOLS-LINK-HERE",
   "mailing_address": "7079 195A St, Surrey, BC V4N 5Z6, Canada",
   "footer_note": "You are receiving this market brief because you operate a certified private training institution in BC. This is business-to-business market intelligence about your own segment.",
   "unsubscribe_token": "{$unsubscribe}"
