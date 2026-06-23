@@ -50,7 +50,7 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False) -> list[dict]:
         if not send_all and p.get("sendable") is False:
             skipped += 1
             continue
-        first = (p.get("contact_name") or "there").split()[0]
+        first = R.clean_first_name(p.get("contact_name"), p.get("school_name", ""))
         n_moves = sum(len(s.get("competitor_changes") or []) for s in p.get("segments", []))
         subject = voice.hook(first, n_moves, regulatory)
         unsub = R.unsubscribe_url(p["email"], cfg)

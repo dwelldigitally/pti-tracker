@@ -50,6 +50,29 @@ def esc(s) -> str:
     return html.escape(str(s)) if s is not None else ""
 
 
+_NAME_TITLES = {"mba", "phd", "ma", "msc", "bsc", "ba", "dr", "mr", "mrs", "ms",
+                "peng", "pmp", "cpa", "rcic", "bcom"}
+
+
+def clean_first_name(contact_name: str | None, school_name: str = "") -> str:
+    """Derive a usable first name. Source data has junk like 'Gbc Chris' (the
+    school abbreviation leaked in) and trailing titles ('Evelyn Chang, Mba')."""
+    if not contact_name:
+        return ""
+    base = contact_name.split(",")[0].strip()             # drop ', Mba' etc.
+    tokens = [t for t in base.split() if t]
+    initials = "".join(w[0] for w in re.findall(r"[A-Za-z]+", school_name or "")).lower()
+    out = []
+    for t in tokens:
+        tl = re.sub(r"[^a-z]", "", t.lower())
+        if not tl:
+            continue
+        if not out and (t.isupper() or tl == initials or len(tl) == 1 or tl in _NAME_TITLES):
+            continue  # skip a leading abbreviation / initialism / title
+        out.append(t)
+    return out[0] if out else (tokens[0] if tokens else "")
+
+
 def apply_config_fonts(cfg: dict) -> None:
     """Set the module font globals from config (used by main() and send.py)."""
     global SERIF, SANS, WEB_FONT_URL
@@ -331,7 +354,8 @@ def monogram(c) -> str:
 
 def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) -> str:
     c = cfg
-    name = esc(payload.get("contact_name") or "there")
+    first_name = clean_first_name(payload.get("contact_name"), payload.get("school_name", ""))
+    name = esc(first_name or "there")
     school = esc(payload["school_name"])
     banner = cfg.get("banner") or {}
     banner_html = ""
@@ -345,10 +369,8 @@ def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) ->
     own = own_block(payload.get("your_school_changes"), c)
     all_segments = payload.get("segments", [])
     segments = "".join(segment_card(s, c) for s in all_segments[:MAX_SEGMENTS])
-    first = (payload.get("contact_name") or "").split()
-    first = first[0] if first else ""
     n_moves = sum(len(s.get("competitor_changes") or []) for s in payload.get("segments", []))
-    hook_line = voice.hook(first, n_moves, regulatory)
+    hook_line = voice.hook(first_name, n_moves, regulatory)
 
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
