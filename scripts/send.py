@@ -37,14 +37,19 @@ PAYLOADS = ROOT / "data" / "newsletter-payloads.json"
 CONFIG = ROOT / "data" / "newsletter-config.json"
 
 
-def build_messages(data: dict, cfg: dict) -> list[dict]:
-    """One Resend message per recipient: unique subject + HTML + unsubscribe header."""
+def build_messages(data: dict, cfg: dict, send_all: bool = False) -> list[dict]:
+    """One Resend message per recipient: unique subject + HTML + unsubscribe header.
+    Skips briefs flagged as too thin to send (unless send_all)."""
     R.apply_config_fonts(cfg)
     regulatory = data.get("regulatory", [])
     issue_date = date.today().strftime("%B %d, %Y")
     sender = f'{cfg["from_name"]} <{cfg["from_email"]}>'
     messages = []
+    skipped = 0
     for p in data["payloads"]:
+        if not send_all and p.get("sendable") is False:
+            skipped += 1
+            continue
         first = (p.get("contact_name") or "there").split()[0]
         n_moves = sum(len(s.get("competitor_changes") or []) for s in p.get("segments", []))
         subject = voice.hook(first, n_moves, regulatory)
@@ -62,6 +67,8 @@ def build_messages(data: dict, cfg: dict) -> list[dict]:
         if cfg.get("reply_to"):
             msg["reply_to"] = cfg["reply_to"]
         messages.append(msg)
+    if skipped:
+        print(f"  skipped {skipped} brief(s) below the change threshold (too thin to send)")
     return messages
 
 
@@ -128,13 +135,14 @@ def main() -> None:
     p.add_argument("--payloads", type=Path, default=PAYLOADS)
     p.add_argument("--config", type=Path, default=CONFIG)
     p.add_argument("--test", metavar="EMAIL", default=None, help="send one sample brief to this address")
-    p.add_argument("--send", action="store_true", help="send to ALL active subscribers")
+    p.add_argument("--send", action="store_true", help="send to all SENDABLE subscribers")
+    p.add_argument("--send-all", action="store_true", help="ignore the change threshold; send even thin briefs")
     p.add_argument("--open", action="store_true", help="open the review index (dry run)")
     args = p.parse_args()
 
     data = json.loads(args.payloads.read_text(encoding="utf-8"))
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
-    messages = build_messages(data, cfg)
+    messages = build_messages(data, cfg, send_all=args.send_all)
     if not messages:
         sys.exit("No recipients. Add subscribers and run draft.py first.")
 

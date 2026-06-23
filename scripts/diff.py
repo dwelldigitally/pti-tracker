@@ -36,6 +36,9 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # Ignore tuition wobble below this many dollars (rounding / fee reclassification).
 TUITION_MIN_DELTA = 1.0
+# A larger-than-this relative swing over one weekly cycle is almost always a bad
+# scrape (deposit vs full tuition, units) rather than a real price change — suppress.
+TUITION_MAX_PCT = 0.30
 
 
 from pti_data import Backend, open_backend
@@ -75,7 +78,7 @@ def fetch_institutions(db: Backend, date: str) -> dict:
 
 def fetch_programs(db: Backend, date: str) -> dict:
     rows = db.rows("""
-        SELECT institution_num, program_pid, program_name, credential,
+        SELECT institution_num, program_pid, program_name, credential, cip,
                domestic_tuition, intl_tuition
         FROM programs WHERE snapshot_date=?""", (date,))
     return {(r["institution_num"], r["program_pid"]): r for r in rows}
@@ -131,18 +134,28 @@ def diff_institutions(old: dict, new: dict) -> list[dict]:
 
 def diff_programs(old: dict, new: dict, inst_by_num: dict) -> list[dict]:
     changes = []
+    suppressed = 0
     for key, n in new.items():
         num, _pid = key
         if key not in old:
             changes.append(_prog_change(num, inst_by_num, "new_program",
-                                        f"New program: {n['program_name']} ({n['credential'] or 'n/a'})"))
+                                        f"New program: {n['program_name']} ({n['credential'] or 'n/a'})",
+                                        cip=n.get("cip")))
             continue
         o = old[key]
         # Merge domestic + international into ONE change per program, so a program
         # whose domestic AND international fees moved isn't reported as two lines.
+        # Plausibility guard: a >30% swing over a week, or international below the
+        # floor, is almost always a bad scrape (deposit-vs-full, units) — suppress it.
         def moved(field):
+            nonlocal suppressed
             ov, nv = o.get(field), n.get(field)
-            return (ov, nv) if ov is not None and nv is not None and abs(nv - ov) >= TUITION_MIN_DELTA else None
+            if ov is None or nv is None or abs(nv - ov) < TUITION_MIN_DELTA:
+                return None
+            if ov <= 0 or abs(nv - ov) / ov > TUITION_MAX_PCT:
+                suppressed += 1
+                return None
+            return (ov, nv)
         dom, intl = moved("domestic_tuition"), moved("intl_tuition")
         prog = n["program_name"]
         if dom and intl and dom == intl:
@@ -159,12 +172,15 @@ def diff_programs(old: dict, new: dict, inst_by_num: dict) -> list[dict]:
         else:
             continue
         changes.append(_prog_change(num, inst_by_num, "tuition_change", summary,
-                                    before=before, after=after))
+                                    before=before, after=after, cip=n.get("cip")))
     for key, o in old.items():
         num, _pid = key
         if key not in new:
             changes.append(_prog_change(num, inst_by_num, "removed_program",
-                                        f"Program removed: {o['program_name']}"))
+                                        f"Program removed: {o['program_name']}", cip=o.get("cip")))
+    if suppressed:
+        print(f"  (diff: suppressed {suppressed} implausible tuition change(s) >{int(TUITION_MAX_PCT*100)}%)",
+              file=sys.stderr)
     return changes
 
 

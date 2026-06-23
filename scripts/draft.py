@@ -30,6 +30,9 @@ import diff as diffmod
 
 COMPETITORS_PER_SEGMENT = 25
 NEWS_PER_SEGMENT = 5
+# Don't send a director a brief unless their market saw at least this many genuine
+# PTIRU changes this cycle (scan weekly, send only when there's real substance).
+MIN_GENUINE_CHANGES = 3
 
 
 def latest_snapshot(db: D.Backend) -> str:
@@ -85,13 +88,23 @@ def index_changes(db: D.Backend, date_from: str, date_to: str) -> tuple[dict, li
     result = diffmod.run(db, date_from, date_to)
     by_num: dict[str, list] = defaultdict(list)
     for ch in result["changes"]:
-        by_num[ch["institution_num"]].append({"type": ch["change_type"], "summary": ch["summary"]})
+        by_num[ch["institution_num"]].append({
+            "type": ch["change_type"], "summary": ch["summary"], "cip": ch.get("cip")})
     return by_num, result["changes"]
 
 
-# PTIRU/regulatory change types that belong in the global section (sector-wide news)
+# Program-level changes belong in ONE market card (the program's segment).
+PROGRAM_TYPES = {"new_program", "removed_program", "tuition_change"}
+# Sector-wide events for the GLOBAL band (shown once, not per market card).
 REGULATORY_TYPES = {"enforcement_action", "removed_institution", "new_institution",
-                    "cert_type_change", "cert_status_change"}
+                    "cert_type_change", "cert_status_change", "new_campus", "closed_campus"}
+
+
+def cip_segment_lookup(db: D.Backend) -> dict:
+    """Map a program-field (CIP) label -> its segment_key, for routing a program
+    change to the single market it actually belongs to."""
+    return {r["cip_label"].strip().lower(): r["segment_key"]
+            for r in db.rows("SELECT cip_label, segment_key FROM cip_segment_map")}
 
 
 def regulatory_updates(db: D.Backend, all_changes: list) -> list[dict]:
@@ -123,7 +136,7 @@ def regulatory_updates(db: D.Backend, all_changes: list) -> list[dict]:
     return items
 
 
-def build_payload(db, snap, sub, changes_by_num) -> dict:
+def build_payload(db, snap, sub, changes_by_num, cip_seg) -> dict:
     num = sub["institution_num"]
     school = school_row(db, snap, num) or {"name": f"(unknown {num})", "city": None}
     payload = {
@@ -138,15 +151,23 @@ def build_payload(db, snap, sub, changes_by_num) -> dict:
         "segments": [],
     }
     for seg in school_segments(db, snap, num):
-        competitors = segment_competitors(db, snap, seg["segment_key"], num)
+        sk = seg["segment_key"]
+        competitors = segment_competitors(db, snap, sk, num)
         comp_ids = {c["institution_num"] for c in competitors}
         comp_changes = []
         for cid in comp_ids:
+            cname = next((c["name"] for c in competitors if c["institution_num"] == cid), cid)
             for ch in changes_by_num.get(cid, []):
-                cname = next((c["name"] for c in competitors if c["institution_num"] == cid), cid)
+                # Only PROGRAM changes belong in a market card, and only in the
+                # market the program is actually in (so one new program isn't
+                # pasted across every segment the competitor happens to share).
+                if ch["type"] not in PROGRAM_TYPES:
+                    continue
+                if cip_seg.get((ch.get("cip") or "").strip().lower()) != sk:
+                    continue
                 comp_changes.append({"school": cname, **ch})
         payload["segments"].append({
-            "segment_key": seg["segment_key"],
+            "segment_key": sk,
             "label": seg["label"],
             "your_program_count": seg["program_count"],
             "competitor_total": len(competitors),
@@ -157,6 +178,13 @@ def build_payload(db, snap, sub, changes_by_num) -> dict:
             "competitor_changes": comp_changes,
             "news": segment_news(db, seg["segment_key"]),
         })
+    # Quality bar: only send a director their brief when there are enough GENUINE
+    # PTIRU changes (competitor moves + their own) to be worth their time. We scan
+    # weekly but send per-recipient only when this clears MIN_GENUINE_CHANGES.
+    genuine = sum(len(s["competitor_changes"]) for s in payload["segments"]) \
+        + len(payload["your_school_changes"])
+    payload["genuine_changes"] = genuine
+    payload["sendable"] = genuine >= MIN_GENUINE_CHANGES
     return payload
 
 
@@ -188,11 +216,12 @@ def run(date_from, date_to, sqlite_path, out_path) -> None:
         else:
             changes_by_num, all_changes = {}, []
         regulatory = regulatory_updates(db, all_changes)
+        cip_seg = cip_segment_lookup(db)
         subs = db.rows(
             "SELECT email, institution_num, contact_name FROM subscribers WHERE status <> 'unsubscribed'")
         if not subs:
             sys.exit("No active subscribers. Add rows to the subscribers table first.")
-        payloads = [build_payload(db, snap, s, changes_by_num) for s in subs]
+        payloads = [build_payload(db, snap, s, changes_by_num, cip_seg) for s in subs]
     finally:
         db.close()
 
@@ -203,8 +232,10 @@ def run(date_from, date_to, sqlite_path, out_path) -> None:
         "regulatory": regulatory,
         "payloads": payloads,
     }, indent=2), encoding="utf-8")
+    sendable = sum(1 for p in payloads if p.get("sendable"))
     print(f"Regulatory/PTIRU updates this period: {len(regulatory)}")
-    print(f"Assembled {len(payloads)} per-recipient payload(s) -> {out_path}")
+    print(f"Assembled {len(payloads)} payload(s); {sendable} sendable, "
+          f"{len(payloads)-sendable} too thin to send this week -> {out_path}")
     if payloads:
         preview(payloads[0])
 
