@@ -1,0 +1,413 @@
+{
+ "enforcementFeed": [
+  {
+   "institutionNum": "ID-04638",
+   "institutionName": "North South College of Business and Technology Inc.",
+   "date": "October 18, 2024",
+   "enforcement": "Cancellation"
+  },
+  {
+   "institutionNum": "ID-03967",
+   "institutionName": "Sterling College",
+   "date": "January 21, 2025",
+   "enforcement": "Cancellation"
+  },
+  {
+   "institutionNum": "ID-03967",
+   "institutionName": "Sterling College",
+   "date": "December 02, 2024",
+   "enforcement": "Suspension"
+  },
+  {
+   "institutionNum": "ID-03967",
+   "institutionName": "Sterling College",
+   "date": "October 29, 2024",
+   "enforcement": "Suspension"
+  },
+  {
+   "institutionNum": "ID-00304",
+   "institutionName": "Canadian Tourism College",
+   "date": "February 10, 2025",
+   "enforcement": "Cancellation"
+  },
+  {
+   "institutionNum": "ID-00304",
+   "institutionName": "Canadian Tourism College",
+   "date": "December 11, 2024",
+   "enforcement": "Suspension"
+  },
+  {
+   "institutionNum": "ID-00304",
+   "institutionName": "Canadian Tourism College",
+   "date": "November 06, 2024",
+   "enforcement": "Suspension"
+  },
+  {
+   "institutionNum": "ID-04538",
+   "institutionName": "Crescent Bay College Inc.",
+   "date": "September 04, 2024",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-04225",
+   "institutionName": "Canada College of Arts & Business",
+   "date": "March 18, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-00221",
+   "institutionName": "Excel Career College",
+   "date": "January 10, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-04693",
+   "institutionName": "Vancouver Churchill College",
+   "date": "July 17, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-04693",
+   "institutionName": "Vancouver Churchill College",
+   "date": "July 17, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-04693",
+   "institutionName": "Vancouver Churchill College",
+   "date": "July 17, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-04693",
+   "institutionName": "Vancouver Churchill College",
+   "date": "July 17, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-02894",
+   "institutionName": "Arbutus College of Communication Arts, Business & Technology",
+   "date": "July 09, 2024",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-03972",
+   "institutionName": "Language Studies International",
+   "date": "January 29, 2026",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-04255",
+   "institutionName": "DEA Canadian College",
+   "date": "December 16, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-04464",
+   "institutionName": "Eclipse College",
+   "date": "March 12, 2026",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-04470",
+   "institutionName": "Guildford College",
+   "date": "February 05, 2026",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-04470",
+   "institutionName": "Guildford College",
+   "date": "February 05, 2026",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-04470",
+   "institutionName": "Guildford College",
+   "date": "February 05, 2026",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-04470",
+   "institutionName": "Guildford College",
+   "date": "February 05, 2026",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-00283",
+   "institutionName": "Dominion Herbal College",
+   "date": "July 16, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-00283",
+   "institutionName": "Dominion Herbal College",
+   "date": "July 16, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-00728",
+   "institutionName": "Canadian Flight Centre",
+   "date": "March 02, 2026",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03126",
+   "institutionName": "Capital College",
+   "date": "October 30, 2024",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-01606",
+   "institutionName": "Universal Learning Institute",
+   "date": "July 04, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-02677",
+   "institutionName": "Dorset College",
+   "date": "December 08, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03111",
+   "institutionName": "Eton College",
+   "date": "December 15, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-03111",
+   "institutionName": "Eton College",
+   "date": "December 15, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-03111",
+   "institutionName": "Eton College",
+   "date": "December 15, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-03468",
+   "institutionName": "Insignia College",
+   "date": "February 11, 2025",
+   "enforcement": "Suspension"
+  },
+  {
+   "institutionNum": "ID-03500",
+   "institutionName": "Ascentia Career Institute",
+   "date": "May 14, 2026",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03501",
+   "institutionName": "Elevare Career Institute",
+   "date": "March 02, 2026",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03977",
+   "institutionName": "Vancouver International College",
+   "date": "July 26, 2024",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-04200",
+   "institutionName": "Ameridian Pacific College",
+   "date": "January 21, 2026",
+   "enforcement": "Cancellation"
+  },
+  {
+   "institutionNum": "ID-04600",
+   "institutionName": "Metro Vancouver Community College",
+   "date": "February 02, 2026",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03162",
+   "institutionName": "CDI College of Business, Technology & Health Care",
+   "date": "July 12, 2024",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03162",
+   "institutionName": "CDI College of Business, Technology & Health Care",
+   "date": "July 12, 2024",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-03162",
+   "institutionName": "CDI College of Business, Technology & Health Care",
+   "date": "July 12, 2024",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03162",
+   "institutionName": "CDI College of Business, Technology & Health Care",
+   "date": "July 12, 2024",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03162",
+   "institutionName": "CDI College of Business, Technology & Health Care",
+   "date": "July 12, 2024",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03162",
+   "institutionName": "CDI College of Business, Technology & Health Care",
+   "date": "July 12, 2024",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03498",
+   "institutionName": "Westminster College",
+   "date": "November 06, 2024",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-03581",
+   "institutionName": "VCAD",
+   "date": "August 08, 2024",
+   "enforcement": "Suspension"
+  },
+  {
+   "institutionNum": "ID-03858",
+   "institutionName": "Canada Aviation Academy",
+   "date": "January 21, 2026",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-03858",
+   "institutionName": "Canada Aviation Academy",
+   "date": "November 17, 2025",
+   "enforcement": "Refund Order"
+  },
+  {
+   "institutionNum": "ID-03954",
+   "institutionName": "GEOS Languages Plus",
+   "date": "December 05, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-03954",
+   "institutionName": "GEOS Languages Plus",
+   "date": "December 05, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03954",
+   "institutionName": "GEOS Languages Plus",
+   "date": "December 05, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03954",
+   "institutionName": "GEOS Languages Plus",
+   "date": "December 05, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03954",
+   "institutionName": "GEOS Languages Plus",
+   "date": "December 05, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03984",
+   "institutionName": "Cloud Nine College",
+   "date": "July 12, 2024",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-04243",
+   "institutionName": "Davis Academy",
+   "date": "December 01, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-03792",
+   "institutionName": "Western British Columbia Polytechnic College",
+   "date": "March 18, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-03792",
+   "institutionName": "Western British Columbia Polytechnic College",
+   "date": "March 18, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-00638",
+   "institutionName": "Kosmetae Academy",
+   "date": "November 14, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-02275",
+   "institutionName": "Ashton College",
+   "date": "July 18, 2024",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-04356",
+   "institutionName": "Glenn College",
+   "date": "May 25, 2026",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-04356",
+   "institutionName": "Glenn College",
+   "date": "May 25, 2026",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-04356",
+   "institutionName": "Glenn College",
+   "date": "July 30, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-04356",
+   "institutionName": "Glenn College",
+   "date": "July 30, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-04356",
+   "institutionName": "Glenn College",
+   "date": "July 30, 2025",
+   "enforcement": "Compliance Order"
+  },
+  {
+   "institutionNum": "ID-04356",
+   "institutionName": "Glenn College",
+   "date": "July 30, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-04356",
+   "institutionName": "Glenn College",
+   "date": "July 30, 2025",
+   "enforcement": "Administrative Penalty"
+  },
+  {
+   "institutionNum": "ID-04650",
+   "institutionName": "International Gateway Language Academy & College - Kelowna",
+   "date": "May 06, 2026",
+   "enforcement": "Cancellation"
+  },
+  {
+   "institutionNum": "ID-03881",
+   "institutionName": "Pacific Link College",
+   "date": "October 08, 2025",
+   "enforcement": "Cancellation"
+  },
+  {
+   "institutionNum": "ID-03951",
+   "institutionName": "Vancouver Lions Gate College Inc.",
+   "date": "March 18, 2025",
+   "enforcement": "Suspension"
+  }
+ ],
+ "enforcementCount": 68
+}
