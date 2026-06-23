@@ -1,0 +1,48 @@
+<!doctype html>
+<!--
+  Host this at https://learnlynk.ca/unsubscribed
+  The unsubscribe Edge Function redirects here after removing the subscriber:
+  https://learnlynk.ca/unsubscribed?e=<email>
+  The little script below reads ?e= and shows the address that was removed.
+
+  Also create a sibling page at /unsubscribe-error with the same look (just change
+  the heading to "Couldn't process that" and the body to ask them to reply).
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>You're unsubscribed — BC Private College Intelligence</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body{margin:0;background:#E8ECF1;font-family:'Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;}
+    .wrap{padding:72px 16px;display:flex;justify-content:center;}
+    .card{max-width:460px;width:100%;background:#fff;border:1px solid #E2E8F0;border-radius:14px;overflow:hidden;text-align:center;}
+    .accent{height:5px;background:#0369A1;}
+    .pad{padding:38px 36px 32px;}
+    .mark{width:48px;height:48px;line-height:48px;background:#0369A1;border-radius:10px;color:#fff;font-weight:800;font-size:21px;margin:0 auto;}
+    .pub{font-size:13px;font-weight:700;color:#64748B;letter-spacing:.04em;margin-top:14px;}
+    h1{font-size:23px;font-weight:800;color:#0F172A;margin:18px 0 8px;}
+    p{font-size:15px;line-height:23px;color:#475569;margin:0;}
+    .email{color:#0F172A;font-weight:700;}
+    .foot{border-top:1px solid #E2E8F0;margin-top:26px;padding-top:18px;font-size:13px;line-height:20px;color:#94A3B8;}
+    .foot a{color:#0369A1;font-weight:700;text-decoration:none;}
+  </style>
+</head>
+<body>
+  <div class="wrap"><div class="card">
+    <div class="accent"></div>
+    <div class="pad">
+      <div class="mark">BC</div>
+      <div class="pub">BC Private College Intelligence</div>
+      <h1>You're unsubscribed</h1>
+      <p><span class="email" id="email">Your address</span> has been removed from the weekly brief. No more emails from us — you can resubscribe any time.</p>
+      <div class="foot">Brought to you by <a href="https://learnlynk.ca">LearnLynk</a> — the CRM + SIS built for BC private colleges.</div>
+    </div>
+  </div></div>
+  <script>
+    var e=new URLSearchParams(location.search).get('e');
+    if(e){document.getElementById('email').textContent=e;}
+  </script>
+</body>
+</html>
