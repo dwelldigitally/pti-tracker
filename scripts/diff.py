@@ -41,6 +41,21 @@ TUITION_MIN_DELTA = 1.0
 from pti_data import Backend, open_backend
 
 
+def _benign_certified(status: str | None) -> bool:
+    """A school in good standing — 'Certified' or 'Certified, renewing'. The flip
+    between these is routine renewal-cycle paperwork, not news."""
+    s = (status or "").lower()
+    return "certified" in s and not any(
+        w in s for w in ("not certified", "closure", "cancel", "suspend",
+                         "expired", "previously", "revoked"))
+
+
+def _renewal_churn(old: str | None, new: str | None) -> bool:
+    """True when a status change is just renewal churn between good-standing states
+    (e.g. 'Certified' <-> 'Certified, renewing') — suppress it from the diff."""
+    return _benign_certified(old) and _benign_certified(new)
+
+
 def require_snapshot(db: Backend, date: str) -> None:
     if db.rows("SELECT 1 FROM snapshots WHERE snapshot_date=?", (date,)):
         return
@@ -93,7 +108,8 @@ def diff_institutions(old: dict, new: dict) -> list[dict]:
             changes.append(_change(n, "cert_type_change",
                                    f"Certificate type: '{o['certificate_type']}' -> '{n['certificate_type']}'",
                                    before=o["certificate_type"], after=n["certificate_type"]))
-        if (o["certificate_status"] or "") != (n["certificate_status"] or ""):
+        if (o["certificate_status"] or "") != (n["certificate_status"] or "") \
+                and not _renewal_churn(o["certificate_status"], n["certificate_status"]):
             changes.append(_change(n, "cert_status_change",
                                    f"Status: '{o['certificate_status']}' -> '{n['certificate_status']}'",
                                    before=o["certificate_status"], after=n["certificate_status"]))
