@@ -37,6 +37,7 @@
   "tools_url": "https://learnlynk.ca/tools",
   "demo_secondary_text": "Want your full competitive brief?",
   "mailing_address": "7079 195A St, Surrey, BC V4N 5Z6, Canada",
-  "footer_note": "You are receiving this market brief because you operate a certified private training institution in BC. This is business-to-business market intelligence about your own segment.",
+  "about_brief": "BC Private College Intelligence is a free weekly market brief for BC's certified private career colleges, brought to you by LearnLynk — the CRM + SIS built for BC private colleges and PTIRU compliance. Each week we scan the PTIRU registry and the web and send you what changed in your market.",
+  "footer_note": "You are receiving this because you operate a certified private training institution in BC — this is business-to-business market intelligence about your own segment. Not useful? Unsubscribe any time below.",
   "unsubscribe_token": "{$unsubscribe}"
 }

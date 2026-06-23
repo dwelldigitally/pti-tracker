@@ -134,6 +134,33 @@ def compact_roster(comps, total, c) -> str:
             f'Who you\'re up against &middot; </span>{names}{extra}</div>')
 
 
+_TUITION_PROG = re.compile(r"for '([^']+)'")
+
+
+def tuition_table(items, c) -> str:
+    """Tuition moves render better as a scannable table than as prose."""
+    if not items:
+        return ""
+    rows = ""
+    for it in items:
+        m = _TUITION_PROG.search(it.get("summary", ""))
+        prog, school = (m.group(1) if m else "a program"), it.get("school", "")
+        was, now = it.get("before"), it.get("after")
+        try:
+            col = c["danger_color"] if float(now) > float(was) else "#15803D"
+            price = f'${float(was):,.0f} &rarr; <b style="color:{col};">${float(now):,.0f}</b>'
+        except (TypeError, ValueError):
+            price = esc(it.get("summary", ""))
+        rows += (f'<tr><td style="padding:7px 0;border-bottom:1px solid {c["border_color"]};'
+                 f'font-family:{SANS};font-size:13px;color:{c["ink_color"]};"><b>{esc(prog)}</b>'
+                 f'<div style="color:{c["muted_color"]};font-size:12px;">{esc(school)}</div></td>'
+                 f'<td align="right" valign="top" style="padding:7px 0;border-bottom:1px solid {c["border_color"]};'
+                 f'font-family:{SANS};font-size:13px;white-space:nowrap;color:{c["muted_color"]};">{price}</td></tr>')
+    return (f'<div style="font-family:{SANS};font-size:14px;font-weight:700;color:{c["accent_color"]};'
+            f'margin:12px 0 2px;">Tuition moves</div>'
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>')
+
+
 def own_block(items, c) -> str:
     """The recipient's OWN PTIRU-listing changes — neutral, second-person framing
     (NOT competitor voice). A courtesy 'we noticed your record changed' note."""
@@ -248,10 +275,16 @@ def segment_card(seg, c) -> str:
               + pill(f'{int(seg["competitor_total"])} competitors', c["surface_color"], c["muted_color"], c))
     changes = seg.get("competitor_changes") or []
     shown = changes[:CHANGES_PER_SEGMENT]
-    # LEAD with what competitors did (capped), then industry news; roster is secondary
+    # Events (new programs, closures, enforcement) keep the punchy voice; tuition
+    # moves render as a scannable table.
     if shown:
-        lead = voiced_block(shown, c, f'What {seg["label"]} competitors did',
-                            c["accent_soft"], c["accent_color"])
+        events = [c for c in shown if c.get("type") != "tuition_change"]
+        tuition = [c for c in shown if c.get("type") == "tuition_change"]
+        lead = ""
+        if events:
+            lead += voiced_block(events, c, f'What {seg["label"]} competitors did',
+                                 c["accent_soft"], c["accent_color"])
+        lead += tuition_table(tuition, c)
         if len(changes) > len(shown):
             lead += more_line(len(changes) - len(shown), seg["label"], c)
     else:
@@ -368,7 +401,8 @@ def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) ->
   <!-- FOOTER -->
   <tr><td style="background:{c['navy']};border-radius:0 0 12px 12px;padding:22px 28px;">
     <div style="font-family:{SERIF};font-size:15px;font-weight:700;color:#ffffff;">{esc(c['publication_name'])}</div>
-    <div style="font-family:{SANS};font-size:12px;line-height:18px;color:#94A3B8;margin-top:10px;">
+    <div style="font-family:{SANS};font-size:12px;line-height:18px;color:#CBD5E1;margin-top:10px;">{esc(c.get('about_brief',''))}</div>
+    <div style="font-family:{SANS};font-size:12px;line-height:18px;color:#94A3B8;margin-top:12px;">
       {esc(c['footer_note'])}<br><br>
       <span style="color:#E2E8F0;font-weight:600;">{esc(c['sender_name'])}</span> &middot; {esc(c['sender_company'])}<br>
       {esc(c['mailing_address'])}<br>
