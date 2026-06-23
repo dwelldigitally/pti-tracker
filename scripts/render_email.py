@@ -117,8 +117,8 @@ def voiced_block(items, c, title, soft, accent, *, dark=False, regulatory=False)
     return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
             f'style="background:{soft};border-left:3px solid {accent};border-radius:6px;margin:8px 0 12px;">'
             f'<tr><td style="padding:6px 16px 10px;">'
-            f'<div style="font-family:{SANS};font-size:10px;font-weight:700;letter-spacing:.08em;'
-            f'text-transform:uppercase;color:{accent};margin:6px 0 0;">{esc(title)}</div>'
+            f'<div style="font-family:{SANS};font-size:14px;font-weight:700;'
+            f'color:{accent};margin:8px 0 2px;">{esc(title)}</div>'
             f'{body}</td></tr></table>')
 
 
@@ -132,6 +132,25 @@ def compact_roster(comps, total, c) -> str:
             f'margin-top:14px;padding-top:12px;border-top:1px dashed {c["border_color"]};">'
             f'<span style="font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:10px;">'
             f'Who you\'re up against &middot; </span>{names}{extra}</div>')
+
+
+def own_block(items, c) -> str:
+    """The recipient's OWN PTIRU-listing changes — neutral, second-person framing
+    (NOT competitor voice). A courtesy 'we noticed your record changed' note."""
+    if not items:
+        return ""
+    rows = "".join(
+        f'<tr><td style="padding:5px 0;font-family:{SANS};font-size:14px;line-height:20px;'
+        f'color:{c["ink_color"]};"><b style="color:{c["danger_color"]};">&rsaquo;</b>&nbsp;&nbsp;'
+        f'{esc(it["summary"])}</td></tr>' for it in items)
+    return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" '
+            f'style="background:{c["danger_soft"]};border-left:3px solid {c["danger_color"]};'
+            f'border-radius:6px;margin:8px 0 12px;"><tr><td style="padding:10px 16px;">'
+            f'<div style="font-family:{SANS};font-size:11px;font-weight:700;letter-spacing:.06em;'
+            f'text-transform:uppercase;color:{c["danger_color"]};margin-bottom:4px;">'
+            f'Your PTIRU listing changed</div>'
+            f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0">{rows}</table>'
+            f'</td></tr></table>')
 
 
 def no_changes_note(label, c) -> str:
@@ -290,8 +309,7 @@ def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) ->
                        f'{f"""<a href="{esc(banner["link_url"])}">{img}</a>""" if banner.get("link_url") else img}'
                        f'</td></tr>')
 
-    own = voiced_block(payload.get("your_school_changes"), c, "Updates to your own PTIRU listing",
-                       c["danger_soft"], c["danger_color"])
+    own = own_block(payload.get("your_school_changes"), c)
     all_segments = payload.get("segments", [])
     segments = "".join(segment_card(s, c) for s in all_segments[:MAX_SEGMENTS])
     first = (payload.get("contact_name") or "").split()
@@ -341,7 +359,7 @@ def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) ->
   {regulatory_section(regulatory, c)}
 
   <tr><td style="background:#ffffff;padding:18px 28px 4px;">
-    <div style="font-family:{SANS};font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:{c['muted_color']};border-bottom:2px solid {c['navy']};padding-bottom:8px;">What your competitors did, by market</div>
+    <div style="font-family:{SERIF};font-size:20px;font-weight:800;color:{c['navy']};border-bottom:2px solid {c['navy']};padding-bottom:10px;">What your competitors did</div>
   </td></tr>
   <tr><td style="background:#ffffff;padding:16px 28px 8px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{segments}</table></td></tr>
   {overflow_line(all_segments[MAX_SEGMENTS:], c)}

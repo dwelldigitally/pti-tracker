@@ -319,6 +319,14 @@ def run(db: Backend, date_from: str, date_to: str) -> dict:
         c["change_type"] in ("program_to_new_campus", "program_off_campus")
         and (c["institution_num"], c.get("campus")) in campus_events)]
 
+    # A program_count change is just the tally of new/removed programs we already
+    # list by name. Drop the count line for any school whose program adds/removes
+    # we're already reporting — otherwise it reads as the same event written twice.
+    prog_change_nums = {c["institution_num"] for c in changes
+                        if c["change_type"] in ("new_program", "removed_program")}
+    changes = [c for c in changes if not (
+        c["change_type"] == "program_count_change" and c["institution_num"] in prog_change_nums)]
+
     changes = collapse_institution_changes(changes)
 
     by_type: dict[str, int] = {}
