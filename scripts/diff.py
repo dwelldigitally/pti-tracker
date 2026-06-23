@@ -101,7 +101,8 @@ def diff_institutions(old: dict, new: dict) -> list[dict]:
         if loc not in old:
             if n["institution_num"] in old_nums:
                 changes.append(_change(n, "new_campus",
-                                       f"Opened a new campus in {n['city']} ({n['name']})"))
+                                       f"Opened a new campus in {n['city']}" if n.get("city")
+                                       else "Opened a new campus"))
             else:
                 changes.append(_change(n, "new_institution",
                                        f"New registry entry: {n['name']} ({n['certificate_type']}) in {n['city']}"))
@@ -125,7 +126,8 @@ def diff_institutions(old: dict, new: dict) -> list[dict]:
         if loc not in new:
             if o["institution_num"] in new_nums:
                 changes.append(_change(o, "closed_campus",
-                                       f"Closed its {o['city']} campus ({o['name']})"))
+                                       f"Closed its {o['city']} campus" if o.get("city")
+                                       else "Closed a campus"))
             else:
                 changes.append(_change(o, "removed_institution",
                                        f"Left the registry: {o['name']} ({o['certificate_type']}) in {o['city']}"))
