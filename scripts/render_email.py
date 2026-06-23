@@ -41,6 +41,10 @@ SERIF = "'Plus Jakarta Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-
 SANS = "-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
 WEB_FONT_URL = "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
 
+# Teaser caps — the free brief shows highlights; the full picture is the CTA hook.
+CHANGES_PER_SEGMENT = 5   # competitor moves shown per market before "+N more"
+MAX_SEGMENTS = 6          # market cards shown before overflow collapses to a line
+
 
 def esc(s) -> str:
     return html.escape(str(s)) if s is not None else ""
@@ -135,6 +139,39 @@ def no_changes_note(label, c) -> str:
             f'font-style:italic;padding:6px 0 2px;">No competitor moves in {esc(label)} this week.</div>')
 
 
+def more_line(n, label, c) -> str:
+    return (f'<div style="font-family:{SANS};font-size:13px;font-weight:700;color:{c["accent_color"]};'
+            f'padding:8px 0 2px;">+ {n} more {esc(label)} move{"s" if n != 1 else ""} this week '
+            f'&mdash; in your full brief &darr;</div>')
+
+
+def cta_block(c) -> str:
+    return (
+        f'<tr><td style="background:{c["accent_soft"]};padding:24px 28px;text-align:center;">'
+        f'<div style="font-family:{SERIF};font-size:18px;font-weight:800;color:{c["navy"]};">'
+        f'{esc(c.get("cta_headline", "Want every move across all your programs?"))}</div>'
+        f'<div style="font-family:{SANS};font-size:14px;line-height:21px;color:{c["ink_color"]};margin:8px auto 16px;max-width:420px;">'
+        f'{esc(c.get("cta_text", ""))}</div>'
+        f'<a href="{esc(c.get("cta_url", "#"))}" style="display:inline-block;background:{c["accent_color"]};'
+        f'color:#ffffff;font-family:{SANS};font-size:14px;font-weight:700;text-decoration:none;'
+        f'padding:13px 26px;border-radius:8px;">{esc(c.get("cta_button", "Talk to us"))}</a>'
+        f'</td></tr>')
+
+
+def overflow_line(segments, c) -> str:
+    """Collapse markets beyond MAX_SEGMENTS into one line (mega multi-segment schools)."""
+    if not segments:
+        return ""
+    names = ", ".join(esc(s["label"]) for s in segments)
+    extra = sum(len(s.get("competitor_changes") or []) for s in segments)
+    moves = f" ({extra} more move{'s' if extra != 1 else ''})" if extra else ""
+    return (
+        f'<tr><td style="padding:4px 28px 18px;"><div style="font-family:{SANS};font-size:13px;'
+        f'line-height:20px;color:{c["muted_color"]};background:{c["surface_color"]};border-radius:8px;padding:12px 16px;">'
+        f'<b style="color:{c["ink_color"]};">You also compete in {len(segments)} more market(s):</b> '
+        f'{names}{moves}. Your full brief covers them all.</div></td></tr>')
+
+
 def regulatory_section(items, c) -> str:
     if not items:
         return ""
@@ -167,11 +204,16 @@ def segment_card(seg, c) -> str:
     badges = (pill(f'{int(seg["your_program_count"])} of your programs', c["accent_soft"], c["accent_color"], c)
               + '&nbsp;&nbsp;'
               + pill(f'{int(seg["competitor_total"])} competitors', c["surface_color"], c["muted_color"], c))
-    changes = seg.get("competitor_changes")
-    # LEAD with what competitors did, then industry news; roster is secondary context
-    lead = (voiced_block(changes, c, f'What {seg["label"]} competitors did',
-                         c["accent_soft"], c["accent_color"])
-            if changes else no_changes_note(seg["label"], c))
+    changes = seg.get("competitor_changes") or []
+    shown = changes[:CHANGES_PER_SEGMENT]
+    # LEAD with what competitors did (capped), then industry news; roster is secondary
+    if shown:
+        lead = voiced_block(shown, c, f'What {seg["label"]} competitors did',
+                            c["accent_soft"], c["accent_color"])
+        if len(changes) > len(shown):
+            lead += more_line(len(changes) - len(shown), seg["label"], c)
+    else:
+        lead = no_changes_note(seg["label"], c)
     inner = lead + news_block(seg.get("news"), c) + compact_roster(
         seg.get("competitors"), seg["competitor_total"], c)
     return (
@@ -227,7 +269,8 @@ def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) ->
 
     own = voiced_block(payload.get("your_school_changes"), c, "Updates to your own PTIRU listing",
                        c["danger_soft"], c["danger_color"])
-    segments = "".join(segment_card(s, c) for s in payload.get("segments", []))
+    all_segments = payload.get("segments", [])
+    segments = "".join(segment_card(s, c) for s in all_segments[:MAX_SEGMENTS])
     first = (payload.get("contact_name") or "there").split()[0]
     n_moves = sum(len(s.get("competitor_changes") or []) for s in payload.get("segments", []))
     hook_line = voice.hook(first, n_moves, regulatory)
@@ -277,6 +320,8 @@ def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) ->
     <div style="font-family:{SANS};font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:{c['muted_color']};border-bottom:2px solid {c['navy']};padding-bottom:8px;">What your competitors did, by market</div>
   </td></tr>
   <tr><td style="background:#ffffff;padding:16px 28px 8px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{segments}</table></td></tr>
+  {overflow_line(all_segments[MAX_SEGMENTS:], c)}
+  {cta_block(c)}
 
   <!-- FOOTER -->
   <tr><td style="background:{c['navy']};border-radius:0 0 12px 12px;padding:22px 28px;">
