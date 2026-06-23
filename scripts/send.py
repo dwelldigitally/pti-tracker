@@ -49,7 +49,7 @@ def build_messages(data: dict, cfg: dict) -> list[dict]:
         n_moves = sum(len(s.get("competitor_changes") or []) for s in p.get("segments", []))
         subject = voice.hook(first, n_moves, regulatory)
         unsub = R.unsubscribe_url(p["email"], cfg)
-        messages.append({
+        msg = {
             "from": sender,
             "to": [p["email"]],
             "subject": subject,
@@ -58,7 +58,10 @@ def build_messages(data: dict, cfg: dict) -> list[dict]:
                 "List-Unsubscribe": f"<{unsub}>",
                 "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
             },
-        })
+        }
+        if cfg.get("reply_to"):
+            msg["reply_to"] = cfg["reply_to"]
+        messages.append(msg)
     return messages
 
 
