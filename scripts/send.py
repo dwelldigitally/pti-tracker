@@ -116,7 +116,7 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
                 filtered += 1
                 continue
             seen_schools.add(key)
-        first = R.clean_first_name(p.get("contact_name"), p.get("school_name", ""))
+        first = R.display_first_name(p)
         n_moves = sum(len(s.get("competitor_changes") or []) for s in p.get("segments", []))
         unsub = R.unsubscribe_url(p["email"], cfg)
         msg = {

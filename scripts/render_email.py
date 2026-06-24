@@ -73,6 +73,24 @@ def clean_first_name(contact_name: str | None, school_name: str = "") -> str:
     return out[0] if out else (tokens[0] if tokens else "")
 
 
+_ROLE_LOCALPARTS = {"info", "admin", "office", "registrar", "contact", "hello", "test",
+                    "newtest", "noreply", "no-reply", "sales", "support", "enquiries",
+                    "inquiries", "reception", "accounts", "account", "general", "mail"}
+
+
+def display_first_name(payload: dict) -> str:
+    """First name for the greeting. Prefer the parsed contact name; if absent, fall
+    back to the email local part when it's clearly a personal name (purely alphabetic,
+    not a role mailbox like info@/admin@). Else '' (greeting becomes 'Hi there,')."""
+    name = clean_first_name(payload.get("contact_name"), payload.get("school_name", ""))
+    if name and name.lower() != "there":
+        return name
+    local = (payload.get("email", "").split("@")[0] or "").strip()
+    if local.isalpha() and local.lower() not in _ROLE_LOCALPARTS and len(local) >= 3:
+        return local[:1].upper() + local[1:].lower()
+    return ""
+
+
 def apply_config_fonts(cfg: dict) -> None:
     """Set the module font globals from config (used by main() and send.py)."""
     global SERIF, SANS, WEB_FONT_URL
@@ -354,7 +372,7 @@ def monogram(c) -> str:
 
 def render_email(payload: dict, cfg: dict, issue_date: str, regulatory: list) -> str:
     c = cfg
-    first_name = clean_first_name(payload.get("contact_name"), payload.get("school_name", ""))
+    first_name = display_first_name(payload)
     name = esc(first_name or "there")
     school = esc(payload["school_name"])
     banner = cfg.get("banner") or {}

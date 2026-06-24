@@ -22,7 +22,7 @@ import re
 from urllib.parse import quote
 
 import voice
-from render_email import clean_first_name, unsubscribe_url
+from render_email import clean_first_name, display_first_name, unsubscribe_url
 
 # Competition is the value; news is garnish. Lead with ALL the competitor moves,
 # keep news to a small tail. (Competitor moves are scarce — ~11 for the busiest
@@ -62,15 +62,36 @@ def _reg_facts(regulatory: list) -> list[str]:
     return out
 
 
+# Google News RSS is fuzzy: even Canada-scoped queries occasionally return a US/
+# foreign article (e.g. "Building Miami's Tech Talent"). Drop items that carry a
+# clearly-foreign marker and no Canadian one — the brief must read as BC-relevant.
+# NB: omit ambiguous place names that are also Canadian (e.g. "London" -> London,
+# Ontario / London Free Press; "Windsor", "Hamilton"). Only clearly-foreign markers.
+_FOREIGN = re.compile(
+    r"\b(miami|texas|california|florida|new york|chicago|ohio|atlanta|seattle|"
+    r"u\.s\.|usa|u\.s\.a|america|american|u\.k\.|australia|australian|"
+    r"india|indian|nigeria|philippines|singapore)\b", re.I)
+_CANADA = re.compile(
+    r"\b(canada|canadian|b\.?c\.?|british columbia|vancouver|surrey|victoria|burnaby|"
+    r"richmond|kelowna|kamloops|nanaimo|ontario|alberta|quebec|toronto|calgary|"
+    r"ottawa|montreal|\.ca\b)\b", re.I)
+
+
+def _looks_foreign(item: dict) -> bool:
+    blob = f"{item.get('title','')} {item.get('source','')}"
+    return bool(_FOREIGN.search(blob)) and not _CANADA.search(blob)
+
+
 def _top_news(payload: dict) -> list[dict]:
-    """A few headlines across the recipient's segments, de-duped by URL."""
+    """A few CANADA-relevant headlines across the recipient's segments, de-duped."""
     seen, news = set(), []
     for seg in payload.get("segments", []):
         for n in seg.get("news") or []:
             url = n.get("url")
-            if url and url not in seen:
-                seen.add(url)
-                news.append(n)
+            if not url or url in seen or _looks_foreign(n):
+                continue
+            seen.add(url)
+            news.append(n)
             if len(news) >= MAX_NEWS:
                 return news
     return news
@@ -78,7 +99,7 @@ def _top_news(payload: dict) -> list[dict]:
 
 def plain_subject(payload: dict, regulatory: list) -> str:
     """A quiet, personal subject — no marketing punctuation, no 'free', no emoji."""
-    first = clean_first_name(payload.get("contact_name"), payload.get("school_name", ""))
+    first = display_first_name(payload)
     segs = [s for s in payload.get("segments", []) if (s.get("competitor_changes") or [])]
     topic = segs[0]["label"] if segs else "your BC college market"
     if first and first.lower() != "there":
@@ -89,7 +110,7 @@ def plain_subject(payload: dict, regulatory: list) -> str:
 # ---------- text/plain ----------
 
 def render_plain_text(payload: dict, cfg: dict, regulatory: list) -> str:
-    first = clean_first_name(payload.get("contact_name"), payload.get("school_name", "")) or "there"
+    first = display_first_name(payload) or "there"
     school = payload.get("school_name", "your school")
     signoff = cfg.get("personal_signoff", "Tushar")
     sender = cfg.get("personal_sender_name", "Tushar Malhotra")
@@ -172,7 +193,7 @@ def _section(label: str, facts: list[str]) -> str:
 
 
 def render_plain_html(payload: dict, cfg: dict, regulatory: list) -> str:
-    first = clean_first_name(payload.get("contact_name"), payload.get("school_name", "")) or "there"
+    first = display_first_name(payload) or "there"
     school = _esc(payload.get("school_name", "your school"))
     signoff = _esc(cfg.get("personal_signoff", "Tushar"))
     sender = _esc(cfg.get("personal_sender_name", "Tushar Malhotra"))
