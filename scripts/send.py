@@ -88,6 +88,17 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
     already_sent = already_sent or set()
     seen_schools: set = set()
     already = 0
+
+    def school_key(p: dict) -> str:
+        return p.get("institution_num") or p.get("school_name") or p["email"].split("@")[-1]
+
+    # one_per_school must dedupe ACROSS batches too: seed seen_schools with the
+    # institutions of anyone already mailed today, so a school whose first contact
+    # was sent earlier doesn't get a second contact in a later batch.
+    if one_per_school and already_sent:
+        for p in data["payloads"]:
+            if p.get("email") in already_sent:
+                seen_schools.add(school_key(p))
     if plain:
         sender = f'{cfg.get("personal_from_name", cfg["from_name"])} <{cfg.get("personal_from_email", cfg["from_email"])}>'
     else:
@@ -111,7 +122,7 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
                 filtered += 1
                 continue
         if one_per_school:
-            key = p.get("institution_num") or p.get("school_name") or p["email"].split("@")[-1]
+            key = school_key(p)
             if key in seen_schools:
                 filtered += 1
                 continue

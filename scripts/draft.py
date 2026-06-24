@@ -218,7 +218,8 @@ def run(date_from, date_to, sqlite_path, out_path) -> None:
         regulatory = regulatory_updates(db, all_changes)
         cip_seg = cip_segment_lookup(db)
         subs = db.rows(
-            "SELECT email, institution_num, contact_name FROM subscribers WHERE status <> 'unsubscribed'")
+            "SELECT email, institution_num, contact_name FROM subscribers "
+            "WHERE status NOT IN ('unsubscribed', 'bounced')")
         if not subs:
             sys.exit("No active subscribers. Add rows to the subscribers table first.")
         payloads = [build_payload(db, snap, s, changes_by_num, cip_seg) for s in subs]
