@@ -112,6 +112,7 @@ Deno.serve(async (req) => {
 
   const email = String(body.email ?? "").trim().toLowerCase();
   const college = String(body.college ?? "").trim();
+  const institutionNumInput = String(body.institution_num ?? "").trim();
   const name = String(body.name ?? "").trim().slice(0, 120);
   const consent = body.consent === true;
 
@@ -120,7 +121,7 @@ Deno.serve(async (req) => {
   if (String(body.website ?? "").trim()) return json({ ok: true });
 
   if (!isEmail(email)) return json({ error: "Please enter a valid email." }, 400);
-  if (!college) return json({ error: "Please tell us your college." }, 400);
+  if (!college && !institutionNumInput) return json({ error: "Please select your college." }, 400);
   if (!consent) return json({ error: "Consent is required to subscribe." }, 400);
 
   const supabase = createClient(
@@ -128,17 +129,15 @@ Deno.serve(async (req) => {
     Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,
   );
 
-  // Resolve institution_num from the most recent snapshot (best match by name).
-  // Unmatched -> 'PENDING' (NOT NULL satisfied; won't generate a brief until you
-  // map it, so it can never pollute the live diff/route pipeline).
+  // Prefer the exact institution_num the searchable dropdown selected; fall back to a
+  // fuzzy name match for plain-text submissions. Unmatched -> 'PENDING' (NOT NULL
+  // satisfied; won't generate a brief until mapped, so it can't pollute the pipeline).
   let institutionNum = "PENDING";
   try {
-    const { data } = await supabase
-      .from("institutions")
-      .select("institution_num,name,snapshot_date")
-      .ilike("name", `%${college}%`)
-      .order("snapshot_date", { ascending: false })
-      .limit(1);
+    const base = supabase.from("institutions").select("institution_num,name,snapshot_date");
+    const { data } = institutionNumInput
+      ? await base.eq("institution_num", institutionNumInput).limit(1)
+      : await base.ilike("name", `%${college}%`).order("snapshot_date", { ascending: false }).limit(1);
     if (data && data.length && data[0].institution_num) institutionNum = data[0].institution_num as string;
   } catch (_) { /* fall back to PENDING */ }
 
