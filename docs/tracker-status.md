@@ -34,10 +34,64 @@ scan.py (PTIRU pull, plain HTTP, per-campus) → load_supabase.py → load_segme
 ## Cadence model (decided)
 Scan weekly; **send a director their brief only when ≥3 genuine changes** that week. Active multi-segment schools ≈ weekly; niche/quiet schools rarely (self-selects out — handles the "music schools aren't a fit" concern without a manual exclude list).
 
-## REMAINING before first send
-1. **Run full news scan** (all 24 segments) — currently only some segments have news_items, so sendable briefs may have blank news. `python scripts/scan_news.py`.
-2. **Founder: host `web/unsubscribed.html` at learnlynk.ca/unsubscribed** (+ optional /unsubscribe-error). Until then unsubscribe still works (DB updates) but the confirmation page 404s.
-3. **Staged first send** to warm the new domain: ~25 today → ~75 → ~150 → full. `send.py --send` (sends only sendable). Do NOT blast all at once from a cold domain.
+## REMAINING before first send  — DONE 2026-06-24 (see update below)
+
+---
+
+## UPDATE 2026-06-24 — launched, with a Microsoft deliverability finding
+
+### Big change: plain personal format (deliverability)
+The designed HTML newsletter junks on Microsoft 365 (≈43% of domains, but ≈75% of
+sendable *recipients* — the big multi-contact schools are on Microsoft). Root cause
+is NOT format/auth (SPF+DKIM+DMARC all pass on both paths) — it's that lemwarm warmed
+the **Google** path while we send via **Resend/Amazon SES**, and Microsoft distrusts
+cold SES. New **plain personal format** (`scripts/render_plain.py`): reads like a note
+from Tushar — no banner/logo/buttons, system font, 2 links (tools + unsubscribe), real
+text/plain part, from `Tushar Malhotra <tushar@learnlynk.ca>`. Confirmed: **Gmail →
+Primary**. This is now the send format (`send.py --plain`, `send_gmail.py`).
+
+### New sending controls (scripts/send.py)
+- `--plain` plain format · `--provider` / `--exclude-provider` (google/microsoft/other,
+  via `data/domain-providers.json`) · `--one-per-school` (dedupes ACROSS batches via the
+  sent-log) · `--limit` staged · `--resend` ignore sent-log.
+- **Sent-log** `data/sent/<date>.json` — never double-send in a day; resets daily.
+- **`send_gmail.py`** — sends via the warmed Google Workspace mailbox (App Password in
+  `.env`: GMAIL_USER/GMAIL_APP_PASSWORD) for Microsoft schools. `--exclude-domain` skips
+  burned domains (wcc.ca).
+
+### Tracking (live)
+- Supabase `email_events` table + **`resend-webhook`** Edge Function (secret set, Svix
+  verified) log delivered/bounced/complained for Resend sends.
+- `scripts/email_stats.py` summarizes. `scripts/sync_bounces.py` marks hard bounces
+  `status='bounced'` (draft.py now excludes 'unsubscribed' AND 'bounced').
+- NOTE: Gmail-path bounces come back to `tushar@learnlynk.ca` inbox, NOT the webhook.
+
+### QA gate (`scripts/qa_briefs.py`) — run before every send
+Blocks self-as-competitor, phantom segments, absurd tuition, junk names, render
+artifacts. Last run: 188 briefs, 0 errors. Also: `display_first_name()` recovers a name
+from the email local part (vandana@→Vandana, skips info@/admin@); Canada news filter
+drops foreign headlines (Miami/India/US) keeping ambiguous-Canadian (London Ont.).
+Content rebalanced: ALL competitor moves shown, news cut to 2 (was flooding 58 vs 11).
+
+### Sends so far (2026-06-24)
+- **34 non-Microsoft schools** sent (one contact each, plain via Resend) — confirmed
+  inboxing on Google. Webhook: 15+ delivered, 1 hard bounce (jomir.u@etoncollege.ca,
+  marked bounced), 1 soft (jason.botelho@canadianctb.ca).
+- **5 fresh Microsoft schools** sent via Google Workspace as a live deliverability test
+  (Brighton, College for Arts & Tech, CDI, Cambria, CCAB). wcc.ca excluded (burned by
+  ~6 test sends — Microsoft junks it tenant-wide now; not a valid test domain).
+- ~5 schools got 2 emails today before the cross-batch one-per-school fix (Arbutus,
+  Blanche Macdonald, Excel, Eton, Ashton) — harmless, fixed now.
+
+### REMAINING
+1. **Read the Microsoft test signal** (next ~24h): replies/unsubscribes = inboxed;
+   bounce-backs in tushar@learnlynk.ca = dead. Can't see junk folders directly.
+2. If the 5 land well → send the **remaining ~19 Microsoft schools** via
+   `send_gmail.py --send --provider microsoft --one-per-school --exclude-domain wcc.ca`.
+   If they junk → rethink Microsoft (warm SES, or build engagement first).
+3. Optional: Google Postmaster Tools (postmaster.google.com, sign in as
+   tushar@learnlynk.ca, add learnlynk.ca) for Gmail reputation/spam-rate.
+4. Weekly cadence still the model: scan → diff → draft → QA → send only ≥3-change briefs.
 
 ## Phase 2 (post-launch)
 - Evergreen modules: tuition benchmark ("where you rank") + renewal watch — so quiet-but-good-fit schools still get value. (Pure queries; data exists: tuition + cert_expiry.)
