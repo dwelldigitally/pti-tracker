@@ -24,10 +24,12 @@ from urllib.parse import quote
 import voice
 from render_email import clean_first_name, unsubscribe_url
 
-# Keep it short and personal — a real note doesn't dump 50 bullets.
-MAX_SEGMENTS = 5          # segments listed before we collapse the rest to one line
-CHANGES_PER_SEGMENT = 4   # moves listed per segment
-MAX_NEWS = 3              # total industry headlines (links are kept few on purpose)
+# Competition is the value; news is garnish. Lead with ALL the competitor moves,
+# keep news to a small tail. (Competitor moves are scarce — ~11 for the busiest
+# school in a week — so showing them all stays short and personal.)
+MAX_SEGMENTS = 12         # effectively show every segment that has moves
+CHANGES_PER_SEGMENT = 6   # moves listed per segment
+MAX_NEWS = 2              # total industry headlines — a small tail, not the body
 
 
 def _esc(s) -> str:

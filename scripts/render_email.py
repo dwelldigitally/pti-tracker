@@ -280,7 +280,7 @@ def news_block(news, c) -> str:
     if not news:
         return ""
     items = ""
-    for n in news[:4]:
+    for n in news[:2]:  # news is garnish — competition is the value; keep it small
         items += (
             f'<tr><td style="padding:8px 0;border-bottom:1px solid {c["border_color"]};">'
             f'<a href="{esc(n["url"])}" style="font-family:{SANS};color:{c["ink_color"]};font-size:14px;'
