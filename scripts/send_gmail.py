@@ -100,6 +100,8 @@ def main() -> None:
                    help="provider group to send (default: microsoft)")
     p.add_argument("--limit", type=int, default=None, help="send only the first N (staged)")
     p.add_argument("--one-per-school", action="store_true", help="one contact per institution")
+    p.add_argument("--exclude-domain", default=None,
+                   help="comma list of recipient domains to skip (e.g. burned test domains)")
     p.add_argument("--resend", action="store_true", help="ignore today's sent-log")
     args = p.parse_args()
 
@@ -110,6 +112,9 @@ def main() -> None:
     # Always plain format over Gmail (personal mailbox => personal email).
     messages = S.build_messages(data, cfg, plain=True, include=include,
                                 one_per_school=args.one_per_school, already_sent=already)
+    if args.exclude_domain:
+        skip = {x.strip().lower() for x in args.exclude_domain.split(",")}
+        messages = [m for m in messages if m["to"][0].split("@")[-1].lower() not in skip]
     if not messages:
         sys.exit("No recipients (all filtered / already sent / too thin). Use --resend to override.")
 
