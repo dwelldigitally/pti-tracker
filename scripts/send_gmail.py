@@ -100,6 +100,8 @@ def main() -> None:
                    help="provider group to send (default: microsoft)")
     p.add_argument("--limit", type=int, default=None, help="send only the first N (staged)")
     p.add_argument("--one-per-school", action="store_true", help="one contact per institution")
+    p.add_argument("--per-school", type=int, default=None,
+                   help="cap contacts per institution (counts today's earlier sends)")
     p.add_argument("--exclude-domain", default=None,
                    help="comma list of recipient domains to skip (e.g. burned test domains)")
     p.add_argument("--resend", action="store_true", help="ignore today's sent-log")
@@ -111,7 +113,8 @@ def main() -> None:
     already = set() if args.resend else S.load_sent_today()
     # Always plain format over Gmail (personal mailbox => personal email).
     messages = S.build_messages(data, cfg, plain=True, include=include,
-                                one_per_school=args.one_per_school, already_sent=already)
+                                one_per_school=args.one_per_school, per_school=args.per_school,
+                                already_sent=already)
     if args.exclude_domain:
         skip = {x.strip().lower() for x in args.exclude_domain.split(",")}
         messages = [m for m in messages if m["to"][0].split("@")[-1].lower() not in skip]

@@ -74,11 +74,13 @@ def provider_of(email: str, providers: dict) -> str:
 
 def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = False,
                    include: set | None = None, exclude: set | None = None,
-                   one_per_school: bool = False, already_sent: set | None = None) -> list[dict]:
+                   one_per_school: bool = False, per_school: int | None = None,
+                   already_sent: set | None = None) -> list[dict]:
     """One Resend message per recipient: unique subject + body + unsubscribe header.
     plain=True sends the personal text-first format (best inboxing); otherwise the
     designed HTML newsletter. include/exclude filter by mail provider.
-    one_per_school keeps only the first contact at each institution.
+    per_school caps contacts per institution (one_per_school == per_school=1),
+    counting recipients already mailed today so the cap holds ACROSS batches.
     already_sent skips recipients mailed earlier today. Skips briefs too thin to
     send (unless send_all)."""
     R.apply_config_fonts(cfg)
@@ -86,19 +88,20 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
     issue_date = date.today().strftime("%B %d, %Y")
     providers = load_providers() if (include or exclude) else {}
     already_sent = already_sent or set()
-    seen_schools: set = set()
+    cap = 1 if one_per_school else per_school  # one_per_school is just per_school=1
+    from collections import Counter
+    school_counts: Counter = Counter()
     already = 0
 
     def school_key(p: dict) -> str:
         return p.get("institution_num") or p.get("school_name") or p["email"].split("@")[-1]
 
-    # one_per_school must dedupe ACROSS batches too: seed seen_schools with the
-    # institutions of anyone already mailed today, so a school whose first contact
-    # was sent earlier doesn't get a second contact in a later batch.
-    if one_per_school and already_sent:
+    # Seed per-school counts with anyone already mailed today, so the cap holds across
+    # batches (a school's earlier sends count against its limit).
+    if cap and already_sent:
         for p in data["payloads"]:
             if p.get("email") in already_sent:
-                seen_schools.add(school_key(p))
+                school_counts[school_key(p)] += 1
     if plain:
         sender = f'{cfg.get("personal_from_name", cfg["from_name"])} <{cfg.get("personal_from_email", cfg["from_email"])}>'
     else:
@@ -121,12 +124,12 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
             if exclude and prov in exclude:
                 filtered += 1
                 continue
-        if one_per_school:
+        if cap:
             key = school_key(p)
-            if key in seen_schools:
+            if school_counts[key] >= cap:
                 filtered += 1
                 continue
-            seen_schools.add(key)
+            school_counts[key] += 1
         first = R.display_first_name(p)
         n_moves = sum(len(s.get("competitor_changes") or []) for s in p.get("segments", []))
         unsub = R.unsubscribe_url(p["email"], cfg)
@@ -235,6 +238,8 @@ def main() -> None:
                    help="skip these mail providers (comma list, e.g. microsoft)")
     p.add_argument("--one-per-school", action="store_true",
                    help="send to only the first contact at each institution")
+    p.add_argument("--per-school", type=int, default=None,
+                   help="cap contacts per institution (counts today's earlier sends)")
     p.add_argument("--resend", action="store_true",
                    help="ignore today's sent-log (allow re-sending to already-mailed recipients)")
     p.add_argument("--open", action="store_true", help="open the review index (dry run)")
@@ -247,7 +252,7 @@ def main() -> None:
     already = set() if args.resend else load_sent_today()
     messages = build_messages(data, cfg, send_all=args.send_all, plain=args.plain,
                               include=include, exclude=exclude, one_per_school=args.one_per_school,
-                              already_sent=already)
+                              per_school=args.per_school, already_sent=already)
     if not messages:
         sys.exit("No recipients (all filtered / already sent / too thin). "
                  "Use --resend to override the sent-log.")
