@@ -18,6 +18,12 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
 const FROM = "BC College Intelligence <news@learnlynk.ca>";
 const REPLY_TO = "tushar@learnlynk.ca";
+const NOTIFY_TO = "tushar@learnlynk.ca"; // founder gets a heads-up on each new signup
+
+// Escape user input before putting it in any HTML email (defensive; the values
+// reach an inbox we read).
+const esc = (s: string) =>
+  s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]!));
 
 const cors = {
   "Access-Control-Allow-Origin": "*",
@@ -37,7 +43,7 @@ const isEmail = (s: string) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(s);
 async function sendWelcome(email: string, name: string) {
   const key = Deno.env.get("RESEND_API_KEY");
   if (!key) return; // welcome email is best-effort; never block the signup
-  const hi = name ? `Hi ${name},` : "Hi there,";
+  const hi = name ? `Hi ${esc(name)},` : "Hi there,";
   const html = `<!doctype html><html><body style="margin:0;background:#E8ECF1;font-family:'Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;">
   <div style="max-width:480px;margin:0 auto;padding:40px 16px;">
     <div style="background:#fff;border:1px solid #E2E8F0;border-radius:14px;overflow:hidden;">
@@ -63,6 +69,34 @@ async function sendWelcome(email: string, name: string) {
         to: [email],
         reply_to: REPLY_TO,
         subject: "You're subscribed — BC Private College Intelligence",
+        html,
+      }),
+    });
+  } catch (_) { /* best-effort */ }
+}
+
+async function notifyOwner(email: string, name: string, college: string, matched: boolean) {
+  const key = Deno.env.get("RESEND_API_KEY");
+  if (!key) return; // best-effort; never block the signup
+  const html = `<div style="font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;color:#0F172A;">
+    <p><b>New BC Intelligence subscriber</b></p>
+    <ul>
+      <li><b>Email:</b> ${esc(email)}</li>
+      <li><b>Name:</b> ${esc(name) || "(none given)"}</li>
+      <li><b>College:</b> ${esc(college) || "(none given)"}</li>
+      <li><b>Matched to registry:</b> ${matched ? "yes" : "no — needs mapping before they get a brief"}</li>
+    </ul>
+    <p style="color:#64748B;">Reply to this email to reach them directly.</p>
+  </div>`;
+  try {
+    await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        from: FROM,
+        to: [NOTIFY_TO],
+        reply_to: email, // hit reply to respond straight to the new subscriber
+        subject: `New brief subscriber: ${college || email}`,
         html,
       }),
     });
@@ -129,8 +163,13 @@ Deno.serve(async (req) => {
   const { error } = await supabase.from("subscribers").upsert(row, { onConflict: "email" });
   if (error) return json({ error: "Could not save your signup. Please try again." }, 500);
 
-  // Welcome only on a genuinely new or converting signup — never on repeat POSTs of
-  // an already-subscribed address. Caps any abuse to one welcome email per address.
-  if (!existing || existing.status !== "subscribed") await sendWelcome(email, name);
+  // Welcome + owner notification only on a genuinely new or converting signup —
+  // never on repeat POSTs of an already-subscribed address. Caps any abuse to one
+  // welcome/notification per address.
+  if (!existing || existing.status !== "subscribed") {
+    const matched = institutionNum !== "PENDING";
+    await sendWelcome(email, name);
+    await notifyOwner(email, name, college, matched);
+  }
   return json({ ok: true, matched: institutionNum !== "PENDING" });
 });
