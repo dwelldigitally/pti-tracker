@@ -28,6 +28,7 @@ from pathlib import Path
 
 import pti_data as D
 import render_email as R
+import render_plain as P
 import voice
 
 RESEND_BATCH = "https://api.resend.com/emails/batch"
@@ -37,13 +38,17 @@ PAYLOADS = ROOT / "data" / "newsletter-payloads.json"
 CONFIG = ROOT / "data" / "newsletter-config.json"
 
 
-def build_messages(data: dict, cfg: dict, send_all: bool = False) -> list[dict]:
-    """One Resend message per recipient: unique subject + HTML + unsubscribe header.
-    Skips briefs flagged as too thin to send (unless send_all)."""
+def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = False) -> list[dict]:
+    """One Resend message per recipient: unique subject + body + unsubscribe header.
+    plain=True sends the personal text-first format (best inboxing); otherwise the
+    designed HTML newsletter. Skips briefs too thin to send (unless send_all)."""
     R.apply_config_fonts(cfg)
     regulatory = data.get("regulatory", [])
     issue_date = date.today().strftime("%B %d, %Y")
-    sender = f'{cfg["from_name"]} <{cfg["from_email"]}>'
+    if plain:
+        sender = f'{cfg.get("personal_from_name", cfg["from_name"])} <{cfg.get("personal_from_email", cfg["from_email"])}>'
+    else:
+        sender = f'{cfg["from_name"]} <{cfg["from_email"]}>'
     messages = []
     skipped = 0
     for p in data["payloads"]:
@@ -52,18 +57,22 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False) -> list[dict]:
             continue
         first = R.clean_first_name(p.get("contact_name"), p.get("school_name", ""))
         n_moves = sum(len(s.get("competitor_changes") or []) for s in p.get("segments", []))
-        subject = voice.hook(first, n_moves, regulatory)
         unsub = R.unsubscribe_url(p["email"], cfg)
         msg = {
             "from": sender,
             "to": [p["email"]],
-            "subject": subject,
-            "html": R.render_email(p, cfg, issue_date, regulatory),
             "headers": {
                 "List-Unsubscribe": f"<{unsub}>",
                 "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
             },
         }
+        if plain:
+            msg["subject"] = P.plain_subject(p, regulatory)
+            msg["html"] = P.render_plain_html(p, cfg, regulatory)
+            msg["text"] = P.render_plain_text(p, cfg, regulatory)
+        else:
+            msg["subject"] = voice.hook(first, n_moves, regulatory)
+            msg["html"] = R.render_email(p, cfg, issue_date, regulatory)
         if cfg.get("reply_to"):
             msg["reply_to"] = cfg["reply_to"]
         messages.append(msg)
@@ -80,6 +89,8 @@ def dry_run(messages: list[dict], open_browser: bool) -> None:
         email = m["to"][0]
         path = out_dir / f"{email.replace('@', '_at_')}.html"
         path.write_text(m["html"], encoding="utf-8")
+        if m.get("text"):  # plain mode also keeps the text/plain body for review
+            (out_dir / f"{email.replace('@', '_at_')}.txt").write_text(m["text"], encoding="utf-8")
         links += f'<li><a href="{path.name}">{email}</a> — <b>{esc_subject(m["subject"])}</b></li>'
     index = out_dir / "index.html"
     index.write_text(
@@ -135,23 +146,34 @@ def main() -> None:
     p.add_argument("--payloads", type=Path, default=PAYLOADS)
     p.add_argument("--config", type=Path, default=CONFIG)
     p.add_argument("--test", metavar="EMAIL", default=None, help="send one sample brief to this address")
+    p.add_argument("--as", dest="as_email", metavar="EMAIL", default=None,
+                   help="with --test: use THIS recipient's brief content for the sample")
     p.add_argument("--send", action="store_true", help="send to all SENDABLE subscribers")
     p.add_argument("--send-all", action="store_true", help="ignore the change threshold; send even thin briefs")
+    p.add_argument("--limit", type=int, default=None, help="send only the first N (staged rollout)")
+    p.add_argument("--plain", action="store_true",
+                   help="personal text-first format (best inboxing) instead of the designed HTML")
     p.add_argument("--open", action="store_true", help="open the review index (dry run)")
     args = p.parse_args()
 
     data = json.loads(args.payloads.read_text(encoding="utf-8"))
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
-    messages = build_messages(data, cfg, send_all=args.send_all)
+    messages = build_messages(data, cfg, send_all=args.send_all, plain=args.plain)
     if not messages:
         sys.exit("No recipients. Add subscribers and run draft.py first.")
 
     if args.test:
-        msg = {**messages[0], "to": [args.test]}
+        base = next((m for m in messages if m["to"][0] == args.as_email), messages[0]) \
+            if args.as_email else messages[0]
+        msg = {**base, "to": [args.test]}
         live_send([msg], require_key())
-        print(f"Test brief sent to {args.test}.")
+        print(f"Test brief sent to {args.test} (content: {base['to'][0]}, "
+              f"{'plain' if args.plain else 'designed'}).")
     elif args.send:
-        live_send(messages, require_key())
+        batch = messages[:args.limit] if args.limit else messages
+        print(f"Sending {len(batch)} of {len(messages)} sendable "
+              f"({'plain' if args.plain else 'designed'} format).")
+        live_send(batch, require_key())
     else:
         dry_run(messages, args.open)
 

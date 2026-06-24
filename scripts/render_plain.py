@@ -1,0 +1,226 @@
+#!/usr/bin/env python3
+"""
+render_plain.py — render each brief as a PLAIN, personal-looking email.
+
+Why this exists: the designed HTML newsletter (render_email.py) looks like bulk
+marketing to Microsoft 365 and Gmail, so it lands in Junk / the Promotions tab.
+~43% of our list is Microsoft 365 (the strictest filter). A plain, personal note
+from a real person — no banner, no logo image, no buttons, few links, and a real
+text/plain part — inboxes far better on both Microsoft and Google.
+
+Same verified data as the designed version (draft.py payloads); only the *form*
+changes. Accuracy discipline still applies: facts come straight from the change,
+voice stays factual (we drop the punchy leads/nudges here — a personal note doesn't
+shout). Two outputs per recipient:
+  render_plain_text() -> the text/plain body (primary; what most filters score on)
+  render_plain_html() -> a minimal, image-free HTML body (clickable links)
+"""
+from __future__ import annotations
+
+import html
+import re
+from urllib.parse import quote
+
+import voice
+from render_email import clean_first_name, unsubscribe_url
+
+# Keep it short and personal — a real note doesn't dump 50 bullets.
+MAX_SEGMENTS = 5          # segments listed before we collapse the rest to one line
+CHANGES_PER_SEGMENT = 4   # moves listed per segment
+MAX_NEWS = 3              # total industry headlines (links are kept few on purpose)
+
+
+def _esc(s) -> str:
+    return html.escape(str(s)) if s is not None else ""
+
+
+def _facts_for_segment(seg: dict) -> list[str]:
+    """Plain factual sentences for a segment's competitor moves (no hooks/nudges)."""
+    out = []
+    for i, ch in enumerate(seg.get("competitor_changes") or []):
+        _lead, fact, _nudge = voice.change_copy(ch, "", i)
+        fact = fact.strip()
+        if fact:
+            out.append(fact)
+        if len(out) >= CHANGES_PER_SEGMENT:
+            break
+    return out
+
+
+def _own_facts(payload: dict) -> list[str]:
+    return [it["summary"].strip() for it in (payload.get("your_school_changes") or []) if it.get("summary")]
+
+
+def _reg_facts(regulatory: list) -> list[str]:
+    out = []
+    for it in regulatory or []:
+        _lead, fact, _nudge = voice.regulatory_copy(it)
+        if fact.strip():
+            out.append(fact.strip())
+    return out
+
+
+def _top_news(payload: dict) -> list[dict]:
+    """A few headlines across the recipient's segments, de-duped by URL."""
+    seen, news = set(), []
+    for seg in payload.get("segments", []):
+        for n in seg.get("news") or []:
+            url = n.get("url")
+            if url and url not in seen:
+                seen.add(url)
+                news.append(n)
+            if len(news) >= MAX_NEWS:
+                return news
+    return news
+
+
+def plain_subject(payload: dict, regulatory: list) -> str:
+    """A quiet, personal subject — no marketing punctuation, no 'free', no emoji."""
+    first = clean_first_name(payload.get("contact_name"), payload.get("school_name", ""))
+    segs = [s for s in payload.get("segments", []) if (s.get("competitor_changes") or [])]
+    topic = segs[0]["label"] if segs else "your BC college market"
+    if first and first.lower() != "there":
+        return f"{first} — a few moves in {topic} this week"
+    return f"A few moves in {topic} this week"
+
+
+# ---------- text/plain ----------
+
+def render_plain_text(payload: dict, cfg: dict, regulatory: list) -> str:
+    first = clean_first_name(payload.get("contact_name"), payload.get("school_name", "")) or "there"
+    school = payload.get("school_name", "your school")
+    signoff = cfg.get("personal_signoff", "Tushar")
+    sender = cfg.get("personal_sender_name", "Tushar Malhotra")
+    company = cfg.get("sender_name", "LearnLynk")
+    addr = cfg.get("mailing_address", "")
+    unsub = unsubscribe_url(payload["email"], cfg)
+    tools = cfg.get("tools_url", "")
+
+    lines = [f"Hi {first},", ""]
+    lines.append(f"A few things moved in {school}'s market over the past week — "
+                 "sharing in case it's useful.")
+    lines.append("")
+
+    own = _own_facts(payload)
+    if own:
+        lines.append("On your own PTIRU listing:")
+        lines += [f"  - {f}" for f in own]
+        lines.append("")
+
+    seg_with_moves = [s for s in payload.get("segments", []) if _facts_for_segment(s)]
+    for seg in seg_with_moves[:MAX_SEGMENTS]:
+        lines.append(f"{seg['label']}:")
+        lines += [f"  - {f}" for f in _facts_for_segment(seg)]
+        lines.append("")
+    extra = seg_with_moves[MAX_SEGMENTS:]
+    if extra:
+        lines.append("(Plus moves in " + ", ".join(s["label"] for s in extra) + ".)")
+        lines.append("")
+
+    reg = _reg_facts(regulatory)
+    if reg:
+        lines.append("Across the BC sector this week:")
+        lines += [f"  - {f}" for f in reg[:3]]
+        lines.append("")
+
+    news = _top_news(payload)
+    if news:
+        # Title + source only — the raw Google-News redirect URLs are ugly in plain
+        # text and the kind of long redirect links spam filters dislike. Links live
+        # in the HTML part, behind the headline.
+        lines.append("A couple of industry headlines worth a glance:")
+        for n in news:
+            src = f" ({n['source']})" if n.get("source") else ""
+            lines.append(f"  - {n['title']}{src}")
+        lines.append("")
+
+    lines.append("I put this together each week for BC private colleges from the PTIRU "
+                 "registry and segment news. If it's helpful I'll keep it coming.")
+    if tools.startswith("http"):
+        lines.append(f"We also build free tools for BC colleges (tuition benchmarks, "
+                     f"compliance checklists): {tools}")
+    lines.append("")
+    lines.append(f"— {signoff}")
+    lines.append("")
+    lines.append(f"{sender}, {company}")
+    if addr:
+        lines.append(addr)
+    lines.append(f"Unsubscribe: {unsub}")
+    return "\n".join(lines)
+
+
+# ---------- minimal HTML (image-free, few links) ----------
+
+def _p(text: str, c: dict) -> str:
+    return (f'<p style="margin:0 0 14px;font-family:{_FONT};font-size:15px;'
+            f'line-height:22px;color:#1a1a1a;">{text}</p>')
+
+
+_FONT = "-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
+
+
+def _section(label: str, facts: list[str]) -> str:
+    if not facts:
+        return ""
+    items = "".join(f'<li style="margin:0 0 6px;">{_esc(f)}</li>' for f in facts)
+    return (f'<p style="margin:0 0 6px;font-family:{_FONT};font-size:15px;line-height:22px;'
+            f'color:#1a1a1a;"><strong>{_esc(label)}</strong></p>'
+            f'<ul style="margin:0 0 14px;padding-left:20px;font-family:{_FONT};font-size:15px;'
+            f'line-height:22px;color:#1a1a1a;">{items}</ul>')
+
+
+def render_plain_html(payload: dict, cfg: dict, regulatory: list) -> str:
+    first = clean_first_name(payload.get("contact_name"), payload.get("school_name", "")) or "there"
+    school = _esc(payload.get("school_name", "your school"))
+    signoff = _esc(cfg.get("personal_signoff", "Tushar"))
+    sender = _esc(cfg.get("personal_sender_name", "Tushar Malhotra"))
+    company = _esc(cfg.get("sender_name", "LearnLynk"))
+    addr = _esc(cfg.get("mailing_address", ""))
+    unsub = unsubscribe_url(payload["email"], cfg)
+    tools = cfg.get("tools_url", "")
+
+    body = [_p(f"Hi {_esc(first)},", cfg)]
+    body.append(_p(f"A few things moved in {school}'s market over the past week — "
+                   "sharing in case it's useful.", cfg))
+
+    body.append(_section("On your own PTIRU listing", _own_facts(payload)))
+
+    seg_with_moves = [s for s in payload.get("segments", []) if _facts_for_segment(s)]
+    for seg in seg_with_moves[:MAX_SEGMENTS]:
+        body.append(_section(seg["label"], _facts_for_segment(seg)))
+    extra = seg_with_moves[MAX_SEGMENTS:]
+    if extra:
+        body.append(_p("<span style=\"color:#555;\">Plus moves in "
+                       + _esc(", ".join(s["label"] for s in extra)) + ".</span>", cfg))
+
+    body.append(_section("Across the BC sector this week", _reg_facts(regulatory)[:3]))
+
+    news = _top_news(payload)
+    if news:
+        items = ""
+        for n in news:
+            src = f' <span style="color:#777;">({_esc(n["source"])})</span>' if n.get("source") else ""
+            items += (f'<li style="margin:0 0 6px;"><a href="{_esc(n["url"])}" '
+                      f'style="color:#0b66c2;">{_esc(n["title"])}</a>{src}</li>')
+        body.append(f'<p style="margin:0 0 6px;font-family:{_FONT};font-size:15px;color:#1a1a1a;">'
+                    f'<strong>Industry headlines worth a glance</strong></p>'
+                    f'<ul style="margin:0 0 14px;padding-left:20px;font-family:{_FONT};'
+                    f'font-size:15px;line-height:22px;color:#1a1a1a;">{items}</ul>')
+
+    closing = ("I put this together each week for BC private colleges from the PTIRU "
+               "registry and segment news. If it's helpful I'll keep it coming.")
+    if tools.startswith("http"):
+        closing += (f' We also build <a href="{_esc(tools)}" style="color:#0b66c2;">free tools '
+                    "for BC colleges</a> (tuition benchmarks, compliance checklists).")
+    body.append(_p(closing, cfg))
+    body.append(_p(f"— {signoff}", cfg))
+
+    footer = (f'<p style="margin:18px 0 0;font-family:{_FONT};font-size:12px;line-height:18px;'
+              f'color:#888;">{sender}, {company}<br>{addr}<br>'
+              f'<a href="{_esc(unsub)}" style="color:#888;">Unsubscribe</a></p>')
+
+    return (f'<!DOCTYPE html><html><head><meta charset="utf-8">'
+            f'<meta name="viewport" content="width=device-width,initial-scale=1"></head>'
+            f'<body style="margin:0;padding:0;background:#ffffff;">'
+            f'<div style="max-width:600px;margin:0 auto;padding:20px 16px;background:#ffffff;">'
+            f'{"".join(body)}{footer}</div></body></html>')
