@@ -36,25 +36,51 @@ BATCH_SIZE = 100
 ROOT = Path(__file__).resolve().parent.parent
 PAYLOADS = ROOT / "data" / "newsletter-payloads.json"
 CONFIG = ROOT / "data" / "newsletter-config.json"
+PROVIDERS = ROOT / "data" / "domain-providers.json"
 
 
-def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = False) -> list[dict]:
+def load_providers() -> dict:
+    """domain -> mail provider ('google'/'microsoft'/'other'/'unknown'). Built by
+    classify (PowerShell Resolve-DnsName). Used to route the send by provider."""
+    try:
+        return json.loads(PROVIDERS.read_text(encoding="utf-8-sig"))
+    except FileNotFoundError:
+        return {}
+
+
+def provider_of(email: str, providers: dict) -> str:
+    return providers.get(email.split("@")[-1].lower(), "unknown")
+
+
+def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = False,
+                   include: set | None = None, exclude: set | None = None) -> list[dict]:
     """One Resend message per recipient: unique subject + body + unsubscribe header.
     plain=True sends the personal text-first format (best inboxing); otherwise the
-    designed HTML newsletter. Skips briefs too thin to send (unless send_all)."""
+    designed HTML newsletter. include/exclude filter by mail provider. Skips briefs
+    too thin to send (unless send_all)."""
     R.apply_config_fonts(cfg)
     regulatory = data.get("regulatory", [])
     issue_date = date.today().strftime("%B %d, %Y")
+    providers = load_providers() if (include or exclude) else {}
     if plain:
         sender = f'{cfg.get("personal_from_name", cfg["from_name"])} <{cfg.get("personal_from_email", cfg["from_email"])}>'
     else:
         sender = f'{cfg["from_name"]} <{cfg["from_email"]}>'
     messages = []
     skipped = 0
+    filtered = 0
     for p in data["payloads"]:
         if not send_all and p.get("sendable") is False:
             skipped += 1
             continue
+        if include or exclude:
+            prov = provider_of(p["email"], providers)
+            if include and prov not in include:
+                filtered += 1
+                continue
+            if exclude and prov in exclude:
+                filtered += 1
+                continue
         first = R.clean_first_name(p.get("contact_name"), p.get("school_name", ""))
         n_moves = sum(len(s.get("competitor_changes") or []) for s in p.get("segments", []))
         unsub = R.unsubscribe_url(p["email"], cfg)
@@ -78,6 +104,8 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
         messages.append(msg)
     if skipped:
         print(f"  skipped {skipped} brief(s) below the change threshold (too thin to send)")
+    if filtered:
+        print(f"  filtered {filtered} brief(s) by mail provider")
     return messages
 
 
@@ -153,12 +181,19 @@ def main() -> None:
     p.add_argument("--limit", type=int, default=None, help="send only the first N (staged rollout)")
     p.add_argument("--plain", action="store_true",
                    help="personal text-first format (best inboxing) instead of the designed HTML")
+    p.add_argument("--provider", default=None,
+                   help="send ONLY these mail providers (comma list: google,microsoft,other)")
+    p.add_argument("--exclude-provider", default=None,
+                   help="skip these mail providers (comma list, e.g. microsoft)")
     p.add_argument("--open", action="store_true", help="open the review index (dry run)")
     args = p.parse_args()
 
+    include = {x.strip() for x in args.provider.split(",")} if args.provider else None
+    exclude = {x.strip() for x in args.exclude_provider.split(",")} if args.exclude_provider else None
     data = json.loads(args.payloads.read_text(encoding="utf-8"))
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
-    messages = build_messages(data, cfg, send_all=args.send_all, plain=args.plain)
+    messages = build_messages(data, cfg, send_all=args.send_all, plain=args.plain,
+                              include=include, exclude=exclude)
     if not messages:
         sys.exit("No recipients. Add subscribers and run draft.py first.")
 
