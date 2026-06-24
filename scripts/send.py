@@ -37,6 +37,26 @@ ROOT = Path(__file__).resolve().parent.parent
 PAYLOADS = ROOT / "data" / "newsletter-payloads.json"
 CONFIG = ROOT / "data" / "newsletter-config.json"
 PROVIDERS = ROOT / "data" / "domain-providers.json"
+SENT_DIR = ROOT / "data" / "sent"
+
+
+def sent_log_path() -> Path:
+    return SENT_DIR / f"{date.today().isoformat()}.json"
+
+
+def load_sent_today() -> set:
+    """Emails already sent today — so staged batches never double-send. Resets daily
+    (we DO want to send again next week)."""
+    try:
+        return set(json.loads(sent_log_path().read_text(encoding="utf-8")))
+    except FileNotFoundError:
+        return set()
+
+
+def record_sent(emails: list[str]) -> None:
+    SENT_DIR.mkdir(parents=True, exist_ok=True)
+    merged = sorted(load_sent_today() | set(emails))
+    sent_log_path().write_text(json.dumps(merged, indent=2), encoding="utf-8")
 
 
 def load_providers() -> dict:
@@ -53,15 +73,21 @@ def provider_of(email: str, providers: dict) -> str:
 
 
 def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = False,
-                   include: set | None = None, exclude: set | None = None) -> list[dict]:
+                   include: set | None = None, exclude: set | None = None,
+                   one_per_school: bool = False, already_sent: set | None = None) -> list[dict]:
     """One Resend message per recipient: unique subject + body + unsubscribe header.
     plain=True sends the personal text-first format (best inboxing); otherwise the
-    designed HTML newsletter. include/exclude filter by mail provider. Skips briefs
-    too thin to send (unless send_all)."""
+    designed HTML newsletter. include/exclude filter by mail provider.
+    one_per_school keeps only the first contact at each institution.
+    already_sent skips recipients mailed earlier today. Skips briefs too thin to
+    send (unless send_all)."""
     R.apply_config_fonts(cfg)
     regulatory = data.get("regulatory", [])
     issue_date = date.today().strftime("%B %d, %Y")
     providers = load_providers() if (include or exclude) else {}
+    already_sent = already_sent or set()
+    seen_schools: set = set()
+    already = 0
     if plain:
         sender = f'{cfg.get("personal_from_name", cfg["from_name"])} <{cfg.get("personal_from_email", cfg["from_email"])}>'
     else:
@@ -73,6 +99,9 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
         if not send_all and p.get("sendable") is False:
             skipped += 1
             continue
+        if p["email"] in already_sent:
+            already += 1
+            continue
         if include or exclude:
             prov = provider_of(p["email"], providers)
             if include and prov not in include:
@@ -81,6 +110,12 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
             if exclude and prov in exclude:
                 filtered += 1
                 continue
+        if one_per_school:
+            key = p.get("institution_num") or p.get("school_name") or p["email"].split("@")[-1]
+            if key in seen_schools:
+                filtered += 1
+                continue
+            seen_schools.add(key)
         first = R.clean_first_name(p.get("contact_name"), p.get("school_name", ""))
         n_moves = sum(len(s.get("competitor_changes") or []) for s in p.get("segments", []))
         unsub = R.unsubscribe_url(p["email"], cfg)
@@ -104,6 +139,8 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
         messages.append(msg)
     if skipped:
         print(f"  skipped {skipped} brief(s) below the change threshold (too thin to send)")
+    if already:
+        print(f"  skipped {already} brief(s) already sent today")
     if filtered:
         print(f"  filtered {filtered} brief(s) by mail provider")
     return messages
@@ -185,6 +222,10 @@ def main() -> None:
                    help="send ONLY these mail providers (comma list: google,microsoft,other)")
     p.add_argument("--exclude-provider", default=None,
                    help="skip these mail providers (comma list, e.g. microsoft)")
+    p.add_argument("--one-per-school", action="store_true",
+                   help="send to only the first contact at each institution")
+    p.add_argument("--resend", action="store_true",
+                   help="ignore today's sent-log (allow re-sending to already-mailed recipients)")
     p.add_argument("--open", action="store_true", help="open the review index (dry run)")
     args = p.parse_args()
 
@@ -192,16 +233,19 @@ def main() -> None:
     exclude = {x.strip() for x in args.exclude_provider.split(",")} if args.exclude_provider else None
     data = json.loads(args.payloads.read_text(encoding="utf-8"))
     cfg = json.loads(args.config.read_text(encoding="utf-8"))
+    already = set() if args.resend else load_sent_today()
     messages = build_messages(data, cfg, send_all=args.send_all, plain=args.plain,
-                              include=include, exclude=exclude)
+                              include=include, exclude=exclude, one_per_school=args.one_per_school,
+                              already_sent=already)
     if not messages:
-        sys.exit("No recipients. Add subscribers and run draft.py first.")
+        sys.exit("No recipients (all filtered / already sent / too thin). "
+                 "Use --resend to override the sent-log.")
 
     if args.test:
         base = next((m for m in messages if m["to"][0] == args.as_email), messages[0]) \
             if args.as_email else messages[0]
         msg = {**base, "to": [args.test]}
-        live_send([msg], require_key())
+        live_send([msg], require_key())  # tests are NOT recorded in the sent-log
         print(f"Test brief sent to {args.test} (content: {base['to'][0]}, "
               f"{'plain' if args.plain else 'designed'}).")
     elif args.send:
@@ -209,6 +253,8 @@ def main() -> None:
         print(f"Sending {len(batch)} of {len(messages)} sendable "
               f"({'plain' if args.plain else 'designed'} format).")
         live_send(batch, require_key())
+        record_sent([m["to"][0] for m in batch])
+        print(f"  recorded {len(batch)} in today's sent-log ({sent_log_path().name})")
     else:
         dry_run(messages, args.open)
 
