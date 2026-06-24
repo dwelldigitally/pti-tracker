@@ -81,6 +81,10 @@ Deno.serve(async (req) => {
   const name = String(body.name ?? "").trim().slice(0, 120);
   const consent = body.consent === true;
 
+  // Honeypot: the form has a hidden `website` field real users never see/fill;
+  // bots fill every field. Pretend success so bots don't learn they were caught.
+  if (String(body.website ?? "").trim()) return json({ ok: true });
+
   if (!isEmail(email)) return json({ error: "Please enter a valid email." }, 400);
   if (!college) return json({ error: "Please tell us your college." }, 400);
   if (!consent) return json({ error: "Consent is required to subscribe." }, 400);
@@ -125,6 +129,8 @@ Deno.serve(async (req) => {
   const { error } = await supabase.from("subscribers").upsert(row, { onConflict: "email" });
   if (error) return json({ error: "Could not save your signup. Please try again." }, 500);
 
-  await sendWelcome(email, name);
+  // Welcome only on a genuinely new or converting signup — never on repeat POSTs of
+  // an already-subscribed address. Caps any abuse to one welcome email per address.
+  if (!existing || existing.status !== "subscribed") await sendWelcome(email, name);
   return json({ ok: true, matched: institutionNum !== "PENDING" });
 });
