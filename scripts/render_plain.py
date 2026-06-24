@@ -197,13 +197,16 @@ def render_plain_html(payload: dict, cfg: dict, regulatory: list) -> str:
 
     news = _top_news(payload)
     if news:
+        # Headlines as PLAIN TEXT (no links). The only links Google News exposes are
+        # long opaque redirect URLs (news.google.com/rss/articles/...), which Microsoft
+        # Defender treats as a spam signal. Keeping news as text leaves just two clean
+        # links in the whole email (tools + unsubscribe) — cleaner and more personal.
         items = ""
         for n in news:
             src = f' <span style="color:#777;">({_esc(n["source"])})</span>' if n.get("source") else ""
-            items += (f'<li style="margin:0 0 6px;"><a href="{_esc(n["url"])}" '
-                      f'style="color:#0b66c2;">{_esc(n["title"])}</a>{src}</li>')
+            items += f'<li style="margin:0 0 6px;">{_esc(n["title"])}{src}</li>'
         body.append(f'<p style="margin:0 0 6px;font-family:{_FONT};font-size:15px;color:#1a1a1a;">'
-                    f'<strong>Industry headlines worth a glance</strong></p>'
+                    f'<strong>A couple of industry headlines worth a glance</strong></p>'
                     f'<ul style="margin:0 0 14px;padding-left:20px;font-family:{_FONT};'
                     f'font-size:15px;line-height:22px;color:#1a1a1a;">{items}</ul>')
 
