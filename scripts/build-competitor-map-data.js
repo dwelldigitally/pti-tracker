@@ -31,6 +31,34 @@ function canonCity(raw, coords) {
   return Object.prototype.hasOwnProperty.call(coords, c) ? c : null;
 }
 
+// ── program-name canonicalization ──────────────────────────────────────────
+// PTIRU schools name the SAME program differently — "Registered Massage Therapy"
+// vs "...Therapist" vs "...Diploma" vs "Competency Based ...". The tools group by
+// exact (lowercased) program name, so one real program fragments into several
+// buckets: its supply count splits and providers go missing (e.g. WCC's
+// "Registered Massage Therapist" never appeared under "Registered Massage
+// Therapy"). We collapse trivial credential/qualifier noise, plus a curated alias
+// map for synonyms the generic rules can't catch. Conservative on purpose: it only
+// trims trailing noise + known aliases — it never merges different program names.
+const PROGRAM_ALIASES = {
+  'registered massage therapist': 'Registered Massage Therapy',
+  'rmt': 'Registered Massage Therapy',
+};
+function canonProgram(raw) {
+  const orig = String(raw == null ? '' : raw).trim();
+  const k0 = orig.toLowerCase().replace(/\s+/g, ' ').trim();
+  if (PROGRAM_ALIASES[k0]) return PROGRAM_ALIASES[k0];
+  const stripped = orig
+    .replace(/\s*\((co-?op|combined|online|on[- ]campus|hybrid|distance|evening|part[- ]time|full[- ]time)\)\s*$/i, '')
+    .replace(/\s*[-–—]\s*year\s*\d+\s*$/i, '')
+    .replace(/\s+with\s+co-?op\s*$/i, '')
+    .replace(/\s+(diploma|certificate|programme?|course)\s*$/i, '')
+    .replace(/^competency[- ]based\s+/i, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return PROGRAM_ALIASES[stripped.toLowerCase()] || stripped || orig;
+}
+
 function build() {
   const coords = JSON.parse(fs.readFileSync(CITY_COORDS, 'utf8')); delete coords._note;
   const campusCoords = fs.existsSync(CAMPUS_COORDS) ? JSON.parse(fs.readFileSync(CAMPUS_COORDS, 'utf8')) : {};
@@ -79,14 +107,15 @@ function build() {
       const cat = categorize(t.cip);
       if (!cat) { uncategorized++; continue; }
       matched++;
+      const progName = canonProgram(p.program);
       const o = offered[cat.id] || (offered[cat.id] = { label: cat.label, byCode: {} });
       for (const rawCity of p.offeredAt || []) {
         const city = canonCity(rawCity, coords);
         if (!city) { droppedCity++; continue; }
         const byCity = o.byCode[inst.id] || (o.byCode[inst.id] = {});
         const arr = byCity[city] || (byCity[city] = []);
-        if (!arr.some((x) => x.program === p.program)) {
-          arr.push({ program: p.program, domestic: t.domesticTuition || null, intl: t.intlTuition || null, status: p.status || null });
+        if (!arr.some((x) => x.program === progName)) {
+          arr.push({ program: progName, domestic: t.domesticTuition || null, intl: t.intlTuition || null, status: p.status || null });
         }
       }
     }
