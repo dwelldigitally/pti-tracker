@@ -59,6 +59,24 @@ def record_sent(emails: list[str]) -> None:
     sent_log_path().write_text(json.dumps(merged, indent=2), encoding="utf-8")
 
 
+def load_suppressed() -> set:
+    """Emails that must NEVER be sent — unsubscribed or hard-bounced — read LIVE from
+    the subscribers table at send time. A final guard so a stale payloads file can
+    never re-mail someone who opted out or whose address is dead (CASL + reputation).
+    Fails open (empty set) only if the DB is unreachable, and says so loudly."""
+    try:
+        db = D.open_backend(None)
+        try:
+            rows = db.rows("SELECT email FROM subscribers WHERE status IN ('unsubscribed', 'bounced')")
+        finally:
+            db.close()
+        return {r["email"].strip().lower() for r in rows if r.get("email")}
+    except Exception as e:  # noqa: BLE001 — never block a send on a lookup hiccup, but shout
+        print(f"  WARNING: could not load unsubscribe/bounce suppression list ({type(e).__name__}: {e}).")
+        print("  Proceeding WITHOUT the live guard — verify no opted-out address is in the payloads.")
+        return set()
+
+
 def load_providers() -> dict:
     """domain -> mail provider ('google'/'microsoft'/'other'/'unknown'). Built by
     classify (PowerShell Resolve-DnsName). Used to route the send by provider."""
@@ -75,7 +93,7 @@ def provider_of(email: str, providers: dict) -> str:
 def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = False,
                    include: set | None = None, exclude: set | None = None,
                    one_per_school: bool = False, per_school: int | None = None,
-                   already_sent: set | None = None) -> list[dict]:
+                   already_sent: set | None = None, suppressed: set | None = None) -> list[dict]:
     """One Resend message per recipient: unique subject + body + unsubscribe header.
     plain=True sends the personal text-first format (best inboxing); otherwise the
     designed HTML newsletter. include/exclude filter by mail provider.
@@ -88,10 +106,14 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
     issue_date = date.today().strftime("%B %d, %Y")
     providers = load_providers() if (include or exclude) else {}
     already_sent = already_sent or set()
+    # Live suppression list (unsubscribed + bounced). Loaded once here unless the
+    # caller passed one in — so EVERY send path (Resend + Gmail) honors it.
+    suppressed = load_suppressed() if suppressed is None else suppressed
     cap = 1 if one_per_school else per_school  # one_per_school is just per_school=1
     from collections import Counter
     school_counts: Counter = Counter()
     already = 0
+    suppressed_hits = 0
 
     def school_key(p: dict) -> str:
         return p.get("institution_num") or p.get("school_name") or p["email"].split("@")[-1]
@@ -110,6 +132,9 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
     skipped = 0
     filtered = 0
     for p in data["payloads"]:
+        if p["email"].strip().lower() in suppressed:  # unsubscribed / bounced — never send
+            suppressed_hits += 1
+            continue
         if not send_all and p.get("sendable") is False:
             skipped += 1
             continue
@@ -151,6 +176,8 @@ def build_messages(data: dict, cfg: dict, send_all: bool = False, plain: bool = 
         if cfg.get("reply_to"):
             msg["reply_to"] = cfg["reply_to"]
         messages.append(msg)
+    if suppressed_hits:
+        print(f"  suppressed {suppressed_hits} brief(s) — unsubscribed or bounced (never sent)")
     if skipped:
         print(f"  skipped {skipped} brief(s) below the change threshold (too thin to send)")
     if already:
