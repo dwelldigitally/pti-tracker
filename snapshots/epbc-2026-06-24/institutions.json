@@ -1,0 +1,1614 @@
+[
+ {
+  "guid": "14E1A820-68DA-473F-AA59-5DAB39813952",
+  "name": "Okanagan College",
+  "slug": "okanagan-college",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "09AFB252-E977-4F77-9AC7-51BBF8664CC3",
+    "name": "Kelowna",
+    "district": "Thompson Okanagan Region",
+    "city": "Kelowna",
+    "street": "1000 KLO Road",
+    "postal": "V1Y 4X8",
+    "lat": 49.863056,
+    "lng": -119.48111
+   },
+   {
+    "guid": "2472CEC7-8B82-40DA-A3A8-672382319CA3",
+    "name": "Oliver Centre",
+    "district": "Thompson Okanagan Region",
+    "city": "Oliver",
+    "street": "339 Fairview Road",
+    "postal": "V0H 1T0",
+    "lat": 49.181755,
+    "lng": -119.551834
+   },
+   {
+    "guid": "A696D05C-F481-4D34-AF31-083D99901D7E",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "3BDEE2F5-28DC-409D-9A57-53C7DEF5B8FD",
+    "name": "Penticton",
+    "district": "Thompson Okanagan Region",
+    "city": "Penticton",
+    "street": "583 Duncan Ave. West",
+    "postal": "V2A 8E1",
+    "lat": 49.486717,
+    "lng": -119.60382
+   },
+   {
+    "guid": "FB36352E-92ED-4FED-92A6-75EBE10321DD",
+    "name": "Revelstoke Centre",
+    "district": "Thompson Okanagan Region",
+    "city": "Revelstoke",
+    "street": "1401 1st St. W",
+    "postal": "V0E 2S0",
+    "lat": 51.00758,
+    "lng": -118.21046
+   },
+   {
+    "guid": "CFCC7EA7-1DFB-4602-BA79-B1102F442756",
+    "name": "Salmon Arm",
+    "district": "Thompson Okanagan Region",
+    "city": "Salmon Arm",
+    "street": "2552 10th Ave NE (TCH)",
+    "postal": "V1E 2S4",
+    "lat": 50.70653,
+    "lng": -119.25465
+   },
+   {
+    "guid": "F936F6B5-46D6-4CD2-9BD5-F89C9D89F138",
+    "name": "Summerland Centre",
+    "district": "Thompson Okanagan Region",
+    "city": "Summerland",
+    "street": "13211 Henry Street",
+    "postal": "V0H 1Z0",
+    "lat": 49.601357,
+    "lng": -119.68215
+   },
+   {
+    "guid": "6F968FD4-6501-400E-AB87-C37D3273279F",
+    "name": "Vernon",
+    "district": "Thompson Okanagan Region",
+    "city": "Vernon",
+    "street": "7000 College Way",
+    "postal": "V1B 2N5",
+    "lat": 50.23496,
+    "lng": -119.282326
+   }
+  ]
+ },
+ {
+  "guid": "539E2475-0215-44C3-A4D0-EA806CF9AB9F",
+  "name": "University of British Columbia",
+  "slug": "university-of-british-columbia",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "E0F7C13B-6BBB-4059-87BB-6705672229C1",
+    "name": "Faculty of Medicine Across BC",
+    "district": "Fraser Valley Region",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "18D54549-AC26-4E51-ACDB-2B84A40B637F",
+    "name": "Kelowna",
+    "district": "Thompson Okanagan Region",
+    "city": "Kelowna",
+    "street": "3333 University Way",
+    "postal": "V1V 1V7",
+    "lat": 49.940056,
+    "lng": -119.39266
+   },
+   {
+    "guid": "F70248FA-269B-4757-AFD3-774C735E8E82",
+    "name": "Off-site",
+    "district": "Kootenay Rockies Region",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "76557EB4-C491-47B8-9E5C-4E6CDA9FE567",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "E3A006D8-7D91-48AE-A800-A922C6F82CC7",
+    "name": "Robson Square",
+    "district": "Vancouver Region",
+    "city": "Vancouver",
+    "street": "800 Robson St",
+    "postal": "V6Z 2H7",
+    "lat": 49.282337,
+    "lng": -123.121315
+   },
+   {
+    "guid": "5C64169D-CDA5-4C96-9DE7-D048C3659BFB",
+    "name": "Vancouver",
+    "district": "Vancouver Region",
+    "city": "Vancouver",
+    "street": "2329 West Mall",
+    "postal": "V6T 1Z4",
+    "lat": 49.261375,
+    "lng": -123.25367
+   }
+  ]
+ },
+ {
+  "guid": "BBDE561E-7C33-459E-9228-D053B52BDF19",
+  "name": "College of the Rockies",
+  "slug": "college-of-the-rockies",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "01574C88-D74C-428E-84DA-C9B69C6107A9",
+    "name": "Cranbrook",
+    "district": "Kootenay Rockies Region",
+    "city": "Cranbrook",
+    "street": "2700 College Way",
+    "postal": "V1C 5L7",
+    "lat": 49.516544,
+    "lng": -115.7431
+   },
+   {
+    "guid": "2BBA57A1-CE80-4055-9245-ADBFA9C1FE80",
+    "name": "Creston",
+    "district": "Kootenay Rockies Region",
+    "city": "Creston",
+    "street": "301 - 16th Avenue",
+    "postal": "V0B 1G0",
+    "lat": 49.092922,
+    "lng": -116.506874
+   },
+   {
+    "guid": "AA54D1BA-297C-4AF4-8495-929EC5781BA8",
+    "name": "Fernie",
+    "district": "Kootenay Rockies Region",
+    "city": "Fernie",
+    "street": "342 - 3rd Avenue",
+    "postal": "V0B 1M0",
+    "lat": 49.501907,
+    "lng": -115.064354
+   },
+   {
+    "guid": "1D26C565-92B2-44B6-B373-54D531649F55",
+    "name": "Gold Creek",
+    "district": "Kootenay Rockies Region",
+    "city": "Cranbrook",
+    "street": "1305 24th Ave S",
+    "postal": "V1C 5L7",
+    "lat": 49.496048,
+    "lng": -115.74839
+   },
+   {
+    "guid": "49422D4D-4100-40E7-BA9C-247F77C8DC3D",
+    "name": "Golden",
+    "district": "Kootenay Rockies Region",
+    "city": "Golden",
+    "street": "1305 9 Street South",
+    "postal": "V0A 1H0",
+    "lat": 51.29617,
+    "lng": -116.954094
+   },
+   {
+    "guid": "0B5FC385-39FD-4099-B9CB-37CE5E11CBB8",
+    "name": "Invermere",
+    "district": "Kootenay Rockies Region",
+    "city": "Invermere",
+    "street": "1535 14th Street",
+    "postal": "V0A 1K4",
+    "lat": 50.50215,
+    "lng": -116.04107
+   },
+   {
+    "guid": "71565673-F559-4633-A2D6-3136DF0A624F",
+    "name": "Kimberley",
+    "district": "Kootenay Rockies Region",
+    "city": "Kimberley",
+    "street": "1850 Warren Avenue",
+    "postal": "V1A 1S1",
+    "lat": 49.671265,
+    "lng": -115.97962
+   },
+   {
+    "guid": "DB082F56-04CF-4D90-B4B6-FECBD2398483",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   }
+  ]
+ },
+ {
+  "guid": "155B49CF-5B64-4A39-A197-643A6A0762E0",
+  "name": "Simon Fraser University",
+  "slug": "simon-fraser-university",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "FAB0D554-2762-474B-91F8-A097C384B3A1",
+    "name": "Burnaby",
+    "district": "Vancouver Region",
+    "city": "Burnaby",
+    "street": "8888 University Drive",
+    "postal": "V5A 1S6",
+    "lat": 49.27998,
+    "lng": -122.92279
+   },
+   {
+    "guid": "699E92B5-EF33-49D0-A49D-03891EEBD383",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "CAE1ADCF-4184-4DAC-8773-BE7D8419A295",
+    "name": "Surrey",
+    "district": "Vancouver Region",
+    "city": "Surrey",
+    "street": "250 - 13450 - 102nd Avenue",
+    "postal": "V3T 0A3",
+    "lat": 49.18734,
+    "lng": -122.85041
+   },
+   {
+    "guid": "F9C5719E-6C6B-4938-884B-132724B09AA7",
+    "name": "Vancouver",
+    "district": "Vancouver Region",
+    "city": "Vancouver",
+    "street": "515 West Hastings Street",
+    "postal": "V6B 5K3",
+    "lat": 49.28417,
+    "lng": -123.11208
+   }
+  ]
+ },
+ {
+  "guid": "587482D5-F5F5-418A-9476-31C24C864958",
+  "name": "Camosun College",
+  "slug": "camosun-college",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "B6FADAF3-4E21-4782-BE51-09975B43FA3A",
+    "name": "Interurban",
+    "district": "Vancouver Island Coast Region",
+    "city": "Victoria",
+    "street": "4461 Interurban Road",
+    "postal": "V9E 2C1",
+    "lat": 48.49369,
+    "lng": -123.41968
+   },
+   {
+    "guid": "91CE2B22-5451-4549-AD58-254585372EC2",
+    "name": "Lansdowne",
+    "district": "Vancouver Island Coast Region",
+    "city": "Victoria",
+    "street": "3100 Foul Bay Road",
+    "postal": "V8P 5J2",
+    "lat": 48.446438,
+    "lng": -123.32294
+   },
+   {
+    "guid": "737FE43E-817F-49D6-A60A-B94916F339D5",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "498901C5-ACAB-4BBE-B904-A2527E228188",
+    "name": "Victoria Conservatory of Music",
+    "district": "Vancouver Island Coast Region",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "2F346570-C095-46C9-AC61-2656590DB90A",
+    "name": "West Shore",
+    "district": "Vancouver Island Coast Region",
+    "city": "Langford",
+    "street": "798 Goldstream Avenue",
+    "postal": "V9B 2X6",
+    "lat": 48.449503,
+    "lng": -123.500206
+   },
+   {
+    "guid": "400125C9-0B17-4E66-A7E3-1ECB87DF3AE6",
+    "name": "W̱SÁNEĆ College",
+    "district": "Vancouver Island Coast Region",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   }
+  ]
+ },
+ {
+  "guid": "50447012-FBFD-45CA-BF81-BA110B7C3004",
+  "name": "University of the Fraser Valley",
+  "slug": "university-of-the-fraser-valley",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "E222709A-74B9-46EA-B6CA-335E860CFFA9",
+    "name": "Abbotsford",
+    "district": "Fraser Valley Region",
+    "city": "Abbotsford",
+    "street": "33844 King Road",
+    "postal": "V2S 7M8",
+    "lat": 49.031387,
+    "lng": -122.285194
+   },
+   {
+    "guid": "FB77E7EF-0855-4657-822C-B377F8F112F5",
+    "name": "Aerospace Centre",
+    "district": "Fraser Valley Region",
+    "city": "Abbotsford",
+    "street": "30645 Firecat Avenue",
+    "postal": "V2T 6H6",
+    "lat": 49.030388,
+    "lng": -122.377975
+   },
+   {
+    "guid": "063A146E-55B3-4851-854C-BB91ECCB4D8C",
+    "name": "Aggasiz",
+    "district": "Fraser Valley Region",
+    "city": "Agassiz",
+    "street": "7110 Cheam Ave.",
+    "postal": "V0M 1A1",
+    "lat": 49.23827,
+    "lng": -121.76323
+   },
+   {
+    "guid": "5BE85C78-9A73-4832-970E-FD73390E6DE5",
+    "name": "Chilliwack Canada Education Park",
+    "district": "Fraser Valley Region",
+    "city": "Chilliwack",
+    "street": "45190 Caen Avenue",
+    "postal": "V2R 0N3",
+    "lat": 49.155262,
+    "lng": -121.96131
+   },
+   {
+    "guid": "AC11DA76-A2DE-48E6-A873-04A448EC1802",
+    "name": "Chilliwack Trades and Technology",
+    "district": "Fraser Valley Region",
+    "city": "Chilliwack",
+    "street": "5579 Tyson Rd",
+    "postal": "V2R 0H9",
+    "lat": 49.100903,
+    "lng": -121.976654
+   },
+   {
+    "guid": "3471B2BD-6C3E-4704-9218-89E6A68362E4",
+    "name": "Clearbrook Centre",
+    "district": "Fraser Valley Region",
+    "city": "Abbotsford",
+    "street": "32355 Veterans Way",
+    "postal": "V2T 0B3",
+    "lat": 49.03836,
+    "lng": -122.2768
+   },
+   {
+    "guid": "29457508-179B-4E09-89E3-CF06E8FD1D34",
+    "name": "Hope",
+    "district": "Fraser Valley Region",
+    "city": "Hope",
+    "street": "1250 7th Avenue",
+    "postal": "V0X 1L4",
+    "lat": 49.376595,
+    "lng": -121.42679
+   },
+   {
+    "guid": "887E0F03-4A6D-4628-A6EA-B7D5A39CF26A",
+    "name": "Mission",
+    "district": "Fraser Valley Region",
+    "city": "Mission",
+    "street": "33700 Prentis Avenue",
+    "postal": "V2V 7B1",
+    "lat": 49.144333,
+    "lng": -122.29199
+   },
+   {
+    "guid": "AB6D2F8E-E498-4346-992D-E04492F17270",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   }
+  ]
+ },
+ {
+  "guid": "6C0E98F4-97D4-44BD-AF8A-E87B8FD48418",
+  "name": "Vancouver Community College",
+  "slug": "vancouver-community-college",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "C4B7FD9E-BB19-4F95-B10A-B46D0B543767",
+    "name": "Annacis Island",
+    "district": "Vancouver Region",
+    "city": "Delta",
+    "street": "1608 Cliveden Avenue",
+    "postal": "V3M 6P1",
+    "lat": 49.16355,
+    "lng": -122.97002
+   },
+   {
+    "guid": "4B5FA90C-8EF1-4EF7-9C76-055FE8A3A4B2",
+    "name": "Arts Umbrella",
+    "district": "Vancouver Region",
+    "city": "Vancouver",
+    "street": "1286 Cartwright Street",
+    "postal": "V6H 3R8",
+    "lat": 49.26962,
+    "lng": -123.133286
+   },
+   {
+    "guid": "079E2BDA-B617-4AE2-8F58-E143A3C16A48",
+    "name": "Broadway",
+    "district": "Vancouver Region",
+    "city": "Vancouver",
+    "street": "1155 East Broadway",
+    "postal": "V5T 4V5",
+    "lat": 49.26273,
+    "lng": -123.080536
+   },
+   {
+    "guid": "598C6746-282F-492A-9A76-32B46EB5F079",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "2F684C73-0430-4ECF-B1DF-26C7EAB29248",
+    "name": "Vancouver Downtown",
+    "district": "Vancouver Region",
+    "city": "Vancouver",
+    "street": "250 West Pender Street",
+    "postal": "V6B 1S9",
+    "lat": 49.282097,
+    "lng": -123.110916
+   }
+  ]
+ },
+ {
+  "guid": "5B7C9834-D996-4A2F-A947-8F713AD8019D",
+  "name": "British Columbia Institute of Technology",
+  "slug": "british-columbia-institute-of-technology",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "062E1E0F-00E6-4670-9231-1422B60DA2F0",
+    "name": "Annacis Island",
+    "district": "Vancouver Region",
+    "city": "Delta",
+    "street": "1608 Cliveden Avenue",
+    "postal": "V3M 6M2",
+    "lat": 49.163628,
+    "lng": -122.97026
+   },
+   {
+    "guid": "6EB85F3A-AE28-459B-835F-D9F4420863EB",
+    "name": "Burnaby",
+    "district": "Vancouver Region",
+    "city": "Burnaby",
+    "street": "3700 Willingdon Avenue",
+    "postal": "V5G 3H2",
+    "lat": 49.251514,
+    "lng": -123.00452
+   },
+   {
+    "guid": "9B70FCAE-88CC-400C-BA9A-EAA6899B93FD",
+    "name": "Cohort-based Delivery",
+    "district": "Vancouver Region",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "6B3F8FD9-4184-4E1E-97E4-2BFB8F8D1D44",
+    "name": "Great Northern Way",
+    "district": "Vancouver Region",
+    "city": "Vancouver",
+    "street": "555 Great Northern Way",
+    "postal": "V5T 1E2",
+    "lat": 49.266937,
+    "lng": -123.09198
+   },
+   {
+    "guid": "228366B9-D225-43DC-BAE8-55B231811C1D",
+    "name": "Marine Campus (North Vancouver)",
+    "district": "Vancouver Region",
+    "city": "North Vancouver",
+    "street": "265 West Esplanade",
+    "postal": "V7M 1A5",
+    "lat": 49.31311,
+    "lng": -123.08422
+   },
+   {
+    "guid": "2956BDEE-D2C3-4279-984F-90D9CEC984F6",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "957F0BE6-4E8B-485C-9E9B-72DCA498BE0E",
+    "name": "Richmond/ Sea Island- Aerospace Campus",
+    "district": "Vancouver Region",
+    "city": "Richmond",
+    "street": "3800 Cessna Drive",
+    "postal": "V7B 0A1",
+    "lat": 49.18505,
+    "lng": -123.14472
+   },
+   {
+    "guid": "96070DEB-15B3-4D2C-9628-5547362C3D53",
+    "name": "Vancouver",
+    "district": "Vancouver Region",
+    "city": "Vancouver",
+    "street": "555 Seymour Street",
+    "postal": "V6B 3H6",
+    "lat": 49.283264,
+    "lng": -123.115204
+   }
+  ]
+ },
+ {
+  "guid": "196EE363-A5A3-4C47-8FDB-2E8DA8DBE2E9",
+  "name": "University of Victoria",
+  "slug": "university-of-victoria",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "54452F4F-FFBB-4F06-B34A-231D5468DD51",
+    "name": "Langford",
+    "district": "Vancouver Island Coast Region",
+    "city": "Victoria",
+    "street": "3800 Finnerty Road",
+    "postal": "V8P 5C2",
+    "lat": 48.466625,
+    "lng": -123.31054
+   },
+   {
+    "guid": "5D772482-EF45-476B-AC17-6426D70A769C",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "536F5625-C3AA-4D91-BC30-8198332110BD",
+    "name": "Victoria",
+    "district": "Vancouver Island Coast Region",
+    "city": "Victoria",
+    "street": "3800 Finnerty Road",
+    "postal": "V8P 5C2",
+    "lat": 48.466625,
+    "lng": -123.31054
+   }
+  ]
+ },
+ {
+  "guid": "F11BB76F-1540-4C02-8CD1-3E81D533C3A4",
+  "name": "Douglas College",
+  "slug": "douglas-college",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "C069028A-87D6-4898-AD26-4616B089F69A",
+    "name": "Coquitlam",
+    "district": "Vancouver Region",
+    "city": "Coquitlam",
+    "street": "1250 Pinetree Way",
+    "postal": "V3B 7X3",
+    "lat": 49.286896,
+    "lng": -122.79141
+   },
+   {
+    "guid": "183CC0CE-7690-4FBA-A823-FA451F437CBE",
+    "name": "New Westminster",
+    "district": "Vancouver Region",
+    "city": "New Westminster",
+    "street": "700 Royal Avenue",
+    "postal": "V3M 5Z5",
+    "lat": 49.203715,
+    "lng": -122.912346
+   },
+   {
+    "guid": "D0B6D30E-FE73-426C-980E-DA8B4BE1005E",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   }
+  ]
+ },
+ {
+  "guid": "279CCE3F-3E9F-40FA-83B2-B43B456CABF0",
+  "name": "Thompson Rivers University",
+  "slug": "thompson-rivers-university",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "E970DB64-9514-41C0-9E39-2E74F431BFD7",
+    "name": "100 Mile House",
+    "district": "Cariboo North Region",
+    "city": "100 Mile House",
+    "street": "485 South Birch Ave",
+    "postal": "V0K 2E0",
+    "lat": 51.64016,
+    "lng": -121.29586
+   },
+   {
+    "guid": "3067FCCE-BEB2-4F22-95F5-65ECB7E0C1DA",
+    "name": "Ashcroft",
+    "district": "Thompson Okanagan Region",
+    "city": "Ashcroft",
+    "street": "310 Railway Avenue",
+    "postal": "V0K 1A0",
+    "lat": 50.721004,
+    "lng": -121.280396
+   },
+   {
+    "guid": "5E65E7D4-E156-4413-9CC7-C63D6E4D9785",
+    "name": "Barriere",
+    "district": "Thompson Okanagan Region",
+    "city": "Barriere",
+    "street": "629 Barriere Town Road",
+    "postal": "V0E 1E0",
+    "lat": 51.17922,
+    "lng": -120.12501
+   },
+   {
+    "guid": "679294E7-0BBF-43B1-B70E-BB57FDC5F8F5",
+    "name": "Clearwater",
+    "district": "Thompson Okanagan Region",
+    "city": "Clearwater",
+    "street": "751 Clearwater Village Rd ",
+    "postal": "V0E 1N0",
+    "lat": 51.646774,
+    "lng": -120.01143
+   },
+   {
+    "guid": "4FCE0350-EE87-473D-8EE2-63C9A3FC6B65",
+    "name": "Kamloops",
+    "district": "Thompson Okanagan Region",
+    "city": "Kamloops",
+    "street": "805 TRU Way",
+    "postal": "V2C 0C8",
+    "lat": 50.667625,
+    "lng": -120.364296
+   },
+   {
+    "guid": "D631593E-0A91-4807-9AE9-14BEB9D19EE2",
+    "name": "Lillooet",
+    "district": "Thompson Okanagan Region",
+    "city": "Lillooet",
+    "street": "10-155 Main Street",
+    "postal": "V0K 1V0",
+    "lat": 50.703175,
+    "lng": -121.92476
+   },
+   {
+    "guid": "5813116A-383D-4029-BF22-8F66849EA286",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "A4673BF8-8BA1-48CA-8B06-20A92BAFFC00",
+    "name": "Open Learning",
+    "district": null,
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "178DFEE7-BF01-49CD-9F10-388380B7F664",
+    "name": "Williams Lake",
+    "district": "Cariboo North Region",
+    "city": "Williams Lake",
+    "street": "1250 Western Avenue",
+    "postal": "V2G 1H7",
+    "lat": 52.149105,
+    "lng": -122.15323
+   }
+  ]
+ },
+ {
+  "guid": "BA6DA940-F10F-411B-858A-C3B567C7E769",
+  "name": "Northern Lights College",
+  "slug": "northern-lights-college",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "EEA30A3C-B37F-4988-A67F-4DC5D0494D7C",
+    "name": "Atlin",
+    "district": "Cariboo North Region",
+    "city": "Atlin",
+    "street": "158 3rd St",
+    "postal": "V0W 1A0",
+    "lat": 59.573063,
+    "lng": -133.700958
+   },
+   {
+    "guid": "98A1CB9C-63F3-446E-930B-20F919DB4243",
+    "name": "Chetwynd",
+    "district": "Cariboo North Region",
+    "city": "Chetwynd",
+    "street": "5132-50 Street",
+    "postal": "V0C 1J0",
+    "lat": 55.693596,
+    "lng": -121.62943
+   },
+   {
+    "guid": "152AF375-4D2B-4AE8-9FFC-15F000029C52",
+    "name": "Dawson Creek",
+    "district": "Cariboo North Region",
+    "city": "Dawson Creek",
+    "street": "11401-8th Street",
+    "postal": "V1G 4G2",
+    "lat": 55.746944,
+    "lng": -120.22456
+   },
+   {
+    "guid": "BA989F29-36C6-4054-924E-A5F166C4936D",
+    "name": "Dease Lake",
+    "district": "Cariboo North Region",
+    "city": "Dease Lake",
+    "street": "Lot 10 Commercial Drive",
+    "postal": "V0C 1L0",
+    "lat": 58.43498,
+    "lng": -129.98805
+   },
+   {
+    "guid": "44D862DE-3B0A-44E9-B780-87E341FC5EC4",
+    "name": "Fort Nelson",
+    "district": "Cariboo North Region",
+    "city": "Fort Nelson",
+    "street": "5201 Simpson Trail",
+    "postal": "V0C 1R0",
+    "lat": 58.807327,
+    "lng": -122.71166
+   },
+   {
+    "guid": "260BE41F-C8B5-48D2-B5C9-ACAD037C218B",
+    "name": "Fort St. John",
+    "district": "Cariboo North Region",
+    "city": "Fort St. John",
+    "street": "9820-120 Avenue",
+    "postal": "V1J 6K1",
+    "lat": 56.265797,
+    "lng": -120.840996
+   },
+   {
+    "guid": "52F8D733-1A08-428D-8E45-1A0401FD1340",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "0CA8F078-EB3A-41C8-92CE-A86BF8F4B1B8",
+    "name": "Tumbler Ridge",
+    "district": "Cariboo North Region",
+    "city": "Tumbler Ridge",
+    "street": "180 Southgate",
+    "postal": "V0C 2W0",
+    "lat": 55.12425,
+    "lng": -120.99931
+   }
+  ]
+ },
+ {
+  "guid": "441050C1-8839-4AE9-9693-795E4E4FA875",
+  "name": "Kwantlen Polytechnic University",
+  "slug": "kwantlen-polytechnic-university",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "BE774433-4699-4340-A487-F6212B763522",
+    "name": "Cloverdale",
+    "district": "Vancouver Region",
+    "city": "Surrey",
+    "street": "5500 180th Street",
+    "postal": "V3S 4K5",
+    "lat": 49.103966,
+    "lng": -122.72378
+   },
+   {
+    "guid": "ED2B0158-6047-439A-A01E-198DD45CFAD7",
+    "name": "Langley",
+    "district": "Vancouver Region",
+    "city": "Langley",
+    "street": "20901 Langley Bypass",
+    "postal": "V2Y 2P3",
+    "lat": 49.11057,
+    "lng": -122.6431
+   },
+   {
+    "guid": "FD1CA058-09FF-4F38-8E88-6F3DA1AA845D",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "E62B5232-E1EB-4BF9-97A5-D7611A80EC8A",
+    "name": "Richmond",
+    "district": "Vancouver Region",
+    "city": "Richmond",
+    "street": "8771 Lansdowne Rd",
+    "postal": "V6X 3T4",
+    "lat": 49.174397,
+    "lng": -123.127495
+   },
+   {
+    "guid": "EBE4608C-B839-45E6-8FCF-4BC72D3861A4",
+    "name": "Surrey - Civic Plaza",
+    "district": "Vancouver Region",
+    "city": "Surrey",
+    "street": "13485 Central Ave",
+    "postal": "V3T 0K2 ",
+    "lat": 49.191299,
+    "lng": -122.843804
+   },
+   {
+    "guid": "69776EB5-092E-47F1-90AF-EE67D27901FA",
+    "name": "Surrey - Main",
+    "district": "Vancouver Region",
+    "city": "Surrey",
+    "street": "12666 72nd Ave",
+    "postal": "V3W 2M8",
+    "lat": 49.133747,
+    "lng": -122.866017
+   }
+  ]
+ },
+ {
+  "guid": "732C29EA-3F8F-4000-9EA8-88FC296AF049",
+  "name": "Selkirk College",
+  "slug": "selkirk-college",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "C9A5C92A-ED65-47BA-A168-3F7D30A2202A",
+    "name": "Castlegar",
+    "district": "Kootenay Rockies Region",
+    "city": "Castlegar",
+    "street": "301 Frank Beinder Way",
+    "postal": "V1N 4L3",
+    "lat": 49.310917,
+    "lng": -117.65327
+   },
+   {
+    "guid": "5AC0EBED-AA2C-4B29-8FD1-67D7208BA59F",
+    "name": "Grand Forks",
+    "district": "Kootenay Rockies Region",
+    "city": "Grand Forks",
+    "street": "486 72nd Avenue",
+    "postal": "V0H 1H0",
+    "lat": 49.030735,
+    "lng": -118.43982
+   },
+   {
+    "guid": "F60101A8-56DC-4D35-9600-2DA37D943B1E",
+    "name": "Nelson Silver King",
+    "district": "Kootenay Rockies Region",
+    "city": "Nelson",
+    "street": "2001 Silver King Road",
+    "postal": "V1L 1C8",
+    "lat": 49.47526,
+    "lng": -117.2938
+   },
+   {
+    "guid": "749DBF1A-2D76-49CE-8F65-3B08E64AA9FE",
+    "name": "Nelson Tenth Street",
+    "district": "Kootenay Rockies Region",
+    "city": "Nelson",
+    "street": "820 Tenth Street<",
+    "postal": "V1L 3C7",
+    "lat": 49.506878,
+    "lng": -117.268936
+   },
+   {
+    "guid": "D0F29D31-FFBE-40F6-A4F6-812CDF366593",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "71060056-7CC1-498A-8CCF-E3C76386E05B",
+    "name": "Trail",
+    "district": "Kootenay Rockies Region",
+    "city": "Trail",
+    "street": "900 Helena Street",
+    "postal": "V1R 4S6",
+    "lat": 49.094448,
+    "lng": -117.70713
+   }
+  ]
+ },
+ {
+  "guid": "48ED5338-4D90-4A22-A97D-CB9659487689",
+  "name": "Langara College",
+  "slug": "langara-college",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "51F59376-A5AA-41B0-929E-EF1AF3E5C426",
+    "name": "Broadway",
+    "district": "Vancouver Region",
+    "city": "Vancouver",
+    "street": "601 West Broadway",
+    "postal": "V5Z 4C2",
+    "lat": 49.263916,
+    "lng": -123.1177
+   },
+   {
+    "guid": "250FDC91-819D-49C0-A174-0DB2B28E2BE0",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "1F3D4F26-C81B-4828-B403-414122FFD5BF",
+    "name": "Vancouver",
+    "district": "Vancouver Region",
+    "city": "Vancouver",
+    "street": "100 West 49th Avenue",
+    "postal": "V5Y 2Z6",
+    "lat": 49.224903,
+    "lng": -123.10845
+   }
+  ]
+ },
+ {
+  "guid": "25B97516-B4DE-4F58-A0F0-AA04FE3487FC",
+  "name": "Capilano University",
+  "slug": "capilano-university",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "E295AD74-A57C-4890-B832-E738839E137A",
+    "name": "North Vancouver",
+    "district": "Vancouver Region",
+    "city": "North Vancouver",
+    "street": "2055 Purcell Way",
+    "postal": "V7J 3H5 ",
+    "lat": 49.315685,
+    "lng": -123.02058
+   },
+   {
+    "guid": "954F7447-99AA-48E9-843E-1DBD3B7E19AE",
+    "name": "Off-site",
+    "district": "Vancouver Island Coast Region",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "EB9D031D-0AC3-47E9-A336-3196E72A2557",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "C4A6F5CF-AE2C-449F-B288-B3E4AE7E7FF9",
+    "name": "Squamish",
+    "district": "Vancouver Region",
+    "city": "Squamish",
+    "street": "3200 University Blvd",
+    "postal": "V8B 0N8",
+    "lat": 49.738704,
+    "lng": -123.10024
+   },
+   {
+    "guid": "53283CB9-BF3F-4521-A849-8B1A1A28ED51",
+    "name": "Sunshine Coast",
+    "district": "Vancouver Region",
+    "city": "Sechelt",
+    "street": "5627 Inlet Avenue",
+    "postal": "V0N 3A0 ",
+    "lat": 49.475796,
+    "lng": -123.75645
+   },
+   {
+    "guid": "34D8C836-EDAB-494D-B25E-35EC09B93557",
+    "name": "Ts'zil Learning Centre",
+    "district": "Vancouver Region",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   }
+  ]
+ },
+ {
+  "guid": "C119CDC4-DE88-42AB-84FE-685E227D72C0",
+  "name": "University of Northern British Columbia",
+  "slug": "university-of-northern-british-columbia",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "F4B45B32-2069-484C-A23A-5988CDFB5849",
+    "name": "Fort St. John",
+    "district": "Cariboo North Region",
+    "city": "Fort St. John",
+    "street": "9820-120th Ave.",
+    "postal": "V1J 6K1",
+    "lat": 56.265797,
+    "lng": -120.840996
+   },
+   {
+    "guid": "F42A09C0-CDDC-4676-816E-02FF875C6331",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "6F9BDB32-B80D-44F5-B87E-8B72AB647C62",
+    "name": "Prince George",
+    "district": "Cariboo North Region",
+    "city": "Prince George",
+    "street": "3333 University Way",
+    "postal": "V2N 4Z9",
+    "lat": 53.8922,
+    "lng": -122.813354
+   },
+   {
+    "guid": "7826213B-2B3D-4A82-B82B-B30E5FB148E2",
+    "name": "Prince Rupert",
+    "district": "Cariboo North Region",
+    "city": "Prince Rupert",
+    "street": "353 5th Street",
+    "postal": "V8J 3L6",
+    "lat": 54.311893,
+    "lng": -130.32721
+   },
+   {
+    "guid": "8096F07E-212E-4C81-BAB8-4FC4D8DE7B87",
+    "name": "Quesnel",
+    "district": "Cariboo North Region",
+    "city": "Quesnel",
+    "street": "S100 100 Campus Way",
+    "postal": "V2J 7K1",
+    "lat": 52.982536,
+    "lng": -122.46874
+   },
+   {
+    "guid": "1740EEAF-D472-4627-9023-47D14A175B06",
+    "name": "Terrace",
+    "district": "Cariboo North Region",
+    "city": "Terrace",
+    "street": "4837 Keith Avenue",
+    "postal": "V8G 1K7",
+    "lat": 54.513306,
+    "lng": -128.6039
+   },
+   {
+    "guid": "E4C82D28-4608-4199-AAE4-31D8742D3399",
+    "name": "Wilp Wilxo'oskwhl Nisga'a",
+    "district": "Cariboo North Region",
+    "city": "Gitwinksihlkw",
+    "street": "3001 Ts'oohl Ts'ap Avenue",
+    "postal": "V0J 3T0",
+    "lat": 55.191753,
+    "lng": -129.22133
+   }
+  ]
+ },
+ {
+  "guid": "09EFCCC5-3BC7-496B-A120-B8B21CD82691",
+  "name": "Justice Institute of British Columbia",
+  "slug": "justice-institutite-of-british-columbia",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "3B7D377F-231A-464B-81A8-0EF9E6885E6E",
+    "name": "Chilliwack",
+    "district": "Fraser Valley Region",
+    "city": "Chilliwack",
+    "street": "45300 Vimy Avenue",
+    "postal": "V2R 5X6",
+    "lat": 49.10008,
+    "lng": -121.9687
+   },
+   {
+    "guid": "6E5DA6A1-B9ED-465D-945D-9E0D0C726C24",
+    "name": "Maple Ridge",
+    "district": "Vancouver Region",
+    "city": "Maple Ridge",
+    "street": "13500 256th Street",
+    "postal": "V4R 1C9",
+    "lat": 49.24714,
+    "lng": -122.508644
+   },
+   {
+    "guid": "750E5F54-701F-466D-824A-B890AF578466",
+    "name": "New Westminster",
+    "district": "Vancouver Region",
+    "city": "New Westminster",
+    "street": "715 McBride Blvd",
+    "postal": "V3L 5T4",
+    "lat": 49.222348,
+    "lng": -122.909285
+   },
+   {
+    "guid": "3DB9DF76-0F6A-444A-8A7B-D0E791DD68D3",
+    "name": "Okanagan",
+    "district": "Thompson Okanagan Region",
+    "city": "Kelowna",
+    "street": "825 Walrod Street",
+    "postal": "V1Y 2S4",
+    "lat": 49.900414,
+    "lng": -119.48699
+   },
+   {
+    "guid": "1B47BA62-DACC-485F-8DFE-964380B0CB6B",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "B8A7FFE1-F09D-447E-A295-A2CC902A8AAA",
+    "name": "Pitt Meadows",
+    "district": "Vancouver Region",
+    "city": "Pitt Meadows",
+    "street": "18200 Ford Road.",
+    "postal": "V3Y 1T6",
+    "lat": 49.222248,
+    "lng": -122.71659
+   },
+   {
+    "guid": "059595F2-3439-454F-BE06-9D1929E155AD",
+    "name": "Vancouver Island",
+    "district": "Vancouver Island Coast Region",
+    "city": "Victoria",
+    "street": "798 Goldstream Avenue",
+    "postal": "V9B 2X6",
+    "lat": 48.450097,
+    "lng": -123.500025
+   }
+  ]
+ },
+ {
+  "guid": "F5FBD3BD-7C2C-4A12-9951-A8E07A787EAE",
+  "name": "Coast Mountain College",
+  "slug": "coast-mountain-college",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "4F25373C-2F86-4878-9B86-8C1D243994B3",
+    "name": "Houston",
+    "district": "Cariboo North Region",
+    "city": " ",
+    "street": " ",
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "AE645654-62AB-4CA2-B1D1-8434E7500723",
+    "name": "Massett",
+    "district": "Cariboo North Region",
+    "city": " ",
+    "street": " ",
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "74EF9541-FBC7-4F74-A62A-1740FFAD728D",
+    "name": "Prince Rupert",
+    "district": "Cariboo North Region",
+    "city": "Prince Rupert",
+    "street": "353 5th Street",
+    "postal": "V8J 3L6",
+    "lat": 54.311893,
+    "lng": -130.32721
+   },
+   {
+    "guid": "88F302A6-B429-4761-BE9A-A77A98153084",
+    "name": "Smithers",
+    "district": "Cariboo North Region",
+    "city": "Smithers",
+    "street": "3966 2nd Ave",
+    "postal": "V0J 2N0",
+    "lat": 54.781715,
+    "lng": -127.17272
+   },
+   {
+    "guid": "663B6959-FD14-4DA3-99BE-4D5CD66E6C21",
+    "name": "Terrace",
+    "district": "Cariboo North Region",
+    "city": "Terrace",
+    "street": "5331 McConnell Ave",
+    "postal": "V8G 4X2",
+    "lat": 54.528625,
+    "lng": -128.63664
+   }
+  ]
+ },
+ {
+  "guid": "F8E986E5-8870-402E-90FC-45ED9053FF69",
+  "name": "Nicola Valley Institute of Technology",
+  "slug": "nicola-valley-institute-of-technology",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "19750B92-F410-4BD4-A1C3-07126F4F39D2",
+    "name": "In-community",
+    "district": "Thompson Okanagan Region",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "5B862489-F605-461C-BEEB-6B452DF47850",
+    "name": "Merritt",
+    "district": "Thompson Okanagan Region",
+    "city": "Merritt",
+    "street": "4155 Belshaw Street",
+    "postal": "V1K 1P4",
+    "lat": 50.124107,
+    "lng": -120.7642
+   },
+   {
+    "guid": "5BF14FA8-33E6-45B7-9D86-F55D13AB33C3",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "6ABF49DE-3E02-4A83-B1E7-5E5AB2B7EC68",
+    "name": "Vancouver",
+    "district": "Vancouver Region",
+    "city": "Burnaby",
+    "street": "200-4355 Mathissi Place",
+    "postal": "V5G 4S8",
+    "lat": 49.246155,
+    "lng": -123.00557
+   }
+  ]
+ },
+ {
+  "guid": "5C929328-0FCA-455A-BF60-4E24782876E0",
+  "name": "North Island College",
+  "slug": "north-island-college",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "90007169-4126-40A2-B6BC-8B4BE8836176",
+    "name": "Campbell River",
+    "district": "Vancouver Island Coast Region",
+    "city": "Campbell River",
+    "street": "1685 South Dogwood Street",
+    "postal": "V9W 8C1",
+    "lat": 49.978592,
+    "lng": -125.248055
+   },
+   {
+    "guid": "2A2E0EBD-B09B-4822-8E42-D8DF90E527A4",
+    "name": "Comox Valley",
+    "district": "Vancouver Island Coast Region",
+    "city": "Comox Valley",
+    "street": "2300 Ryan Road",
+    "postal": "V9N 8N6",
+    "lat": 49.70799,
+    "lng": -124.9704
+   },
+   {
+    "guid": "CB6869B7-53A5-4531-913A-6C546397FEDE",
+    "name": "In-community",
+    "district": "Vancouver Island Coast Region",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "70A7E816-D14E-4B86-A9C8-302F066FF82A",
+    "name": "Mixalakwila",
+    "district": "Vancouver Island Coast Region",
+    "city": "Mixalakwila",
+    "street": "140 - 8950 Granville Street",
+    "postal": "V0N 2P0",
+    "lat": 50.722,
+    "lng": -127.49795
+   },
+   {
+    "guid": "38233590-D53D-4921-B492-0751543F672D",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "39D57FC2-F15C-46A3-B640-406FADD72884",
+    "name": "Port Alberni",
+    "district": "Vancouver Island Coast Region",
+    "city": "Port Alberni",
+    "street": "3699 Roger Street",
+    "postal": "V9Y 8E3",
+    "lat": 49.25507,
+    "lng": -124.78911
+   }
+  ]
+ },
+ {
+  "guid": "239AAB57-4C3D-4890-907A-1C7D0F52CA29",
+  "name": "Vancouver Island University",
+  "slug": "vancouver-island-university",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "2EC5DE77-4BC5-4C03-91DC-6CA1DEA883E8",
+    "name": "Cowichan",
+    "district": "Vancouver Island Coast Region",
+    "city": "Duncan",
+    "street": "2011 University Way",
+    "postal": "V9L 0C7",
+    "lat": 48.817223,
+    "lng": -123.73974
+   },
+   {
+    "guid": "2564BB9E-CEEB-471F-A122-40680F888172",
+    "name": "Nanaimo",
+    "district": "Vancouver Island Coast Region",
+    "city": "Nanaimo",
+    "street": "900 Fifth Street",
+    "postal": "V9R 5S5",
+    "lat": 49.156513,
+    "lng": -123.96548
+   },
+   {
+    "guid": "BC79A671-2741-474D-A7DE-A4B2378EF858",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "46E43EE8-34AA-46B7-8578-479FD465308B",
+    "name": "Parksville-Qualicum",
+    "district": "Vancouver Island Coast Region",
+    "city": "Parksville",
+    "street": "100 Jensen Avenue East",
+    "postal": "V9P 2G3",
+    "lat": 49.318207,
+    "lng": -124.311966
+   },
+   {
+    "guid": "F7CBF212-3724-4FA0-808C-6170E3DBDD9E",
+    "name": "Powell River",
+    "district": "Vancouver Island Coast Region",
+    "city": "Powell River",
+    "street": "100 - 7085 Nootka Street",
+    "postal": "V8A 3C6",
+    "lat": 49.822926,
+    "lng": -124.517136
+   },
+   {
+    "guid": "2CC40E79-6CF1-4161-AF45-AA5E1D83974D",
+    "name": "Saanich",
+    "district": null,
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   }
+  ]
+ },
+ {
+  "guid": "E1DDD25D-7358-4BDE-9DFE-087296D7AD8D",
+  "name": "College of New Caledonia",
+  "slug": "college-of-new-caledonia",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "35D3725E-49A5-4B3D-9EB5-774BA9ABBDA4",
+    "name": "Burns Lake",
+    "district": "Cariboo North Region",
+    "city": "Burns Lake",
+    "street": "545 Highway 16 West",
+    "postal": "V0J 1E0",
+    "lat": 54.23233,
+    "lng": -125.7642
+   },
+   {
+    "guid": "FA4D3500-CD1D-44C7-BEBC-638F0B52A029",
+    "name": "Fort St. James",
+    "district": "Cariboo North Region",
+    "city": "Fort St. James",
+    "street": "179 Douglas St.",
+    "postal": "V0J 1P0",
+    "lat": 54.440926,
+    "lng": -124.25145
+   },
+   {
+    "guid": "6231A98B-8A68-4CA1-8DDE-A5D25C710959",
+    "name": "Mackenzie",
+    "district": "Cariboo North Region",
+    "city": "Mackenzie",
+    "street": "540 Mackenzie Boulevard",
+    "postal": "V0J 2C0",
+    "lat": 55.340267,
+    "lng": -123.09468
+   },
+   {
+    "guid": "C01FC50C-37CD-46C8-A4E7-8584DEF8E841",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "E9F73098-373C-4625-AB97-731BCC1547A7",
+    "name": "Prince George",
+    "district": "Cariboo North Region",
+    "city": "Prince George",
+    "street": "3330-22nd Ave",
+    "postal": "V2N 1P8",
+    "lat": 53.903637,
+    "lng": -122.78405
+   },
+   {
+    "guid": "EE0D15E6-DEE8-48CF-9285-A9122D8A1577",
+    "name": "Quesnel",
+    "district": "Cariboo North Region",
+    "city": "Quesnel",
+    "street": "100 Campus Way",
+    "postal": "V2J 7K1",
+    "lat": 52.982536,
+    "lng": -122.46874
+   },
+   {
+    "guid": "233E6633-D458-47D5-B648-A3C9156FE6F9",
+    "name": "Vanderhoof",
+    "district": "Cariboo North Region",
+    "city": "Vanderhoof",
+    "street": "3231 Hospital Rd.",
+    "postal": "V0J 3A2",
+    "lat": 54.02778,
+    "lng": -124.00791
+   }
+  ]
+ },
+ {
+  "guid": "B3FDF911-0056-49F3-BE88-4F371BD3D64F",
+  "name": "Emily Carr University of Art + Design",
+  "slug": "emily-carr-university-of-art-and-design",
+  "isPublic": true,
+  "campuses": [
+   {
+    "guid": "75CCBAAA-4D43-4994-A5E4-0A8F8BE91081",
+    "name": "Online",
+    "district": "Online",
+    "city": null,
+    "street": null,
+    "postal": null,
+    "lat": null,
+    "lng": null
+   },
+   {
+    "guid": "D7B8D0CA-662C-4758-9B09-1E9A69A314A3",
+    "name": "Vancouver",
+    "district": "Vancouver Region",
+    "city": "Vancouver",
+    "street": "520 East 1st. Ave",
+    "postal": "V5T0H2",
+    "lat": 49.26796,
+    "lng": -123.09176
+   }
+  ]
+ }
+]

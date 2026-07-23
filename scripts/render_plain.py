@@ -168,6 +168,11 @@ def render_plain_text(payload: dict, cfg: dict, regulatory: list) -> str:
     lines.append(f"{sender}, {company}")
     if addr:
         lines.append(addr)
+    # Forward-to-a-colleague signup: the brief gets passed around internally, and
+    # without this line those readers have no way to subscribe themselves.
+    sub_url = cfg.get("subscribe_url", "")
+    if sub_url.startswith("http"):
+        lines.append(f"{cfg.get('subscribe_text', 'Was this forwarded to you? Get your own brief')}: {sub_url}")
     lines.append(f"Unsubscribe: {unsub}")
     return "\n".join(lines)
 
@@ -241,8 +246,15 @@ def render_plain_html(payload: dict, cfg: dict, regulatory: list) -> str:
     body.append(_p(closing, cfg))
     body.append(_p(f"— {signoff}", cfg))
 
+    # Forward-to-a-colleague signup: the brief gets passed around internally, and
+    # without this line those readers have no way to subscribe themselves.
+    sub_url = cfg.get("subscribe_url", "")
+    sub_line = ""
+    if sub_url.startswith("http"):
+        sub_line = (f'{_esc(cfg.get("subscribe_text", "Was this forwarded to you? Get your own brief"))} '
+                    f'<a href="{_esc(sub_url)}" style="color:#0b66c2;">here</a>.<br>')
     footer = (f'<p style="margin:18px 0 0;font-family:{_FONT};font-size:12px;line-height:18px;'
-              f'color:#888;">{sender}, {company}<br>{addr}<br>'
+              f'color:#888;">{sub_line}{sender}, {company}<br>{addr}<br>'
               f'<a href="{_esc(unsub)}" style="color:#888;">Unsubscribe</a></p>')
 
     return (f'<!DOCTYPE html><html><head><meta charset="utf-8">'

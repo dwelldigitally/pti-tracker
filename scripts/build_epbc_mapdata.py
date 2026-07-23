@@ -212,12 +212,60 @@ def main():
         })
     categories.sort(key=lambda c: -c["programCount"])
 
+    # ── FULL footprint (Institute-mode "look up a college") ──────────────────
+    # Unlike byCategory, this keeps EVERY program/credential tier (incl. degrees)
+    # so a public college's complete offering is visible when looked up directly.
+    # It is footprint-only — it never feeds the competitor medians.
+    foot = {}   # inst_guid -> {name, campuses: {campus_guid: {...}}}
+    for p in programs:
+        dom, intl = parse_tuition(p.get("tuition"))
+        entry = {
+            "program": p.get("program"),
+            "domestic": dom, "intl": intl,
+            "credential": p.get("credentials") or None,
+        }
+        cguids = p.get("campus_guids") or []
+        if not cguids:
+            cguids = [c.get("guid") for c in next(
+                (i.get("campuses") or [] for i in institutions if i.get("guid") == p.get("institution_guid")), [])
+                if c.get("guid")]
+        for cg in cguids:
+            camp = campus_by_guid.get(cg)
+            if not camp:
+                continue
+            inst = foot.setdefault(camp["inst_guid"], {"name": camp["school"], "campuses": {}})
+            cm = inst["campuses"].setdefault(cg, {
+                "institutionNum": camp["inst_guid"], "school": camp["school"],
+                "city": camp["city"], "street": camp["street"],
+                "lat": camp["lat"], "lng": camp["lng"], "isPublic": True, "programs": [],
+            })
+            if not any(x["program"] == entry["program"] for x in cm["programs"]):
+                cm["programs"].append(entry)
+
+    by_institution = {}
+    foot_schools = []
+    for guid, inst in foot.items():
+        camps = list(inst["campuses"].values())
+        for cm in camps:
+            cm["medianDomestic"] = median([x["domestic"] for x in cm["programs"]])
+        by_institution[guid] = {"name": inst["name"], "isPublic": True, "campuses": camps}
+        foot_schools.append({
+            "id": guid, "name": inst["name"], "isPublic": True,
+            "cities": sorted({cm["city"] for cm in camps if cm.get("city")}),
+            "programCount": len({pr["program"] for cm in camps for pr in cm["programs"]}),
+            "campusCount": len(camps),
+        })
+    foot_schools.sort(key=lambda s: s["name"])
+
     out = {
         "generatedAt": snap.name.replace("epbc-", ""),
         "source": "EducationPlannerBC (public post-secondary)",
-        "schools": [{"id": k, "name": v, "isPublic": True} for k, v in sorted(schools.items(), key=lambda kv: kv[1])],
+        # picker list = ALL public institutions (full footprint), not just those
+        # with a career-tier competing program
+        "schools": foot_schools,
         "categories": categories,
         "byCategory": by_category,
+        "byInstitution": by_institution,
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

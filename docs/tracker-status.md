@@ -93,6 +93,28 @@ Content rebalanced: ALL competitor moves shown, news cut to 2 (was flooding 58 v
    tushar@learnlynk.ca, add learnlynk.ca) for Gmail reputation/spam-rate.
 4. Weekly cadence still the model: scan → diff → draft → QA → send only ≥3-change briefs.
 
+---
+
+## UPDATE 2026-07-08 — weekly issue sent
+
+### Run result
+- Ran `scripts/run_weekly.py --date 2026-07-08` with UTF-8 console output enabled on Windows.
+- New PTIRU snapshot loaded: `2026-07-08`, diffed against `2026-06-23`.
+- Diff found **83 material changes**; `diff.py` also suppressed 12 implausible tuition changes above the 30% guardrail.
+- Draft assembled **294 payloads**: **191 sendable**, **103 too thin** under the >=3-change threshold.
+- QA gate: `scripts/qa_briefs.py` checked **191 sendable briefs across 53 schools**, with **0 errors** and **0 warnings**.
+
+### Send split
+- Initial conservative pass sent one contact per school, then the run was expanded to all sendable contacts because the operating rule is the >=3 genuine-change threshold, not one-contact-per-school.
+- Sent all remaining non-Microsoft contacts via Resend with `send.py --plain --send --exclude-provider microsoft`.
+- Sent all remaining Microsoft contacts via Google Workspace with `send_gmail.py --send --provider microsoft`.
+- Final sent-log count for `data/sent/2026-07-08.json`: **191 contacts**, matching all sendable payloads.
+- WCC was included in the expanded Microsoft/Gmail pass: **14 `@wcc.ca` contacts** logged.
+
+### Post-send cleanup
+- Ran `scripts/email_stats.py`: early Resend webhook showed delivered events and bounce events.
+- Ran `scripts/sync_bounces.py`: marked hard-bounced subscriber rows so future drafts exclude them.
+
 ## Phase 2 (post-launch)
 - Evergreen modules: tuition benchmark ("where you rank") + renewal watch — so quiet-but-good-fit schools still get value. (Pure queries; data exists: tuition + cert_expiry.)
 - Niche-segment intel ESL/hospitality want (IRCC/study-permit/PAL caps, Languages Canada) — bigger build.
