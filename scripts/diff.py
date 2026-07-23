@@ -91,15 +91,30 @@ def fetch_enforcement(db: Backend, date: str) -> dict:
     return {(r["institution_num"], r["event_key"]): r for r in rows}
 
 
+def _city_presence(d: dict) -> set:
+    """(institution_num, city) pairs — which schools operate in which cities."""
+    return {(v["institution_num"], (v.get("city") or "").strip().lower()) for v in d.values()}
+
+
 def diff_institutions(old: dict, new: dict) -> list[dict]:
     changes = []
     # institution_num sets tell us whether a new/removed campus belongs to a
     # school we already knew (campus event) or a brand-new/departed school.
     old_nums = {o["institution_num"] for o in old.values()}
     new_nums = {n["institution_num"] for n in new.values()}
+    # A school with several locations in ONE city that opens/closes one of them has
+    # not entered or left that market. Saying "Closed its Surrey campus" while three
+    # Surrey locations remain is flatly false — and a false fact to a director costs
+    # the whole newsletter its credibility. So campus events only fire when the
+    # school's presence in that CITY actually starts or ends.
+    old_cities = _city_presence(old)
+    new_cities = _city_presence(new)
     for loc, n in new.items():
         if loc not in old:
             if n["institution_num"] in old_nums:
+                city_key = (n["institution_num"], (n.get("city") or "").strip().lower())
+                if city_key in old_cities:
+                    continue  # already operated in this city — a relocation, not market entry
                 changes.append(_change(n, "new_campus",
                                        f"Opened a new campus in {n['city']}" if n.get("city")
                                        else "Opened a new campus"))
@@ -125,6 +140,9 @@ def diff_institutions(old: dict, new: dict) -> list[dict]:
     for loc, o in old.items():
         if loc not in new:
             if o["institution_num"] in new_nums:
+                city_key = (o["institution_num"], (o.get("city") or "").strip().lower())
+                if city_key in new_cities:
+                    continue  # still operates in this city — a consolidation, not an exit
                 changes.append(_change(o, "closed_campus",
                                        f"Closed its {o['city']} campus" if o.get("city")
                                        else "Closed a campus"))
