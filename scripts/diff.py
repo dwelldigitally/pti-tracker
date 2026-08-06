@@ -176,9 +176,12 @@ def diff_programs(old: dict, new: dict, inst_by_num: dict) -> list[dict]:
     for key, n in new.items():
         num, _pid = key
         if key not in old:
-            changes.append(_prog_change(num, inst_by_num, "new_program",
-                                        f"New program: {n['program_name']} ({n['credential'] or 'n/a'})",
-                                        cip=n.get("cip")))
+            # Credential is sometimes the literal string 'None'/'null' in the source —
+            # don't render "(None)". Omit the parenthetical when there's no real credential.
+            cred = (n.get("credential") or "").strip()
+            cred = "" if cred.lower() in ("none", "null", "n/a") else cred
+            label = f"New program: {n['program_name']}" + (f" ({cred})" if cred else "")
+            changes.append(_prog_change(num, inst_by_num, "new_program", label, cip=n.get("cip")))
             continue
         o = old[key]
         # Merge domestic + international into ONE change per program, so a program

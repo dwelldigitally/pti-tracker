@@ -38,7 +38,7 @@ def main() -> None:
         "send.py", "--plain", "--send", "--exclude-provider", "microsoft")
     run("2/2 — Microsoft schools via Google Workspace",
         "send_gmail.py", "--send", "--provider", "microsoft")
-    print("\n✓ Issue sent. Check tushar@learnlynk.ca over the next day for replies/bounces.")
+    print("\n[done] Issue sent. Check tushar@learnlynk.ca over the next day for replies/bounces.")
 
 
 if __name__ == "__main__":
