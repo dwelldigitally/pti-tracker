@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LearnLynk — Product Overview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#12864F; --green-deep:#0A3B29; --teal:#0E7C6B;
+  --ink:#0A0A0B; --muted:#5B6560; --muted-dk:#B7C3BC;
+  --cream:#F1EEE4; --mint:#ECF3EE; --paper:#ffffff;
+  --amber:#B45309;
+  --line:#E4E7E3; --line-dk:rgba(255,255,255,.14);
+  --font:'Plus Jakarta Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:var(--font);color:var(--ink);background:#000;-webkit-font-smoothing:antialiased}
+.deck{height:100vh;height:100dvh;overflow-y:scroll;scroll-snap-type:y mandatory;scroll-behavior:smooth}
+.slide{position:relative;height:100vh;height:100dvh;overflow:hidden;scroll-snap-align:start;display:flex;flex-direction:column;
+  padding:clamp(1.6rem,3vh,2.6rem) clamp(2rem,5.6vw,5.6rem) clamp(1rem,2.2vh,1.6rem);}
+.body{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:center;overflow:hidden;padding-top:clamp(2rem,5vh,3.4rem)}
+.foot{flex:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:clamp(.64rem,.85vw,.78rem);
+  color:var(--muted);border-top:1px solid var(--line);padding-top:.75rem;margin-top:.6rem}
+.paper{background:var(--paper)} .mint{background:var(--mint)} .cream{background:var(--cream)}
+.dark{background:var(--ink);color:#fff} .greenbg{background:var(--green-deep);color:#fff}
+.dark .foot,.greenbg .foot{color:var(--muted-dk);border-top:1px solid var(--line-dk)}
+.logo{height:clamp(19px,2.1vw,25px);width:auto;position:absolute;top:clamp(1.5rem,3vh,2.2rem);left:clamp(2rem,5.6vw,5.6rem);z-index:3}
+.dark .logo,.greenbg .logo{filter:brightness(0) invert(1)}
+.tagline{position:absolute;top:clamp(1.55rem,3vh,2.25rem);right:clamp(2rem,5.6vw,5.6rem);font-size:clamp(.66rem,.9vw,.8rem);
+  font-weight:600;color:var(--muted)}
+.dark .tagline,.greenbg .tagline{color:var(--muted-dk)}
+.kicker{font-size:clamp(.66rem,.88vw,.78rem);font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--green);
+  margin-bottom:clamp(.7rem,1.6vh,1.1rem);display:flex;align-items:center;gap:.6rem}
+.kicker::before{content:"";width:20px;height:2px;background:var(--green);flex:none}
+.dark .kicker,.greenbg .kicker{color:#7BE0A8}.dark .kicker::before,.greenbg .kicker::before{background:#7BE0A8}
+h1{font-weight:800;line-height:1.03;letter-spacing:-.03em;font-size:clamp(2rem,4.7vw,4rem)}
+h1 .g{color:var(--green)}.dark h1 .g,.greenbg h1 .g{color:#5FD996}
+h2{font-weight:800;line-height:1.08;letter-spacing:-.02em;font-size:clamp(1.5rem,3.1vw,2.45rem);max-width:24ch}
+h2 .g{color:var(--green)}
+.sub{font-weight:500;font-size:clamp(.98rem,1.4vw,1.24rem);color:var(--muted);max-width:46ch;margin-top:.9rem;line-height:1.45}
+.dark .sub,.greenbg .sub{color:var(--muted-dk)}
+.lead{font-size:clamp(.98rem,1.25vw,1.15rem);line-height:1.5;max-width:48ch;color:var(--muted)}
+.dark .lead,.greenbg .lead{color:var(--muted-dk)}
+.rows{margin-top:clamp(.9rem,2vh,1.4rem);display:flex;flex-direction:column;gap:clamp(.42rem,1vh,.75rem);max-width:66ch}
+.row{display:flex;gap:.8rem;align-items:flex-start;font-size:clamp(.86rem,1.08vw,1.02rem);line-height:1.35}
+.row .mk{flex:none;width:1.5em;height:1.5em;border-radius:7px;display:grid;place-items:center;background:rgba(18,134,79,.12);
+  color:var(--green);font-size:.7em;font-weight:800;margin-top:.1em}
+.row.warn .mk{background:rgba(180,83,9,.12);color:var(--amber)}
+.row b{font-weight:700}
+.split{display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(1.6rem,3.4vw,3.2rem);align-items:center;width:100%}
+.split>div{min-width:0}
+.shot{border-radius:13px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:0 26px 55px -26px rgba(10,10,11,.32)}
+.shot .bar{height:26px;background:#F3F4F2;display:flex;align-items:center;gap:6px;padding:0 11px;border-bottom:1px solid var(--line)}
+.shot .bar i{width:8px;height:8px;border-radius:50%;background:#D3D6D1}
+.shot img{display:block;width:100%;height:auto;max-height:50vh;object-fit:cover;object-position:top}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:clamp(1rem,2.2vh,1.5rem);max-width:76ch}
+.tag{font-size:clamp(.74rem,.92vw,.88rem);font-weight:600;color:var(--green);background:#fff;border:1px solid var(--line);
+  padding:.4em .85em;border-radius:999px}
+.mint .tag,.cream .tag{background:#fff}
+.big{margin-top:clamp(1rem,2.2vh,1.5rem);font-weight:500;font-size:clamp(1rem,1.3vw,1.2rem);line-height:1.5;color:var(--ink);max-width:58ch}
+.big b{color:var(--green);font-weight:700}
+.pill{display:inline-flex;align-items:center;gap:.5rem;margin-top:clamp(1rem,2.2vh,1.6rem);align-self:flex-start;background:var(--green);
+  color:#fff;font-weight:700;font-size:clamp(.96rem,1.2vw,1.1rem);padding:.8em 1.5em;border-radius:999px;text-decoration:none}
+.contact{margin-top:clamp(1rem,2.4vh,1.6rem);font-size:clamp(.88rem,1.1vw,1.02rem);color:var(--muted-dk);line-height:1.7}
+.contact b{color:#fff;font-weight:700}
+.progress{position:fixed;top:0;left:0;height:3px;background:var(--green);width:0;z-index:50;transition:width .2s}
+.hint{position:fixed;bottom:14px;right:16px;font-size:.7rem;color:var(--muted);opacity:.5;z-index:40}
+@media (max-width:820px){.split{grid-template-columns:1fr}h2{max-width:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.deck{scroll-behavior:auto}}
+@media print{@page{size:1280px 720px;margin:0}html,body{background:#fff}.deck{height:auto;overflow:visible;scroll-snap-type:none}
+  .slide{height:720px;width:1280px;page-break-after:always;break-after:page}.progress,.hint{display:none!important}}
+</style>
+</head>
+<body>
+<div class="progress" id="prog"></div>
+<main class="deck" id="deck">
+
+  <!-- 1 · COVER -->
+  <section class="slide greenbg">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <p class="kicker">Product overview</p>
+      <h1>One platform to run<br>the <span class="g">institution.</span></h1>
+      <p class="sub">Admissions, AI, enrolment, contracts, payments, records, communications and compliance — for private colleges and career institutes.</p>
+    </div>
+    <div class="foot"><span>SummitView Tech Inc. — operating as LearnLynk</span><span>learnlynk.ca · July 2026</span></div>
+  </section>
+
+  <!-- 2 · PLATFORM MAP -->
+  <section class="slide paper">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <p class="kicker">The platform at a glance</p>
+      <h2>Every module, one student record.</h2>
+      <div class="tags">
+        <span class="tag">AI Voice Agents</span><span class="tag">AI Chatbot</span><span class="tag">Admissions CRM</span>
+        <span class="tag">Application Form Builder</span><span class="tag">Offer Letters (LOA)</span><span class="tag">Contracts &amp; E-Sign</span>
+        <span class="tag">Marketing &amp; Broadcasts</span><span class="tag">Communications Inbox</span><span class="tag">Student Portal</span>
+        <span class="tag">Student Records</span><span class="tag">Academic Operations</span><span class="tag">Attendance &amp; Grading</span>
+        <span class="tag">Payments &amp; Finance</span><span class="tag">Recruiter Portal</span><span class="tag">Workflow Automation</span>
+        <span class="tag">Report Builder</span><span class="tag">Compliance &amp; Audit</span><span class="tag">Integrations</span>
+      </div>
+      <p class="big">Every module reads and writes the <b>same student record</b> — from first inquiry to graduation. No re-keying, no syncing separate tools, no data trapped in one person's inbox.</p>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>2 / 20</span></div>
+  </section>
+
+  <!-- 3 · AI SUITE -->
+  <section class="slide mint">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <p class="kicker">The AI suite</p>
+      <h2>AI that works your inquiries around the clock.</h2>
+      <div class="rows">
+        <div class="row"><span class="mk">✓</span><span class="t"><b>AI Voice Agents (English)</b> — answer inquiry calls, qualify interest, and book follow-ups day or night.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>AI Website Chatbot</b> — engages visitors on your site, answers program questions, and captures the lead.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Agent Builder &amp; Workbench</b> — configure what your AI agents say, know, and are allowed to do.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>AI Template Assistant</b> — drafts emails and documents from your templates.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>AI Analytics &amp; Usage</b> — see every AI conversation, what it did, and what it handed to your team.</span></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>3 / 20</span></div>
+  </section>
+
+  <!-- 4 · ADMISSIONS CRM -->
+  <section class="slide paper">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <div class="split">
+        <div>
+          <p class="kicker">Admissions CRM</p>
+          <h2>Every lead worked, nothing lost.</h2>
+          <div class="rows">
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Lead capture</b> — web forms, ads, chat and email land automatically; bulk CSV/Excel import.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Lead routing &amp; SLA rules</b> — by program, territory, source or round-robin, with response-time targets.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Lead scoring</b> — prioritize by engagement and fit.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Duplicate detection &amp; merge</b> — one clean record per person.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Pipelines, saved views &amp; tasks</b> — every follow-up has an owner and a date.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Intake management</b> — plan and fill each intake, program by program.</span></div>
+          </div>
+        </div>
+        <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="deck-assets/screens/crm-leads.png" alt="LearnLynk leads pipeline"></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>4 / 20</span></div>
+  </section>
+
+  <!-- 5 · APPLICATIONS & FORM BUILDER -->
+  <section class="slide mint">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <div class="split">
+        <div>
+          <p class="kicker">Applications &amp; form builder</p>
+          <h2>Build your application once — students finish it.</h2>
+          <div class="rows">
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Application Form Builder</b> — design your own application per program, no developer needed.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Save &amp; resume</b> — any device, progress kept, plain-language validation as students type.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Document upload</b> — required vs optional, live statuses, application fee collected inside.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Review queue</b> — complete applications surface automatically for a decision.</span></div>
+          </div>
+        </div>
+        <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="deck-assets/screens/form-builder.png" alt="LearnLynk application form builder"></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>5 / 20</span></div>
+  </section>
+
+  <!-- 6 · DECISIONS & LOA -->
+  <section class="slide paper">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <div class="split">
+        <div>
+          <p class="kicker">Decisions &amp; offer letters</p>
+          <h2>From "complete" to enrolled — in clicks.</h2>
+          <div class="rows">
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Decision workflow</b> — admit, conditional, waitlist or deny, with reason codes.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Letters of Acceptance (LOA)</b> — official offer letters from your templates, merged with program, term and conditions.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>One-click conversion</b> — deposited applicant becomes enrolled student, history carried over.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Student IDs issued automatically</b> — your format, duplicate-guarded.</span></div>
+          </div>
+        </div>
+        <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="deck-assets/screens/loa-letters.png" alt="LearnLynk Letters of Acceptance"></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>6 / 20</span></div>
+  </section>
+
+  <!-- 7 · CONTRACTS & E-SIGN -->
+  <section class="slide mint">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <div class="split">
+        <div>
+          <p class="kicker">Contracts &amp; e-signing</p>
+          <h2>Compliant contracts, signed in-platform.</h2>
+          <div class="rows">
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Document template engine</b> — enrolment contracts and official documents generated per program.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Refund schedules built in</b> — calculated to the BC provincial minimum.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Disclosures attached automatically</b> — the same way, every time.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Built-in e-signing</b> — no separate Adobe/DocuSign step; students see the full document before signing.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Audit trail</b> — every generation and signature time-stamped.</span></div>
+          </div>
+        </div>
+        <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="deck-assets/app-overview.png" alt="LearnLynk enrolment contract"></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>7 / 20</span></div>
+  </section>
+
+  <!-- 8 · MARKETING -->
+  <section class="slide paper">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <p class="kicker">Marketing &amp; campaigns</p>
+      <h2>Fill intakes, not just inboxes.</h2>
+      <div class="rows">
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Broadcasts</b> — send to 1,000+ recipients with live progress, previews and test sends.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Audiences &amp; segments</b> — target by program, intake, stage, source or behaviour.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Events</b> — open houses and info sessions managed in-platform.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Website tracking &amp; attribution</b> — see which channels and campaigns actually produce enrolments.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Opt-outs enforced automatically</b> — CASL-safe suppression on every send.</span></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>8 / 20</span></div>
+  </section>
+
+  <!-- 9 · COMMUNICATIONS -->
+  <section class="slide mint">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <p class="kicker">Communications</p>
+      <h2>Email, text and calls — logged to the record.</h2>
+      <div class="rows">
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Unified inbox</b> — team communications in one place instead of personal mailboxes.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Email &amp; SMS from the record</b> — logged to the timeline with delivery and open status.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Calls &amp; call log</b> — including what the AI voice agent handled.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Outlook / Microsoft 365 integration</b> — email and calendar surfaced inside LearnLynk.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Delivery outcomes dashboard</b> — sent, delivered, bounced, failed; aggregate and per-recipient.</span></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>9 / 20</span></div>
+  </section>
+
+  <!-- 10 · STUDENT PORTAL -->
+  <section class="slide paper">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <div class="split">
+        <div>
+          <p class="kicker">Student portal</p>
+          <h2>Students see everything — and serve themselves.</h2>
+          <div class="rows">
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Next-steps checklist</b> — statuses and deadlines, each linked to where it's completed.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Schedule, grades, attendance &amp; money</b> — one place, incl. installment plans and T2202 downloads.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Self-service documents</b> — request transcripts and letters; holds explained in plain language.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Advisor messaging</b> — full thread in the portal, works on a phone.</span></div>
+          </div>
+        </div>
+        <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="deck-assets/screens/student-dashboard.png" alt="LearnLynk student portal"></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>10 / 20</span></div>
+  </section>
+
+  <!-- 11 · STUDENT RECORDS -->
+  <section class="slide mint">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <div class="split">
+        <div>
+          <p class="kicker">Student records</p>
+          <h2>One canonical record per student.</h2>
+          <div class="rows">
+            <div class="row"><span class="mk">✓</span><span class="t"><b>The single student record</b> — identity, academics, documents, money and history in one place.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Holds engine</b> — type, reason, owning office, and what each hold blocks.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Withdrawals, LOA &amp; graduation queue</b> — lifecycle through to completion, with credit transfer.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Document vault</b> — every file categorized, previewable, and tied to the student.</span></div>
+          </div>
+        </div>
+        <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="deck-assets/screens/students.png" alt="LearnLynk student records"></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>11 / 20</span></div>
+  </section>
+
+  <!-- 12 · ACADEMIC OPERATIONS -->
+  <section class="slide paper">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <p class="kicker">Academic operations</p>
+      <h2>Terms, courses, cohorts — under control.</h2>
+      <div class="rows">
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Academic terms &amp; course catalog</b> — with version history; the past never gets rewritten.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Sections, capacity &amp; waitlists</b> — over-enrolment blocked, live seat counts.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Cohorts in bulk</b> — enrol, move or withdraw whole cohorts in one audited action.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Scheduling hub, rooms &amp; facilities</b> — instructor and room assignment with capacity checks.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Practicum placements</b> — track placements for practicum-based programs.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Entry requirements</b> — defined per program and enforced at admission.</span></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>12 / 20</span></div>
+  </section>
+
+  <!-- 13 · ATTENDANCE & GRADING -->
+  <section class="slide mint">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <p class="kicker">Attendance &amp; grading</p>
+      <h2>Instructor work in minutes, not evenings.</h2>
+      <div class="rows">
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Attendance dashboard &amp; entry</b> — "mark all present," fix exceptions, notes per student, hybrid tracking.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Grade entry</b> — scale-validated, drafts saved, blank never becomes zero.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Grade lifecycle</b> — posted grades lock; changes go through an approval workflow with reasons.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>At-risk flags</b> — low grades, absences and inactivity surface on the roster with the reason.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Full audit trail</b> — who changed what, when, on every grade.</span></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>13 / 20</span></div>
+  </section>
+
+  <!-- 14 · PAYMENTS & FINANCE -->
+  <section class="slide paper">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <div class="split">
+        <div>
+          <p class="kicker">Payments &amp; finance</p>
+          <h2>Every dollar tied to a student record.</h2>
+          <div class="rows">
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Payment plans</b> — installments with amounts, due dates and statuses, per program and student type.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Finance queue &amp; reconciliation</b> — what needs action; gateway mismatches surface automatically.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Refund tracking</b> — requested → approved → sent, visible to the student too.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>T2202 tax forms</b> — official PDFs, re-runnable and amendable; no year-end scramble.</span></div>
+          </div>
+        </div>
+        <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="deck-assets/screens/payment-plans.png" alt="LearnLynk payment plans"></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>14 / 20</span></div>
+  </section>
+
+  <!-- 15 · RECRUITER NETWORK -->
+  <section class="slide mint">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <p class="kicker">Recruiter &amp; agent network</p>
+      <h2>Your international agents, on your platform.</h2>
+      <div class="rows">
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Recruiter portal</b> — agents submit and track applications in your system, not over email.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Agency management</b> — agencies, sub-agents and their students, organized and scoped.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Scoped access</b> — a recruiter sees only their own students, never your whole pipeline.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Application visibility</b> — agents see status without phoning your admissions team.</span></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>15 / 20</span></div>
+  </section>
+
+  <!-- 16 · AUTOMATION -->
+  <section class="slide paper">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <div class="split">
+        <div>
+          <p class="kicker">Automation</p>
+          <h2>The busywork runs itself.</h2>
+          <div class="rows">
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Workflow builder</b> — trigger actions off events: new lead, signed contract, missed payment.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Program journeys &amp; playbooks</b> — staged sequences that walk each student from applicant to enrolled.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Automatic reminders</b> — missing documents, unsigned contracts, deadlines; no human has to remember.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Scheduled reports</b> — recurring reports emailed automatically.</span></div>
+          </div>
+        </div>
+        <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="deck-assets/screens/workflows.png" alt="LearnLynk automation hub"></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>16 / 20</span></div>
+  </section>
+
+  <!-- 17 · REPORTING -->
+  <section class="slide mint">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <div class="split">
+        <div>
+          <p class="kicker">Reporting &amp; analytics</p>
+          <h2>Leadership sees the whole funnel.</h2>
+          <div class="rows">
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Report builder</b> — build and save your own reports across leads, students and finance.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Pipeline &amp; conversion dashboards</b> — by source, program, stage, owner.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Advisor performance</b> — leads worked, response vs SLA, conversions.</span></div>
+            <div class="row"><span class="mk">✓</span><span class="t"><b>Multi-campus in one view</b> — compare locations without merging spreadsheets.</span></div>
+          </div>
+        </div>
+        <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="deck-assets/reports.png" alt="LearnLynk reporting"></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>17 / 20</span></div>
+  </section>
+
+  <!-- 18 · COMPLIANCE & SECURITY -->
+  <section class="slide paper">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <p class="kicker">Compliance, audit &amp; security</p>
+      <h2>Audit-ready by default, not by scramble.</h2>
+      <div class="rows">
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Regulatory submissions from live data</b> — PTIB, government FTE, T2202, IRCC/DLI — with history and snapshots.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Audit trails everywhere</b> — grades, records, merges, sends and destructive actions, time-stamped.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Privacy requests</b> — export one student's complete data across all modules.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Roles &amp; permissions + SSO</b> — staff see only their scope; single sign-on for staff.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Multi-campus, strict isolation</b> — locations under one roof; your data architecturally separated from every other institution's.</span></div>
+        <div class="row"><span class="mk">✓</span><span class="t"><b>Proof in practice</b> — a BC college on LearnLynk cut post-enrolment compliance issues from ~20% to under 5%.</span></div>
+      </div>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>18 / 20</span></div>
+  </section>
+
+  <!-- 19 · INTEGRATIONS -->
+  <section class="slide cream">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <p class="kicker">Integrations</p>
+      <h2>Connects to the tools you already run.</h2>
+      <div class="tags">
+        <span class="tag">Moneris · payments</span><span class="tag">Twilio · SMS &amp; voice</span><span class="tag">Microsoft 365 · email &amp; calendar</span>
+        <span class="tag">Moodle · LMS</span><span class="tag">T2202 · tax forms</span><span class="tag">CSV / Excel import &amp; export</span>
+      </div>
+      <p class="big">LearnLynk sits on top of your existing stack and connects it — <b>we don't force a rip-and-replace.</b> Additional integrations are scoped per institution during onboarding.</p>
+    </div>
+    <div class="foot"><span>LearnLynk · Product Overview</span><span>19 / 20</span></div>
+  </section>
+
+  <!-- 20 · CLOSE -->
+  <section class="slide greenbg">
+    <img class="logo" src="deck-assets/learnlynk-logo-green.png" alt="LearnLynk">
+    <div class="body">
+      <p class="kicker">See it live</p>
+      <h1>Run your institution<br>on <span class="g">one platform.</span></h1>
+      <div class="contact">
+        <b>Tushar Malhotra</b> · LearnLynk<br>
+        Book a 30-minute demo: <b>app.lemcal.com/@tushar/30-minutes</b><br>
+        tushar@learnlynk.ca · learnlynk.ca
+      </div>
+      <a class="pill" href="https://app.lemcal.com/@tushar/30-minutes">Book a demo →</a>
+    </div>
+    <div class="foot"><span>SummitView Tech Inc. — operating as LearnLynk</span><span>20 / 20</span></div>
+  </section>
+
+</main>
+<div class="hint">scroll ↓</div>
+<script>
+const deck=document.getElementById('deck'),prog=document.getElementById('prog');
+deck.addEventListener('scroll',()=>{const m=deck.scrollHeight-deck.clientHeight;prog.style.width=(m>0?deck.scrollTop/m*100:0)+'%'},{passive:true});
+</script>
+</body>
+</html>

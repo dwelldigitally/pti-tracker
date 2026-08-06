@@ -73,3 +73,63 @@ HANDOVER.md              Full context, history, goals, open issues. Read this fi
 - Generating content (openers, briefs, newsletter drafts) is done **on the founder's Claude plan** (no separate paid API needed) — Claude is the LLM.
 - Reuse the existing PTIRU pull approach (Playwright against the live directory endpoints) and the existing detection scripts; don't rebuild from scratch.
 - Keep the accuracy discipline above in every director-facing artifact.
+
+---
+
+# 🎯 SALES HQ — the single home for all sales activity (added 2026-08-06)
+
+**This directory is now the ONE place to run sales from.** Everything that used to be split between the `learnlynk` product repo and here now lives here. Do NOT do sales work in the `learnlynk` code repo — that's the product; this is the go-to-market.
+
+## The master database — there is only one
+**`data/pti-tracker.db`** is the master. Tables: `institutions`, `people`, `programs`, `leads`, `tech_signals`, `enforcement`, `segments`, `snapshots`, and now **`outreach_activity`** (the cross-channel ledger). If anyone asks "where's the sales database", it's this file. Nothing competes with it.
+
+## The activity ledger — log EVERY touch (the anti-memory-loss rule)
+The whole reason this HQ exists: know exactly what's been sent to each institution, across every channel. That lives in the `outreach_activity` table and renders to **`sales/ACTIVITY-LEDGER.md`**.
+
+- **Read `sales/ACTIVITY-LEDGER.md` at the start of any sales session** — it's the state of play (25 active institutions, stages, last touch, channels).
+- **After ANY outreach action** (send an email, book a demo, get a reply, send a deck, LinkedIn message), log it immediately:
+  ```
+  python sales/ledger.py add "College Name" "Contact" <channel> <action> "what happened" YYYY-MM-DD <stage>
+  ```
+  channels: `newsletter lemlist gmail linkedin deck meeting phone note` ·
+  actions: `sent replied opened booked demo proposal interested not_interested unsubscribed in_progress won lost` ·
+  stages: `prospect engaged demo proposal pilot won dead`
+- **Regenerate the report** after logging: `python sales/ledger.py report`
+- **Pull one college's history:** `python sales/ledger.py show "Focus"`
+- **Newsletter sends auto-ingest** from `data/sent/*.json`: `python sales/ledger.py ingest-newsletter`
+
+If you finish a sales session without logging what you did to the ledger, the memory is lost — that's the exact failure this HQ was built to end.
+
+## Channel inventory — where each sales channel connects
+| Channel | How it connects | Where it's tracked |
+|---|---|---|
+| **Industry newsletter** | this repo's tracker engine (`scripts/`, `data/sent/*.json`) | ledger `channel=newsletter` (auto-ingest) |
+| **lemlist** (cold email + LinkedIn campaigns) | lemlist MCP connector (session-level) | ledger `channel=lemlist` / `linkedin` — log manually |
+| **Gmail** (tushar@learnlynk.ca personal replies) | Gmail MCP connector (session-level) — DRAFT-ONLY, no send | ledger `channel=gmail` — log manually |
+| **LinkedIn** (personal DMs) | manual / lemlist | ledger `channel=linkedin` |
+| **Decks/proposals** | `sales/decks/` | ledger `channel=deck` |
+| **Supabase** (product demo tenant) | supabase MCP in `.mcp.json` | product, not sales |
+
+> lemlist & Gmail are **user-level MCP connectors** — they work in a session here without repo config. Only supabase is pinned in `.mcp.json`.
+
+## sales/ folder map
+```
+sales/
+├── ACTIVITY-LEDGER.md     ← generated per-institution tracker (read first, regenerate after edits)
+├── ledger.py              ← log activity + render the ledger (init / add / ingest-newsletter / report / show)
+├── seed_active.py         ← re-seeds the active deals (idempotent; run once after DB moves)
+├── prospects/             ← per-institution briefs: PROSPECT-ETON, PROSPECT-FOCUS, MEETING-PREP-EXCEL, PROSPECT-ANALYSIS
+├── decks/                 ← client decks (HTML+PDF): Eton, Focus, LCC, Product-Overview
+│   ├── assets/            ← logo + 34 real product screenshots (deck-assets)
+│   └── archive/           ← superseded decks (Compliance-Overview)
+├── campaigns/             ← lemlist: LEMLIST-AUDIT, OUTREACH-SEQUENCE, MERGED-DIRECT-SEQUENCE, DIRECT-V2-SCRUB
+├── strategy/              ← SALES-STRATEGY, PILOT-OFFER-ONEPAGER, DEMO-AND-CLOSE-SCRIPT, LEARNLYNK-TODO
+└── emails/                ← drafted emails (email-sukhmani)
+```
+Lead lists live in `data/leads/` (master-leads.csv, lemlist-import.csv, freetools-clean.csv, LEARNLYNK-TARGET-LIST.csv).
+
+## ⚠️ Pricing — ONE source of truth needed
+This file's header says **$5/active student/month**; the Direct-v2 campaign and the LCC/Excel verbal quotes use **$4/active student/month (~50% below competitors), $200/mo min, 3-month free pilot**. These disagree. **Pick one and make every artifact match** (deck slide 13, one-pagers, campaign email 3, this CLAUDE.md). Until reconciled, treat **$4/student/mo** as current (it's what live prospects were quoted).
+
+## Deal state at handoff (2026-08-06)
+Hot: **Excel** (mgmt deck sent, incumbents classTrack+HubSpot), **Focus** (deck+follow-up sent), **LCC/ISS** (demo in motion), **Eton** (demo/compliance). Warm booking-nudges out: **CCPA/Erin, Cambria/Varun, Vancouver Acting/Scott** (Gmail drafts ready to send), **Cheikh, James, Supneet, Lee-Ann** (LinkedIn). Open levers: launch scrubbed **Direct-v2** (32 leads, see campaigns/DIRECT-V2-SCRUB.md), fix lemlist 0-clicks, unblock LinkedIn throttle. Full detail: `sales/ACTIVITY-LEDGER.md`.
