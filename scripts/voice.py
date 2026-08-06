@@ -111,9 +111,9 @@ def regulatory_copy(item: dict) -> tuple[str, str, str]:
     s = item.get("summary", "")
     who = item.get("title", "A BC institution")
     low = s.lower()
-    if "penalty" in low or "enforcement" in low:
+    if any(w in low for w in ("penalty", "enforcement", "compliance order", "suspension", "cancellation", "undertaking")):
         return ("Regulator on the move.", s, "Compliance is back in the spotlight this week.")
-    if "closure" in low or "cancel" in low:
+    if "closure" in low or "cancel" in low or "no longer a certified" in low:
         return ("One fewer competitor.", f"{who} — {s}", "The market just shifted. Are you ready to absorb the demand?")
     return ("Sector update.", f"{who} — {s}", "")
 

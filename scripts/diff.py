@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -91,6 +92,15 @@ def fetch_enforcement(db: Backend, date: str) -> dict:
     return {(r["institution_num"], r["event_key"]): r for r in rows}
 
 
+def _left_registry(cert_type: str, cert_status: str) -> bool:
+    """True when the certificate type/status describes a school that has left the
+    certified registry (no longer certified / previously certified)."""
+    blob = f"{cert_type} {cert_status}".lower()
+    return ("not certified" in blob or "no longer required" in blob
+            or "previously certified" in blob or "previously designated" in blob
+            or "previously registered" in blob)
+
+
 def _city_presence(d: dict) -> set:
     """(institution_num, city) pairs — which schools operate in which cities."""
     return {(v["institution_num"], (v.get("city") or "").strip().lower()) for v in d.values()}
@@ -112,26 +122,34 @@ def diff_institutions(old: dict, new: dict) -> list[dict]:
     for loc, n in new.items():
         if loc not in old:
             if n["institution_num"] in old_nums:
+                if not (n.get("city") or "").strip():
+                    continue  # blank-city row = incomplete registry data, not a confirmed campus
                 city_key = (n["institution_num"], (n.get("city") or "").strip().lower())
                 if city_key in old_cities:
                     continue  # already operated in this city — a relocation, not market entry
-                changes.append(_change(n, "new_campus",
-                                       f"Opened a new campus in {n['city']}" if n.get("city")
-                                       else "Opened a new campus"))
+                changes.append(_change(n, "new_campus", f"Opened a new campus in {n['city']}"))
             else:
                 changes.append(_change(n, "new_institution",
                                        f"New registry entry: {n['name']} ({n['certificate_type']}) in {n['city']}"))
             continue
         o = old[loc]
-        if (o["certificate_type"] or "") != (n["certificate_type"] or ""):
-            changes.append(_change(n, "cert_type_change",
-                                   f"Certificate type: '{o['certificate_type']}' -> '{n['certificate_type']}'",
-                                   before=o["certificate_type"], after=n["certificate_type"]))
-        if (o["certificate_status"] or "") != (n["certificate_status"] or "") \
-                and not _renewal_churn(o["certificate_status"], n["certificate_status"]):
+        o_type, n_type = (o["certificate_type"] or ""), (n["certificate_type"] or "")
+        o_status, n_status = (o["certificate_status"] or ""), (n["certificate_status"] or "")
+        # A school leaving the certified registry flips BOTH type and status to jargon
+        # ('Not Certified - Previously Designated', 'no longer required to be certified').
+        # Report that as ONE plain line, not two confusing ones.
+        if _left_registry(n_type, n_status) and not _left_registry(o_type, o_status):
             changes.append(_change(n, "cert_status_change",
-                                   f"Status: '{o['certificate_status']}' -> '{n['certificate_status']}'",
-                                   before=o["certificate_status"], after=n["certificate_status"]))
+                                   f"No longer a certified BC private institution (was {o_type or 'certified'})"))
+        else:
+            if o_type != n_type:
+                changes.append(_change(n, "cert_type_change",
+                                       f"Certificate type: '{o_type}' -> '{n_type}'",
+                                       before=o_type, after=n_type))
+            if o_status != n_status and not _renewal_churn(o_status, n_status):
+                changes.append(_change(n, "cert_status_change",
+                                       f"Status: '{o_status}' -> '{n_status}'",
+                                       before=o_status, after=n_status))
         pc_o, pc_n = o.get("program_count"), n.get("program_count")
         if pc_o is not None and pc_n is not None and pc_o != pc_n:
             changes.append(_change(n, "program_count_change",
@@ -140,12 +158,12 @@ def diff_institutions(old: dict, new: dict) -> list[dict]:
     for loc, o in old.items():
         if loc not in new:
             if o["institution_num"] in new_nums:
+                if not (o.get("city") or "").strip():
+                    continue  # blank-city row = incomplete registry data, not a confirmed campus
                 city_key = (o["institution_num"], (o.get("city") or "").strip().lower())
                 if city_key in new_cities:
                     continue  # still operates in this city — a consolidation, not an exit
-                changes.append(_change(o, "closed_campus",
-                                       f"Closed its {o['city']} campus" if o.get("city")
-                                       else "Closed a campus"))
+                changes.append(_change(o, "closed_campus", f"Closed its {o['city']} campus"))
             else:
                 changes.append(_change(o, "removed_institution",
                                        f"Left the registry: {o['name']} ({o['certificate_type']}) in {o['city']}"))
@@ -196,6 +214,12 @@ def diff_programs(old: dict, new: dict, inst_by_num: dict) -> list[dict]:
     for key, o in old.items():
         num, _pid = key
         if key not in new:
+            # A school that LEFT the registry (no longer active-certified) shows its
+            # whole program list emptying — but that's a consequence of exiting, not a
+            # competitive move. Reporting "dropped 11 programs" is misleading; the exit
+            # itself (cert_status_change) is the real, single fact. Suppress the drops.
+            if not inst_by_num.get(num, {}).get("is_active_certified", 0):
+                continue
             changes.append(_prog_change(num, inst_by_num, "removed_program",
                                         f"Program removed: {o['program_name']}", cip=o.get("cip")))
     if suppressed:
@@ -258,14 +282,43 @@ def diff_program_locations(old_rows: list[dict], new_rows: list[dict],
     return changes
 
 
+_ENFORCE_CANON = [("administrative penalty", "Administrative Penalty"),
+                  ("compliance order", "Compliance Order"),
+                  ("suspension", "Suspension"), ("cancellation", "Cancellation"),
+                  ("undertaking", "Undertaking")]
+
+
+def _clean_enforcement_type(action_type: str, details: str) -> str:
+    """The PTIRU enforcement scrape leaks link labels ('View the compliance order')
+    into action_type. Strip that junk and map to a canonical action name so the
+    director-facing line reads 'Compliance Order (date)', not scraped anchor text."""
+    at = re.sub(r"(?i)view the [a-z ]+", " ", action_type or "")
+    at = re.sub(r"\s+", " ", at).strip()
+    blob = f"{at} {details or ''}".lower()
+    for kw, label in _ENFORCE_CANON:
+        if kw in blob:
+            return label
+    return at or "Enforcement action"
+
+
 def diff_enforcement(old: dict, new: dict, inst_by_num: dict) -> list[dict]:
-    changes = []
+    changes: list[dict] = []
+    seen: dict = {}   # (num, date, clean_type) -> index; the scrape duplicates rows
     for key, n in new.items():
-        if key not in old:
-            num = n["institution_num"]
-            changes.append(_prog_change(num, inst_by_num, "enforcement_action",
-                f"Enforcement: {n['action_type']} ({n['action_date']})",
-                details=n.get("details")))
+        if key in old:
+            continue
+        num = n["institution_num"]
+        ctype = _clean_enforcement_type(n.get("action_type"), n.get("details"))
+        details = (n.get("details") or "").strip()
+        dkey = (num, n.get("action_date"), ctype)
+        if dkey in seen:  # same school + date + action = duplicate; keep the richest detail
+            i = seen[dkey]
+            if len(details) > len(changes[i].get("details") or ""):
+                changes[i]["details"] = details
+            continue
+        seen[dkey] = len(changes)
+        changes.append(_prog_change(num, inst_by_num, "enforcement_action",
+                                    f"{ctype} ({n['action_date']})", details=details or None))
     return changes
 
 
