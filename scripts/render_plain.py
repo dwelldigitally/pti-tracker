@@ -77,18 +77,35 @@ _CANADA = re.compile(
     r"ottawa|montreal|\.ca\b)\b", re.I)
 
 
-def _looks_foreign(item: dict) -> bool:
+# Not news: encyclopedias, wikis, and US college-aggregator/SEO sites that Google
+# News sometimes returns. A director-facing "industry headline" shouldn't be a
+# Britannica entry or a "20 in-demand jobs" listicle.
+_LOWVALUE = re.compile(
+    r"(encyclopedia|britannica|wikipedia|bestcolleges|investopedia|indeed\.com|"
+    r"coursera|shiksha|studyin|geeksforgeeks|20 in-demand|best (colleges|jobs))", re.I)
+
+
+# POSITIVE filter: an "industry headline" for a BC director must actually be about
+# BC or Canada. A blocklist can't catch every US town (e.g. "Tillamook, Oregon") or
+# off-topic province ("Saskatchewan Immigration"), so require an explicit marker.
+_BC_RELEVANT = re.compile(
+    r"\b(canada|canadian|british columbia|b\.?c\.?|vancouver|surrey|victoria|burnaby|"
+    r"richmond|kelowna|kamloops|nanaimo|abbotsford|coquitlam|langley|prince george|"
+    r"whistler|okanagan|fraser valley|vancouver island|new westminster)\b", re.I)
+
+
+def _bc_relevant(item: dict) -> bool:
     blob = f"{item.get('title','')} {item.get('source','')}"
-    return bool(_FOREIGN.search(blob)) and not _CANADA.search(blob)
+    return bool(_BC_RELEVANT.search(blob)) and not _LOWVALUE.search(blob)
 
 
 def _top_news(payload: dict) -> list[dict]:
-    """A few CANADA-relevant headlines across the recipient's segments, de-duped."""
+    """A few genuinely BC/Canada-relevant headlines across the segments, de-duped."""
     seen, news = set(), []
     for seg in payload.get("segments", []):
         for n in seg.get("news") or []:
             url = n.get("url")
-            if not url or url in seen or _looks_foreign(n):
+            if not url or url in seen or not _bc_relevant(n):
                 continue
             seen.add(url)
             news.append(n)
