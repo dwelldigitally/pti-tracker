@@ -33,6 +33,23 @@ def main() -> None:
         for r in by_type:
             print(f"  {r['event_type']:<22} {r['c']}")
 
+        # Open rate = unique addresses that opened / unique addresses delivered.
+        # NOTE: Resend path only. The Google Workspace (Microsoft-schools) path has
+        # no tracking, so these numbers cover the Resend recipients, not the whole send.
+        deliv = db.rows(
+            f"SELECT COUNT(DISTINCT email) AS c FROM email_events "
+            f"WHERE event_type = 'email.delivered' AND received_at >= {since}")[0]["c"]
+        opened = db.rows(
+            f"SELECT COUNT(DISTINCT email) AS c FROM email_events "
+            f"WHERE event_type = 'email.opened' AND received_at >= {since}")[0]["c"]
+        print("\nEngagement (Resend path only — Google/Microsoft path is untracked):")
+        if opened == 0 and deliv:
+            print(f"  {opened} opens / {deliv} delivered — 0% (open tracking OFF, or nobody opened)")
+        elif deliv:
+            print(f"  OPEN RATE: {opened}/{deliv} = {100*opened/deliv:.0f}%")
+        else:
+            print("  (no delivered events in window)")
+
         bounces = db.rows(
             f"SELECT email, bounce_type, reason, event_at FROM email_events "
             f"WHERE event_type IN ('email.bounced','email.complained') "

@@ -1,0 +1,243 @@
+PTI Tracker weekly run — snapshot '2026-09-02'
+
+============================================================
+▶ Scan PTIRU
+============================================================
+Scanning PTIRU -> C:\Users\malho\pti-tracker\snapshots\2026-09-02
+  registry: 1864 records
+  program-search: 4829 programs
+  enforcement feed: 62 actions
+  active institutions to enrich: 285
+  contacts+enforcement: 285 (0 detail errors)
+  program-locations: 4057 program rows with campus mapping
+  campuses: 520 across 285 institutions (113 multi-campus)
+  tuition: pricing 4112 programs (this is the slow part)...
+  tuition: 4112 program rows
+
+Done. Snapshot written to C:\Users\malho\pti-tracker\snapshots\2026-09-02
+Next: python scripts/load_supabase.py --source C:\Users\malho\pti-tracker\snapshots\2026-09-02 --date 2026-09-02
+
+============================================================
+▶ Load snapshot into Supabase
+============================================================
+Loading snapshot '2026-09-02' from C:\Users\malho\pti-tracker\snapshots\2026-09-02 into Supabase
+
+  (optional) *techstack-raw.json not found - skipping
+  (optional) *competitors-raw.json not found - skipping
+  (optional) *portal-full.json not found - skipping
+  institutions: 1864 rows
+  programs: 4112 rows
+  enforcement: 60 rows
+  tech_signals: 285 rows
+  program_locations: 10821 rows
+
+Done (285 active certified). Snapshot '2026-09-02' in Supabase.
+
+============================================================
+▶ Refresh segment links
+============================================================
+  segments: 24 | cip_segment_map: 293
+  institution_segments for '2026-09-02': 859 links
+Done.
+
+============================================================
+▶ Scan industry news
+============================================================
+  accounting_finance      1 fetched,  1 new
+  animals_environment     5 fetched,  5 new
+  aviation               15 fetched, 15 new
+  beauty                  0 fetched,  0 new
+  business_mgmt          15 fetched, 15 new
+  complementary_med       3 fetched,  3 new
+  counselling_social      0 fetched,  0 new
+  culinary                7 fetched,  7 new
+  digital_media_design    3 fetched,  3 new
+  education_childhood    12 fetched, 12 new
+  fashion                15 fetched, 15 new
+  fitness_recreation      6 fetched,  6 new
+  health_support         11 fetched, 11 new
+  hospitality_tourism    15 fetched, 15 new
+  hr                     10 fetched, 10 new
+  it_software             0 fetched,  0 new
+  languages               0 fetched,  0 new
+  legal_protective        0 fetched,  0 new
+  marketing_sales         6 fetched,  6 new
+  office_admin            6 fetched,  6 new
+  performing_arts_film    5 fetched,  5 new
+  supply_chain           15 fetched, 15 new
+  trades_construction     3 fetched,  3 new
+  transportation_marine   0 fetched,  0 new
+
+Done. 153 new article(s) stored for scan 2026-09-02.
+
+============================================================
+▶ Scan govt/PTIRU rule pages
+============================================================
+  loaded 9 rule sources from rule-sources.csv
+  application_orientation  200
+  complaints_refunds       200
+  form_library             200
+  inspections              200
+  institution_updates      200
+  institutions_hub         200
+  policy_manual            200
+  quality_standards        200
+  regulatory_amendments    200
+
+Scanned 9 rule pages for 2026-09-02 (9 OK).
+Next week: --diff <prev> 2026-09-02 to see what changed.
+
+Diffing against previous snapshot: 2026-08-08
+
+============================================================
+▶ Diff vs previous week
+============================================================
+  (diff: suppressed 16 implausible tuition change(s) >30%)
+
+PTI Tracker diff: 2026-08-08  ->  2026-09-02
+============================================================
+51 material change(s):
+    26  new_program
+    15  tuition_change
+     2  cert_type_change
+     2  cert_status_change
+     2  enforcement_action
+     2  program_to_new_campus
+     1  new_campus
+     1  removed_program
+
+--- by institution ---
+
+* Bayswater Vancouver (ID-04002)
+    - New program: Digital Marketing Foundations (Certificate)
+
+* CIRA Career College (ID-04269)
+    - New program: Pharmacy Assistant (Certificate)
+
+* Cambria College (ID-02852)
+    - New program: Child Caring and Guidance (Other)
+    - New program: Child Growth and Development (Other)
+
+* Canada Education Technology College (ID-04471)
+    - New program: Gardening & Landscaping (Other)
+    - New program: Introduction to Horticulture Online Course (Other)
+    - 'Make Up Artistry (Bridal)' now offered at the Richmond campus
+    - 'Nail art and design' now offered at the Richmond campus
+
+* Canadian Acupressure College (ID-00973)
+    - Program removed: Relaxfast Chair Massage
+
+* Cornerstone International Community College of Canada (ID-00570)  [not active-certified]
+    - Certificate type: 'Designated' -> 'Suspended - Designated' (across 4 campuses)
+    - Status: 'Certified' -> 'Certification suspended' (across 4 campuses)
+    - Suspension (August 14, 2026)
+
+* Cumberland College for Applied Learning (ID-04667)
+    - New program: Applied AI for Business Management (Diploma)
+
+* DEA Canadian College (ID-04255)
+    - New program: Introductory Mesotherapy for Hair loss (Certificate)
+
+* Dunsmuir College (ID-03469)
+    - New program: Cybersecurity Diploma (Diploma)
+
+* ERP College (ID-04589)  [not active-certified]
+    - No longer a certified BC private institution (was Designated)
+
+* Electrical Joint Training Committee (ID-02629)
+    - New program: Construction Electrician Level 4 (EPP)
+    - New program: Security Systems Technician (EPP)
+
+* Excel Career College (ID-00221)
+    - New program: Medical Laboratory Assistant (Certificate)
+    - Tuition for 'Paralegal Diploma': domestic $18,000 -> $22,000, international $22,000 -> $25,000
+    - Administrative Penalty (August 10, 2026)
+
+* Gateway College (ID-00267)
+    - New program: Community Support Fundamentals
+    - New program: Elder Caregiver Certificate (Other)
+    - International tuition for 'Health Care Assistant – Geriatric Care with Co-op': $15,320 -> $18,320
+
+* Hair Art Academy (ID-00878)
+    - New program: Barbering (Certificate)
+
+* Insignia College (ID-03468)
+    - New program: Accounting & Payroll Certificate for Multi-Barriered Persons Training Project (Certificate)
+    - Tuition for 'Commercial Pilot Aviation Diploma': $8,687 -> $9,968
+    - Domestic tuition for 'Commercial Pilot Licence': $4,348 -> $5,198
+
+* M.C. College (ID-01776)
+    - Domestic tuition for 'Artificial Nails': $1,300 -> $1,500
+
+* NPC College of Arts and Design (ID-04313)
+    - Opened a new campus in Surrey
+
+* O'Brien Training (ID-03467)
+    - New program: MOBILE COURSE - EQUIPMENT OPERATOR TRAINING (EPP) (Certificate)
+
+* Orane International College (ID-03497)
+    - Tuition for 'Community Services Worker': domestic $7,500 -> $8,472, international $9,500 -> $10,472
+
+* Pacific Rim Early Childhood Institute Inc. (ID-01860)
+    - New program: ECE Administration Certificate (Certificate)
+
+* Sea Land Air Flight Centre (ID-03535)
+    - Tuition for 'Commercial Pilot License': $3,530 -> $3,730
+    - Tuition for 'Flight Instructor Rating': $4,950 -> $5,225
+    - International tuition for 'Multi Engine Rating': $1,890 -> $1,948
+    - Tuition for 'Multi-Engine Instrument Rating': $3,996 -> $4,218
+    - Tuition for 'Night Rating': $800 -> $850
+
+* Senniyo Aesthetics International School of Canada Inc. (ID-01258)
+    - New program: Aesthetic Laser (fotona) Techinitian (Other)
+
+* Stenberg College (ID-03147)
+    - New program: Dental Office Administrator (Certificate)
+
+* Vancouver Churchill College (ID-04693)
+    - New program: Early Childhood Education Assistant (ECEA) - Child Growth and Development (Certificate)
+    - New program: Early Childhood Education Assistant Program (ECEA) - Child Guidance (Other)
+
+* Vancouver Film School (ID-00027)
+    - New program: 3D Animation, Modelling & VFX Production Studio (Certificate)
+    - New program: 3D Animation, Modelling and VFX Online (Diploma)
+
+* Vayu Aviation Ltd. (ID-04662)
+    - Certificate type: 'Interim Designated' -> 'Designated'
+
+* Victoria Flying Club (ID-00718)
+    - Tuition for 'Mountain Training': $895 -> $900
+    - Tuition for 'Night Rating': $1,685 -> $1,690
+    - Tuition for 'Private Pilot Licence': domestic $7,010 -> $7,028, international $7,010 -> $7,025
+    - Tuition for 'Recreational Pilot Permit': $2,888 -> $2,835
+
+* Western Community College (ID-03758)
+    - New program: Early Childhood Education Assistant (Funded) (Certificate)
+    - New program: Medical Office Assistant (FUNDED) (Certificate)
+
+Wrote 51 changes to data\diff-latest.json
+
+============================================================
+▶ Assemble per-recipient payloads
+============================================================
+  (diff: suppressed 16 implausible tuition change(s) >30%)
+Regulatory/PTIRU updates this period: 7
+Assembled 267 payload(s); 199 sendable, 68 too thin to send this week -> C:\Users\malho\pti-tracker\data\newsletter-payloads.json
+
+=== PREVIEW: Cornerstone International Community College of Canada <mena@ciccc.ca> ===
+Your school: 3 change(s) this period:
+    - Certificate type: 'Designated' -> 'Suspended - Designated' (across 4 campuses)
+    - Status: 'Certified' -> 'Certification suspended' (across 4 campuses)
+    - Suspension (August 14, 2026)
+
+============================================================
+▶ Render briefs for review (dry run)
+============================================================
+  skipped 68 brief(s) below the change threshold (too thin to send)
+DRY RUN — 199 brief(s) rendered, nothing sent.
+  Review them: C:\Users\malho\pti-tracker\data\newsletters\2026-09-02\index.html
+
+============================================================
+✓ Weekly run complete for '2026-09-02'.
+  Briefs to review: data/newsletters/<today>/index.html
+  To send after review: run the 'Send Newsletter' workflow (or: python scripts/send.py --send)
