@@ -26,6 +26,16 @@ The Tracker emails directors weekly. One wrong fact = lost credibility, permanen
 - **NEVER report tech-stack/CRM claims in the newsletter.** Homepage tech detection has real false positives (a marketing pixel ≠ their admissions system — we confirmed HubSpot pixels on Moodle-running schools). Tech-stack data is for *internal targeting only*, never for a director-facing claim.
 - The LLM draft step must: surface only material changes, cite the PTIRU field/source, never invent. Filter diff noise (a reworded homepage is not news).
 
+### 1b. Positive-only newsletter (editorial policy, set 2026-09-17)
+The newsletter publishes **positive/neutral market intelligence only** — new programs,
+tuition changes, new campuses, program expansions, certification *upgrades*. It must
+**NEVER publish negatives about a school**: suspensions, enforcement actions/penalties,
+compliance orders, cancellations, closures, or "left the registry" exits. The industry
+dislikes a gossip sheet about who got punished, and several negatives concern our own
+live prospects. Enforced in `draft.py:is_negative_change()` (filters both the per-recipient
+and the market-wide bands). The raw diff (`diff.py`) still records everything for internal
+use — we just don't send it.
+
 ### 2. Data sources & cost rules
 - **PTIRU directory = the backbone, ~free.** One JSON pull (`institution-lookup-institution-load` + per-institution `institution-details/<rowId>` + `program-search`). 80% of the value.
 - **School websites = cheap.** Plain HTTP fetch + text/hash diff to detect "the programs/news page changed." **Do NOT use Firecrawl** for change-detection — it's unnecessary and expensive.

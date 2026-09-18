@@ -1,0 +1,452 @@
+PTI Tracker weekly run — snapshot '2026-09-17'
+
+============================================================
+▶ Scan PTIRU
+============================================================
+Scanning PTIRU -> C:\Users\malho\pti-tracker\snapshots\2026-09-17
+  registry: 1864 records
+  program-search: 4856 programs
+  enforcement feed: 62 actions
+  active institutions to enrich: 284
+  contacts+enforcement: 284 (0 detail errors)
+  program-locations: 4037 program rows with campus mapping
+  campuses: 516 across 284 institutions (114 multi-campus)
+  tuition: pricing 4096 programs (this is the slow part)...
+  tuition: 4096 program rows
+
+Done. Snapshot written to C:\Users\malho\pti-tracker\snapshots\2026-09-17
+Next: python scripts/load_supabase.py --source C:\Users\malho\pti-tracker\snapshots\2026-09-17 --date 2026-09-17
+
+============================================================
+▶ Load snapshot into Supabase
+============================================================
+Loading snapshot '2026-09-17' from C:\Users\malho\pti-tracker\snapshots\2026-09-17 into Supabase
+
+  (optional) *techstack-raw.json not found - skipping
+  (optional) *competitors-raw.json not found - skipping
+  (optional) *portal-full.json not found - skipping
+  institutions: 1864 rows
+  programs: 4096 rows
+  enforcement: 59 rows
+  tech_signals: 284 rows
+  program_locations: 10911 rows
+
+Done (284 active certified). Snapshot '2026-09-17' in Supabase.
+
+============================================================
+▶ Refresh segment links
+============================================================
+  segments: 24 | cip_segment_map: 293
+  institution_segments for '2026-09-17': 862 links
+Done.
+
+============================================================
+▶ Scan industry news
+============================================================
+  accounting_finance      3 fetched,  3 new
+  animals_environment     9 fetched,  9 new
+  aviation               15 fetched, 15 new
+  beauty                  0 fetched,  0 new
+  business_mgmt          15 fetched, 15 new
+  complementary_med       4 fetched,  4 new
+  counselling_social      3 fetched,  3 new
+  culinary                1 fetched,  1 new
+  digital_media_design    5 fetched,  5 new
+  education_childhood     5 fetched,  5 new
+  fashion                15 fetched, 15 new
+  fitness_recreation      7 fetched,  7 new
+  health_support         10 fetched, 10 new
+  hospitality_tourism    15 fetched, 15 new
+  hr                      7 fetched,  7 new
+  it_software             1 fetched,  1 new
+  languages               4 fetched,  4 new
+  legal_protective        0 fetched,  0 new
+  marketing_sales        11 fetched, 11 new
+  office_admin            7 fetched,  7 new
+  performing_arts_film    8 fetched,  8 new
+  supply_chain           15 fetched, 15 new
+  trades_construction     5 fetched,  5 new
+  transportation_marine   1 fetched,  1 new
+
+Done. 166 new article(s) stored for scan 2026-09-17.
+
+============================================================
+▶ Scan govt/PTIRU rule pages
+============================================================
+  loaded 9 rule sources from rule-sources.csv
+  application_orientation  200
+  complaints_refunds       200
+  form_library             200
+  inspections              200
+  institution_updates      200
+  institutions_hub         200
+  policy_manual            200
+  quality_standards        200
+  regulatory_amendments    200
+
+Scanned 9 rule pages for 2026-09-17 (9 OK).
+Next week: --diff <prev> 2026-09-17 to see what changed.
+
+Diffing against previous snapshot: 2026-09-02
+
+============================================================
+▶ Diff vs previous week
+============================================================
+  (diff: suppressed 4 implausible tuition change(s) >30%)
+
+PTI Tracker diff: 2026-09-02  ->  2026-09-17
+============================================================
+139 material change(s):
+    76  new_program
+    41  program_off_campus
+     9  program_to_new_campus
+     3  cert_status_change
+     3  removed_program
+     2  cert_type_change
+     2  new_campus
+     1  closed_campus
+     1  tuition_change
+     1  enforcement_action
+
+--- by institution ---
+
+* Academy of Learning College - Victoria (ID-00202)
+    - New program: Foundational AI Literacy (Certificate)
+
+* Borgie College (ID-03734)
+    - New program: Introduction to Nutrition Certificate (Other)
+    - 'Natural Nutrition' now offered at the Richmond campus
+
+* Cambria College (ID-02852)
+    - New program: Health Safety and Nutrition (Other)
+    - 'Addiction and Recovery Support Worker' no longer offered at the Surrey campus
+
+* Cambridge College (ID-01682)
+    - New program: Child Growth And Development 1 (Other)
+    - New program: Child Growth And Development 2 (Other)
+    - New program: Child Guidance (Diploma)
+    - New program: Child Health And Nutrition (Other)
+
+* Canadian Regal Medi - Aesthetics Institute (ID-04466)
+    - New program: Postpartum Belly Binding Technician (Other)
+
+* Career City College (ID-04071)
+    - New program: Applied AI Certificate (Certificate)
+
+* Cornerstone International Community College of Canada (ID-00570)
+    - Certificate type: 'Suspended - Designated' -> 'Designated' (across 4 campuses)
+    - Status: 'Certification suspended' -> 'Certified' (across 4 campuses)
+    - New program: 6‐Month Event Management Certificate (Certificate)
+    - New program: 8 Month Hospitality Management Co-op (Diploma)
+    - New program: Advanced English As A Second Language (Certificate)
+    - New program: Advertising and Graphic Design Co-op (Diploma)
+    - New program: AI Technologies and Tools (Other)
+    - New program: Business Intelligence and Data Analytics Fundamentals
+    - New program: Canadian English Language Proficiency Index Program (CELPIP) Preparation (Certificate)
+    - New program: Canadian English Language Proficiency Index Program (CELPIP) Preparation - Individual Courses (Certificate)
+    - New program: CRM Systems, Marketing Analytics & AI (Other)
+    - New program: Customer Service 12 (Diploma)
+    - New program: Customer Service 8 (Diploma)
+    - New program: Cybersecurity Certificate (Certificate)
+    - New program: Cybersecurity Co-op Diploma (Diploma)
+    - New program: Data Science Co‐op Diploma (Diploma)
+    - New program: Data Science Diploma (Diploma)
+    - New program: Digital Marketing Co-op Diploma (Diploma)
+    - New program: Digital Marketing Foundations Diploma (Diploma)
+    - New program: English As A Second Language - Individual Courses (Certificate)
+    - New program: ERP System and Business Integration (Certificate)
+    - New program: Excel Techniques and Data Modelling (Other)
+    - New program: Finance, P&A and HCM Systems & AI (Other)
+    - New program: French as a Second Language (Certificate)
+    - New program: French as a Second Language (Approval Not Required) (Certificate)
+    - New program: Hospitality Management Co-Op (Diploma)
+    - New program: Hospitality Management Online Courses (Diploma)
+    - New program: Hospitality Management Online Courses - Individual Courses (Certificate)
+    - New program: International Business Management Diploma (Diploma)
+    - New program: Medical Sales Training (Certificate)
+    - New program: Mobile Application Development Co-op Diploma (Diploma)
+    - New program: Mobile Application Development Foundation (Diploma)
+    - New program: Network Systems Solutions Co-op Diploma (Diploma)
+    - New program: Network Systems Solutions Diploma (Diploma)
+    - New program: One Year Event Management Co‐op Diploma (Diploma)
+    - New program: One Year Hospitality Management Co-op (Diploma)
+    - New program: Social Media Content Developer Foundation Co‐op Diploma (Diploma)
+    - New program: Social Media Content Developer Foundation Diploma (Diploma)
+    - New program: Strategic Digital Marketing Co-op Diploma (Diploma)
+    - New program: Strategic Digital Marketing Diploma (Diploma)
+    - New program: TESL Certificate (Certificate)
+    - New program: UI/UX Design 12-month Co-op Diploma (Diploma)
+    - New program: UI/UX Design 12-month Diploma (Diploma)
+    - New program: UI/UX Design 6-month Co-op Diploma (Diploma)
+    - New program: UI/UX Design 6-month Diploma (Diploma)
+    - New program: Web and Mobile Application Development (Diploma)
+    - New program: Web Development Co-op Diploma (Diploma)
+    - New program: Web Development Foundation Diploma (Diploma)
+
+* Crescent Bay College Inc. (ID-04538)
+    - New program: Construction Management (Other)
+    - New program: French Program for Beginners (Level 1)
+    - New program: Medical Office Assistant (Other)
+
+* Discovery Community College (ID-00193)
+    - Opened a new campus in Chilliwack
+    - New program: Social and Community Service Worker (Funded) (Certificate)
+
+* Eton College (ID-03111)  [not active-certified]
+    - Certificate type: 'Designated' -> 'Suspended - Designated'
+    - Status: 'Certified' -> 'Certification suspended'
+    - Suspension (September 02, 2026)
+
+* Excel Career College (ID-00221)
+    - New program: Construction Electrician Interprovincial Exam Preparatory Review (Other)
+    - New program: Live-in Caregiver Certificate (Other)
+
+* Heritage Community College (ID-03641)
+    - New program: Child Growth And Development 1 (Other)
+    - New program: Child Growth And Development 2 (Other)
+    - New program: Child Guidance (Other)
+    - New program: Child Health And Nutrition (Other)
+    - New program: Interpersonal Communication (Other)
+
+* InFocus Film School Inc. (ID-03763)
+    - New program: Film Bootcamp (Other)
+
+* Kosmetae Academy (ID-00638)
+    - New program: Child Growth and Development (Certificate)
+    - New program: Health, Safety, and Nutrition (Certificate)
+    - 'Hair & Facial Design' now offered at the Abbotsford. campus
+    - 'Professional Spa & Laser Therapy' now offered at the Abbotsford. campus
+    - 'Clinical Aesthetics' now offered at the Abbotsford. campus
+    - 'Spa Aesthetics' now offered at the Abbotsford. campus
+    - 'Creative Hair Design' now offered at the Abbotsford. campus
+    - 'Professional Nail Technology' now offered at the Abbotsford. campus
+    - 'Medical Spa Therapy' now offered at the Abbotsford. campus
+    - 'Professional Makeup & Special Effects' now offered at the Abbotsford. campus
+    - 'Clinical Aesthetics' no longer offered at the Abbotsford campus
+    - 'Professional Nail Technology' no longer offered at the Abbotsford campus
+    - 'Medical Spa Therapy' no longer offered at the Abbotsford campus
+    - 'Professional Makeup & Special Effects' no longer offered at the Abbotsford campus
+    - 'Hair & Facial Design' no longer offered at the Abbotsford campus
+    - 'Professional Spa & Laser Therapy' no longer offered at the Abbotsford campus
+    - 'Spa Aesthetics' no longer offered at the Abbotsford campus
+    - 'Creative Hair Design' no longer offered at the Abbotsford campus
+
+* LaSalle College Vancouver (ID-00045)
+    - New program: Interior Design (Distance) (Diploma)
+    - Program removed: Interior Design
+    - Program removed: Interior Design - Yr 1
+    - Program removed: Interior Design - Yr 2
+
+* New Image College (ID-00647)
+    - New program: YOUTH FILM PROJECT
+
+* Quantum College (ID-03892)
+    - New program: Corporate Employee Essential AI Literacy (Other)
+
+* Senniyo Aesthetics International School of Canada Inc. (ID-01258)
+    - New program: Aesthetic Sofwave Technician (Other)
+    - New program: Eyelash Extension (Other)
+
+* Taylor Pro Training (ID-02974)
+    - Closed its Vernon campus
+    - 'Instructor Training Class 1' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Social Services Support Worker' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Instructor Training 5/7' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Introduction to Computer Fundamentals' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Retirement Community Administration' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Class One Premium Driver Training' no longer offered at the Vernon 4700 23rd Street campus
+    - 'General English Program (Approval Not Required)' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Palliative Care' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Class Four' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Class Two' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Behavioral Analyst Techniques' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Introduction to Hospitality and Facilities Management' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Introduction ‐ Managing House Keeping Operations' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Basic Class One' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Professional Class One Driver Training' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Class Three' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Leadership Fundamentals' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Introduction ‐ Managing Front Office Operations' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Law Enforcement Foundations and Security' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Business Administration' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Class One Driver Training with Essential Skills' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Psychology Fundamentals' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Transport Dispatch Certificate' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Long Term Care Services Administration' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Introduction to Wine' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Diploma in Logistics and Supply Chain Management' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Construction Management' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Social Service Work Fundamentals' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Professional Driver Training' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Professional Report Writing' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Office Administration' no longer offered at the Vernon 4700 23rd Street campus
+    - 'Mental Health Fundamentals' no longer offered at the Vernon 4700 23rd Street campus
+
+* Universal Learning Institute (ID-01606)
+    - New program: ECEA 100 - Child Health, Safety, and Nutrition (Other)
+
+* Vancouver Institute of Media Arts (VanArts) (ID-01349)  [not active-certified]
+    - Opened a new campus in Gibsons
+    - No longer a certified BC private institution (was Designated)
+
+* Victoria Academy of Ballet (ID-03762)
+    - Tuition for 'Post-Secondary Bridge Program in Dance': domestic $35,550 -> $42,000, international $52,500 -> $58,500
+
+* York Community College Ltd (ID-02056)
+    - New program: ECEA - 300 - Child Health Safety and Nutrition (Other)
+
+Wrote 139 changes to data\diff-latest.json
+
+============================================================
+▶ Assemble per-recipient payloads
+============================================================
+  (diff: suppressed 4 implausible tuition change(s) >30%)
+Regulatory/PTIRU updates this period: 9
+Assembled 266 payload(s); 202 sendable, 64 too thin to send this week -> C:\Users\malho\pti-tracker\data\newsletter-payloads.json
+
+=== PREVIEW: Cornerstone International Community College of Canada <mena@ciccc.ca> ===
+Your school: 48 change(s) this period:
+    - Certificate type: 'Suspended - Designated' -> 'Designated' (across 4 campuses)
+    - Status: 'Certification suspended' -> 'Certified' (across 4 campuses)
+    - New program: 6‐Month Event Management Certificate (Certificate)
+    - New program: 8 Month Hospitality Management Co-op (Diploma)
+    - New program: Advanced English As A Second Language (Certificate)
+    - New program: Advertising and Graphic Design Co-op (Diploma)
+    - New program: AI Technologies and Tools (Other)
+    - New program: Business Intelligence and Data Analytics Fundamentals
+    - New program: Canadian English Language Proficiency Index Program (CELPIP) Preparation (Certificate)
+    - New program: Canadian English Language Proficiency Index Program (CELPIP) Preparation - Individual Courses (Certificate)
+    - New program: CRM Systems, Marketing Analytics & AI (Other)
+    - New program: Customer Service 12 (Diploma)
+    - New program: Customer Service 8 (Diploma)
+    - New program: Cybersecurity Certificate (Certificate)
+    - New program: Cybersecurity Co-op Diploma (Diploma)
+    - New program: Data Science Co‐op Diploma (Diploma)
+    - New program: Data Science Diploma (Diploma)
+    - New program: Digital Marketing Co-op Diploma (Diploma)
+    - New program: Digital Marketing Foundations Diploma (Diploma)
+    - New program: English As A Second Language - Individual Courses (Certificate)
+    - New program: ERP System and Business Integration (Certificate)
+    - New program: Excel Techniques and Data Modelling (Other)
+    - New program: Finance, P&A and HCM Systems & AI (Other)
+    - New program: French as a Second Language (Certificate)
+    - New program: French as a Second Language (Approval Not Required) (Certificate)
+    - New program: Hospitality Management Co-Op (Diploma)
+    - New program: Hospitality Management Online Courses (Diploma)
+    - New program: Hospitality Management Online Courses - Individual Courses (Certificate)
+    - New program: International Business Management Diploma (Diploma)
+    - New program: Medical Sales Training (Certificate)
+    - New program: Mobile Application Development Co-op Diploma (Diploma)
+    - New program: Mobile Application Development Foundation (Diploma)
+    - New program: Network Systems Solutions Co-op Diploma (Diploma)
+    - New program: Network Systems Solutions Diploma (Diploma)
+    - New program: One Year Event Management Co‐op Diploma (Diploma)
+    - New program: One Year Hospitality Management Co-op (Diploma)
+    - New program: Social Media Content Developer Foundation Co‐op Diploma (Diploma)
+    - New program: Social Media Content Developer Foundation Diploma (Diploma)
+    - New program: Strategic Digital Marketing Co-op Diploma (Diploma)
+    - New program: Strategic Digital Marketing Diploma (Diploma)
+    - New program: TESL Certificate (Certificate)
+    - New program: UI/UX Design 12-month Co-op Diploma (Diploma)
+    - New program: UI/UX Design 12-month Diploma (Diploma)
+    - New program: UI/UX Design 6-month Co-op Diploma (Diploma)
+    - New program: UI/UX Design 6-month Diploma (Diploma)
+    - New program: Web and Mobile Application Development (Diploma)
+    - New program: Web Development Co-op Diploma (Diploma)
+    - New program: Web Development Foundation Diploma (Diploma)
+
+  [Languages & ESL]  you run 11 program(s); 95 competitor school(s)
+     vs ISS Language and Career College of BC (Vancouver) - 17 programs
+     vs RPI College (North Vancouver) - 13 programs
+     vs Granville College (Surrey) - 12 programs
+     vs Tamwood Language Centres (Vancouver) - 10 programs
+     vs Canadian College (Vancouver) - 10 programs
+     ...and 90 more
+     news: Christopher Mediratta and Alexandra Zilovic, ILSC - StudyTravel Network (StudyTravel Network)
+     news: StudyTravel Star Awards 2026 winners announced - StudyTravel Network (StudyTravel Network)
+     news: F1 Visa for Indian Students in 2026: Requirements, Process & Cost - Shiksha.com (Shiksha.com)
+
+  [IT & Software]  you run 10 program(s); 46 competitor school(s)
+     vs Canadian College of Technology and Business (Vancouver) - 20 programs
+     vs Western Community College () - 12 programs
+     vs Multihexa College BC () - 11 programs
+     vs Institute of Technology Development Canada (North Vancouver) - 11 programs
+     vs Academy of Learning College - Victoria (Nanaimo) - 11 programs
+     ...and 41 more
+     * CHANGE @ Career City College: New program: Applied AI Certificate (Certificate)
+     * CHANGE @ Quantum College: New program: Corporate Employee Essential AI Literacy (Other)
+     news: Moat Academy Marks 10 Years of Building Software Talent, Highlights Global Alumni Impact Ahead of Cohort 36 - Techpoint Africa (Techpoint Africa)
+
+  [Marketing & Sales]  you run 9 program(s); 45 competitor school(s)
+     vs Institute of Technology Development Canada (Vernon) - 23 programs
+     vs Academy of Learning College - Vancouver - Broadway (North Vancouver) - 9 programs
+     vs ISS Language and Career College of BC (Vancouver) - 9 programs
+     vs Academy of Learning College - Victoria (Nanaimo) - 8 programs
+     vs Academy of Learning College - Surrey (Surrey) - 8 programs
+     ...and 40 more
+     news: Jess Lenouvel’s Listings Lab strikes Keller Williams coaching partnership - Real Estate Magazine Canada (Real Estate Magazine Canada)
+     news: Niklas Freihofer Outlines Sales Execution Priorities for the Next Era of Fintech Growth - The Globe and Mail (The Globe and Mail)
+     news: How to Become a Virtual Assistant in 2026 - Coursera (Coursera)
+
+  [Digital Media & Design]  you run 8 program(s); 36 competitor school(s)
+     vs Vancouver Film School (Vancouver) - 46 programs
+     vs LaSalle College Vancouver () - 31 programs
+     vs Vancouver Animation School (Burnaby) - 19 programs
+     vs Tamwood Careers (Vancouver) - 11 programs
+     vs Think Tank Training Centre (North Vancouver) - 10 programs
+     ...and 31 more
+     * CHANGE @ LaSalle College Vancouver: New program: Interior Design (Distance) (Diploma)
+     * CHANGE @ LaSalle College Vancouver: Program removed: Interior Design
+     * CHANGE @ LaSalle College Vancouver: Program removed: Interior Design - Yr 1
+     * CHANGE @ LaSalle College Vancouver: Program removed: Interior Design - Yr 2
+     news: Visual Game and Media Design at the Royal Danish Academy - Dezeen (Dezeen)
+     news: SPARK Animation Festival Awards: ‘Metafear’ Wins Oscar-Qualifying Prize - Animation Magazine (Animation Magazine)
+     news: VCUarts Qatar announces Community and Continuing Education Fall 2026 programmes - The Peninsula Qatar (The Peninsula Qatar)
+
+  [Hospitality & Tourism]  you run 7 program(s); 55 competitor school(s)
+     vs Vancouver Premier College of Hotel Management Ltd. (Richmond) - 9 programs
+     vs LaSalle College Vancouver (Vancouver) - 8 programs
+     vs Canadian College (Vancouver) - 7 programs
+     vs ISS Language and Career College of BC (Vancouver) - 7 programs
+     vs Sprott Shaw College (Victoria) - 6 programs
+     ...and 50 more
+     news: Distinctly Local: The Clayfield Opening in Niagara-on-the-Lake - TravelPulse Canada (TravelPulse Canada)
+     news: Court approves sale of Quebec’s Château Montebello to Westmont Hospitality Group - The Globe and Mail (The Globe and Mail)
+     news: The Clayfield Opens in Niagara-on-the-Lake - Open Jaw (Open Jaw)
+
+  [Business & Management]  you run 1 program(s); 80 competitor school(s)
+     vs Sprott Shaw College (New Westminster) - 23 programs
+     vs Brighton College (Burnaby) - 11 programs
+     vs Canadian College (Vancouver) - 10 programs
+     vs Tamwood Careers (Vancouver) - 9 programs
+     vs Discovery Community College (Maple Ridge) - 8 programs
+     ...and 75 more
+     news: Alumni spotlight on Laura Mercer - Vancouver Island University (VIU) (Vancouver Island University (VIU))
+     news: The 10 Highest Paying College Pathways in Canada Right Now - Macleans.ca (Macleans.ca)
+     news: Does a finance degree and MBA guarantee a high salary? - Study International (Study International)
+
+  [Health Care & Medical Support]  you run 1 program(s); 69 competitor school(s)
+     vs Sprott Shaw College (Vancouver) - 34 programs
+     vs CDI College of Business, Technology & Health Care (Surrey) - 23 programs
+     vs Stenberg College (Surrey) - 20 programs
+     vs Discovery Community College (Nanaimo) - 17 programs
+     vs Western Community College (Surrey) - 17 programs
+     ...and 64 more
+     * CHANGE @ Crescent Bay College Inc.: New program: Medical Office Assistant (Other)
+     * CHANGE @ Excel Career College: New program: Live-in Caregiver Certificate (Other)
+     * CHANGE @ Borgie College: New program: Introduction to Nutrition Certificate (Other)
+     news: Deputy sheriff career opportunities - Province of British Columbia - gov.bc.ca (gov.bc.ca)
+     news: This B.C. man flatlined en route to hospital. Paramedics saved his life thanks to new cardiac training - Vancouver Sun (Vancouver Sun)
+     news: Brandon medical training program continues to expand, with graduates staying in Manitoba - Penticton Herald (Penticton Herald)
+
+============================================================
+▶ Render briefs for review (dry run)
+============================================================
+  skipped 64 brief(s) below the change threshold (too thin to send)
+DRY RUN — 202 brief(s) rendered, nothing sent.
+  Review them: C:\Users\malho\pti-tracker\data\newsletters\2026-09-17\index.html
+
+============================================================
+✓ Weekly run complete for '2026-09-17'.
+  Briefs to review: data/newsletters/<today>/index.html
+  To send after review: run the 'Send Newsletter' workflow (or: python scripts/send.py --send)

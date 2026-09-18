@@ -83,14 +83,42 @@ def segment_news(db: D.Backend, segment_key: str) -> list[dict]:
         (segment_key, NEWS_PER_SEGMENT))
 
 
+# Newsletter editorial policy (set by the founder, 2026-09-17): the brief carries
+# positive/neutral market intelligence ONLY. No suspensions, enforcement actions,
+# penalties, cancellations, or closures — "the industry doesn't like it." The raw diff
+# stays a complete, honest internal record; we simply don't PUBLISH the negatives.
+_NEGATIVE_TYPES = {"enforcement_action", "removed_institution", "closed_campus"}
+_NEGATIVE_WORDS = ("suspend", "cancel", "revok", "not certified",
+                   "no longer", "previously", "closure", "closed")
+
+
+def is_negative_change(change: dict) -> bool:
+    """True for a change we must not publish (suspension/penalty/closure/exit)."""
+    ctype = change.get("change_type") or change.get("type")
+    summary = (change.get("summary") or "").lower()
+    if ctype in _NEGATIVE_TYPES:
+        return True
+    if ctype in ("cert_status_change", "cert_type_change"):
+        return any(w in summary for w in _NEGATIVE_WORDS)
+    return False
+
+
 def index_changes(db: D.Backend, date_from: str, date_to: str) -> tuple[dict, list]:
-    """Run the diff once. Return (changes bucketed by institution_num, all changes)."""
+    """Run the diff once. Return (changes bucketed by institution_num, all changes).
+
+    Applies the positive-only editorial filter (see is_negative_change): negatives are
+    dropped here, the single choke point feeding both per-recipient and regulatory bands.
+    """
     result = diffmod.run(db, date_from, date_to)
+    published = [c for c in result["changes"] if not is_negative_change(c)]
+    dropped = len(result["changes"]) - len(published)
+    if dropped:
+        print(f"  (draft: filtered {dropped} negative change(s) — not published per policy)")
     by_num: dict[str, list] = defaultdict(list)
-    for ch in result["changes"]:
+    for ch in published:
         by_num[ch["institution_num"]].append({
             "type": ch["change_type"], "summary": ch["summary"], "cip": ch.get("cip")})
-    return by_num, result["changes"]
+    return by_num, published
 
 
 # Program-level changes belong in ONE market card (the program's segment).

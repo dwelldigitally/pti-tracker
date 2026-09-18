@@ -243,6 +243,13 @@ def fetch_program_locations(db: Backend, date: str) -> list[dict]:
 _NON_CAMPUS_CITIES = {"Distance", "Online", ""}
 
 
+def _norm_campus(city: str) -> str:
+    """Normalize a campus label for comparison: lowercase, trimmed, trailing
+    punctuation stripped. Fixes false 'moved campus' artifacts when the registry
+    only changed punctuation ('Abbotsford' -> 'Abbotsford.')."""
+    return re.sub(r"[^\w]+$", "", (city or "").strip()).strip().lower()
+
+
 def diff_program_locations(old_rows: list[dict], new_rows: list[dict],
                            inst_by_num: dict) -> list[dict]:
     """Detect a program spreading to a new campus, or being withdrawn from one.
@@ -253,33 +260,35 @@ def diff_program_locations(old_rows: list[dict], new_rows: list[dict],
     double-counting and isolates the genuinely campus-level news.
     """
     def key(r):
-        return (r["institution_num"], r["program_id"], r["city"])
+        return (r["institution_num"], r["program_id"], _norm_campus(r["city"]))
 
     old_keys = {key(r) for r in old_rows}
     new_keys = {key(r) for r in new_rows}
     old_cities, new_cities = defaultdict(set), defaultdict(set)
     for r in old_rows:
-        old_cities[(r["institution_num"], r["program_id"])].add(r["city"])
+        old_cities[(r["institution_num"], r["program_id"])].add(_norm_campus(r["city"]))
     for r in new_rows:
-        new_cities[(r["institution_num"], r["program_id"])].add(r["city"])
+        new_cities[(r["institution_num"], r["program_id"])].add(_norm_campus(r["city"]))
     new_by_key = {key(r): r for r in new_rows}
     old_by_key = {key(r): r for r in old_rows}
 
     changes = []
     for k in new_keys - old_keys:
-        num, pid, city = k
+        num, pid, _nc = k
+        r = new_by_key[k]
+        city = (r.get("city") or "").strip()
         if city in _NON_CAMPUS_CITIES:
             continue
         if old_cities.get((num, pid)):  # program existed at other campuses already
-            r = new_by_key[k]
             changes.append(_prog_change(num, inst_by_num, "program_to_new_campus",
                 f"'{r['program_name']}' now offered at the {city} campus", campus=city))
     for k in old_keys - new_keys:
-        num, pid, city = k
+        num, pid, _nc = k
+        r = old_by_key[k]
+        city = (r.get("city") or "").strip()
         if city in _NON_CAMPUS_CITIES:
             continue
         if new_cities.get((num, pid)):  # still offered elsewhere -> a campus withdrawal
-            r = old_by_key[k]
             changes.append(_prog_change(num, inst_by_num, "program_off_campus",
                 f"'{r['program_name']}' no longer offered at the {city} campus", campus=city))
     return changes
@@ -403,13 +412,43 @@ def run(db: Backend, date_from: str, date_to: str) -> dict:
     changes += diff_program_locations(fetch_program_locations(db, date_from),
                                       fetch_program_locations(db, date_to), inst_by_num_new)
 
+    # Reinstatement artifact: a school suspended / not-certified last snapshot and
+    # certified again now shows its whole (previously hidden) program list reappear.
+    # Those are RESTORATIONS, not launches — reporting "just launched 50 programs" is
+    # false. Keep the cert_status_change (the reinstatement is the real news); drop the
+    # program/campus adds. Detect via active-certified going 0 -> 1 for the institution.
+    old_active = {}
+    for o in inst_old.values():
+        num = o["institution_num"]
+        old_active[num] = old_active.get(num, False) or bool(o.get("is_active_certified"))
+    reinstated = {num for num, cur in inst_by_num_new.items()
+                  if cur.get("is_active_certified") and not old_active.get(num, False)}
+    if reinstated:
+        changes = [c for c in changes if not (
+            c["institution_num"] in reinstated
+            and c["change_type"] in ("new_program", "program_to_new_campus", "program_off_campus"))]
+
+    # A school that is NOT active-certified in the new snapshot cannot "open a campus" —
+    # that's a stale/registry artifact (e.g. a school that just left the registry).
+    changes = [c for c in changes if not (
+        c["change_type"] == "new_campus"
+        and not inst_by_num_new.get(c["institution_num"], {}).get("is_active_certified", 0))]
+
     # When a whole campus opens/closes, that is the headline — don't also emit a
     # per-program line for every program at that campus (it's implied, and noisy).
-    campus_events = {(c["institution_num"], c["city"])
-                     for c in changes if c["change_type"] in ("new_campus", "closed_campus")}
+    # Match on normalized city PREFIX: the closure city ('Vernon') is a prefix of the
+    # per-program campus label ('Vernon 4700 23rd Street'), which the registry uses.
+    campus_events = [(c["institution_num"], _norm_campus(c["city"]))
+                     for c in changes if c["change_type"] in ("new_campus", "closed_campus")]
+
+    def _at_campus_event(c: dict) -> bool:
+        pc = _norm_campus(c.get("campus"))
+        return any(c["institution_num"] == num and city and pc.startswith(city)
+                   for num, city in campus_events)
+
     changes = [c for c in changes if not (
         c["change_type"] in ("program_to_new_campus", "program_off_campus")
-        and (c["institution_num"], c.get("campus")) in campus_events)]
+        and _at_campus_event(c))]
 
     # A program_count change is just the tally of new/removed programs we already
     # list by name. Drop the count line for any school whose program adds/removes
