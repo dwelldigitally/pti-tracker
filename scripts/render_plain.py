@@ -99,8 +99,19 @@ def _bc_relevant(item: dict) -> bool:
     return bool(_BC_RELEVANT.search(blob)) and not _LOWVALUE.search(blob)
 
 
+# Editorial policy (founder, 2026-09-17): DO NOT publish the industry-news block.
+# Google-News-by-keyword is structurally leaky — Canadian stories that merely share a
+# segment keyword (real-estate coaching, an Ontario hotel, an airport anniversary) get
+# through and make a director-facing brief look auto-generated. The verifiable PTIRU
+# competitive intel is the product; news added noise and credibility risk. The raw feed
+# is still scanned and stored in the DB for internal use — we simply never render it.
+PUBLISH_NEWS = False
+
+
 def _top_news(payload: dict) -> list[dict]:
     """A few genuinely BC/Canada-relevant headlines across the segments, de-duped."""
+    if not PUBLISH_NEWS:
+        return []
     seen, news = set(), []
     for seg in payload.get("segments", []):
         for n in seg.get("news") or []:
@@ -175,7 +186,7 @@ def render_plain_text(payload: dict, cfg: dict, regulatory: list) -> str:
         lines.append("")
 
     lines.append("I put this together each week for BC private colleges from the PTIRU "
-                 "registry and segment news. If it's helpful I'll keep it coming.")
+                 "registry. If it's helpful I'll keep it coming.")
     if tools.startswith("http"):
         lines.append(f"We also build free tools for BC colleges (tuition benchmarks, "
                      f"compliance checklists): {tools}")
@@ -256,7 +267,7 @@ def render_plain_html(payload: dict, cfg: dict, regulatory: list) -> str:
                     f'font-size:15px;line-height:22px;color:#1a1a1a;">{items}</ul>')
 
     closing = ("I put this together each week for BC private colleges from the PTIRU "
-               "registry and segment news. If it's helpful I'll keep it coming.")
+               "registry. If it's helpful I'll keep it coming.")
     if tools.startswith("http"):
         closing += (f' We also build <a href="{_esc(tools)}" style="color:#0b66c2;">free tools '
                     "for BC colleges</a> (tuition benchmarks, compliance checklists).")
