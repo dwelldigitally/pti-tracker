@@ -1,0 +1,19 @@
+
+========================================================
+  1/2 — Non-Microsoft schools via Resend
+========================================================
+  skipped 97 brief(s) below the change threshold (too thin to send)
+  filtered 124 brief(s) by mail provider
+Sending 45 of 45 sendable (plain format).
+  sent 45/45
+Done. 45 brief(s) sent via Resend.
+  recorded 45 in today's sent-log (2026-09-21.json)
+
+========================================================
+  2/2 — Microsoft schools via Google Workspace
+========================================================
+  skipped 97 brief(s) below the change threshold (too thin to send)
+  skipped 45 brief(s) already sent today
+Sending 124 of 124 via Google Workspace (provider=microsoft).
+Gmail login failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2df5683e603sm5616035ad.35 - gsmtp'). Check the App Password, and that 2-Step Verification is ON for the account.
+STOPPED: send_gmail.py failed (exit 1). Nothing further sent — rerun after fixing; already-sent recipients are skipped.
