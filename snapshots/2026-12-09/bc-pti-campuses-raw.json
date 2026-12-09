@@ -1,0 +1,5277 @@
+[
+ {
+  "id": "ID-02461",
+  "name": "OMNI College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "3130 - 8788 Mckim Way",
+    "locationId": "6A68B8F0-C7E0-EA11-810C-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02894",
+  "name": "Arbutus College of Communication Arts, Business & Technology",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "473 West Hastings Street",
+    "locationId": "556F8EA4-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00649",
+  "name": "JCI Institute",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "200&300 1155 Robson St",
+    "locationId": "276F44E0-1E9B-F011-815F-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00718",
+  "name": "Victoria Flying Club",
+  "campuses": [
+   {
+    "city": "Sidney",
+    "street": "101-1852 Canso Road",
+    "locationId": "B6762163-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00776",
+  "name": "IUOE Local 115 Training Association",
+  "campuses": [
+   {
+    "city": "Maple Ridge",
+    "street": "13401 256 Street",
+    "locationId": "E3762163-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02048",
+  "name": "Vancouver Premier College of Hotel Management Ltd.",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "103 - 5300 No. 3 Road Lansdowne Centre",
+    "locationId": "E99C92DB-692E-EA11-80F8-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02343",
+  "name": "Canadian College of Shiatsu Therapy",
+  "campuses": [
+   {
+    "city": "North Vancouver",
+    "street": "142 Lonsdale Avenue",
+    "locationId": "B3C2607F-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02632",
+  "name": "Brighton College",
+  "campuses": [
+   {
+    "city": "Burnaby",
+    "street": "305 - 4538 Kingsway",
+    "locationId": "B29D819D-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Burnaby",
+    "street": "101 – 4603 Kingsway",
+    "locationId": "E8A744EF-9B75-EC11-8127-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03395",
+  "name": "Interior Heavy Equipment Operator School Ltd.",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "425 Beaver Lake Road",
+    "locationId": "6D1516D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03490",
+  "name": "Classic Aviation",
+  "campuses": [
+   {
+    "city": "Pitt Meadows",
+    "street": "1011-18799 Airport Way",
+    "locationId": "ED0B38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03524",
+  "name": "Body Intelligence",
+  "campuses": [
+   {
+    "city": "Nelson",
+    "street": "1502 Stanley Street",
+    "locationId": "380C38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "1303 Broad Street",
+    "locationId": "E56A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "202-1814 Pandora Street",
+    "locationId": "0BFDBBC1-26F5-E911-80F4-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vernon",
+    "street": "3410B 31st Ave",
+    "locationId": "F82F7D82-2052-E711-80D1-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03723",
+  "name": "Ajna Yoga Teacher Training",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "209 - 2250 Oak Bay Avenue",
+    "locationId": "AB0CBA64-D756-E711-80D1-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03760",
+  "name": "Emerald College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "111-115, 9801 King George Blvd",
+    "locationId": "CAA0E6DA-88CB-EE11-8140-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03861",
+  "name": "VGC International College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "411 West Hastings Street",
+    "locationId": "771451C6-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "535 Granville Street",
+    "locationId": "29F92369-B652-E711-80D1-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03879",
+  "name": "Victoria Career College",
+  "campuses": [
+   {
+    "city": "Whistler",
+    "street": "5-8021 Mons Road",
+    "locationId": "E37911FD-A593-E511-80C4-00155D643007",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "Unit 203 - 12725 80 Avenue,",
+    "locationId": "CDD41096-70BB-F111-8178-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "017C2048-C2ED-F111-817A-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03930",
+  "name": "Vancouver Premier College of Arts and Science",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "103 – 5300 No. 3 Road",
+    "locationId": "BCEE423E-4F78-EA11-8102-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03961",
+  "name": "St. George International College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "200 - 605 Robson Street",
+    "locationId": "7666A188-E9E2-E411-91D2-00155D643006",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03975",
+  "name": "ILSC - Vancouver",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "540 Seymour Street",
+    "locationId": "879E6873-29D5-EF11-8150-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "200-1205 Melville St",
+    "locationId": "A6D4054E-572F-F011-8158-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "100-1199 West Pender St",
+    "locationId": "3825939E-CC94-F011-815E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "5961 Student Union Blvd",
+    "locationId": "B8A0CCDB-E926-F111-8166-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03979",
+  "name": "CEL Vancouver",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "300 – 1190 Melville Street",
+    "locationId": "1F2BF77D-24F9-EF11-8154-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04071",
+  "name": "Career City College",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "201 & 202 - 1634 Harvey Avenue",
+    "locationId": "A6174C10-3CFF-E411-80BF-00155D643007",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "57AE6254-A8AE-EF11-814D-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-04155",
+  "name": "CiiAT - The Canadian International Institute of Art Therapy",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "143 Joseph Street",
+    "locationId": "106C6344-EB28-E611-80C7-00155D643007",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04198",
+  "name": "Vancouver International College of Health and Wellness Inc.",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "Unit 128, 7080 River Road",
+    "locationId": "48141303-EEB9-E911-80E7-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04288",
+  "name": "Coastal College of British Columbia",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "145-1110 Ewen Ave",
+    "locationId": "1AD995BC-483D-EF11-8144-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Coquitlam",
+    "street": "208 - 1046 Austin Avenue",
+    "locationId": "53921BC8-0CBF-EF11-8150-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Coquitlam",
+    "street": "Unit 140 -1140 Austin Ave.,",
+    "locationId": "3A004EF4-2E51-F011-815B-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Coquitlam",
+    "street": "203- 1120 Westwood Street",
+    "locationId": "7D8D178A-1270-F111-816E-005056839366",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04370",
+  "name": "Pan Canada College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "200 - 13589 King George Blvd",
+    "locationId": "2E7876CE-7CC3-E911-80E7-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04662",
+  "name": "Vayu Aviation Ltd.",
+  "campuses": [
+   {
+    "city": "Kamloops",
+    "street": "2965 Airport Road",
+    "locationId": "A5E39AA3-F084-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04667",
+  "name": "Cumberland College for Applied Learning",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "203 - 7164 120 St",
+    "locationId": "E8F37E96-27CE-EB11-811F-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "932287D4-0D73-F011-815D-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-04766",
+  "name": "Guru Nanak Institute of Global Studies",
+  "campuses": [
+   {
+    "city": "Langley",
+    "street": "160 - 20728 Willoughby Town Centre Dr.",
+    "locationId": "AD25EFA8-B378-EC11-8127-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "2008 – 7445 132 Street",
+    "locationId": "A43A10B5-4854-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03734",
+  "name": "Borgie College",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "201 – 612 View St.",
+    "locationId": "A6C60621-A414-EF11-8143-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Richmond",
+    "street": "305-6411 Buswell St,",
+    "locationId": "CB7CB506-ED05-F111-8164-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03430",
+  "name": "Lost Boys - Campus VFX - Vancouver",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "1825 Victoria Diversion",
+    "locationId": "7A0B38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02204",
+  "name": "Joy Beauty School",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "200 - 4751 Garden City Road",
+    "locationId": "F41516D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "7928 Granville Street",
+    "locationId": "436B6115-9589-EA11-8106-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02392",
+  "name": "Ocean Quest Water Sports",
+  "campuses": [
+   {
+    "city": "Burnaby",
+    "street": "107 - 3790 Canada Way",
+    "locationId": "8A554B8F-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03608",
+  "name": "Aveda Institute Vancouver",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "1469 West 8th Avenue",
+    "locationId": "2B0EBADA-8B7F-F011-815D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "#100, 101-2828 152nd Street",
+    "locationId": "9B36B084-7257-E711-80D1-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03509",
+  "name": "Keystone College Ltd.",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "216 - 9801 King George Blvd",
+    "locationId": "88AFD526-3552-E811-80DD-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03472",
+  "name": "Vancouver Acting School",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "210 - 112 3rd Avenue East",
+    "locationId": "DE0B38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03368",
+  "name": "Vancouver College of Dental Hygiene Inc.",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "1205-6th Avenue",
+    "locationId": "08071DF6-5BEA-E611-80CF-2C44FD7CC789",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03187",
+  "name": "Vancouver School of Healing Arts",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "116 West 6th Avenue",
+    "locationId": "9F2A362B-FDC6-F011-8162-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03066",
+  "name": "Winston College",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "1176 8th Avenue",
+    "locationId": "6BA79DAB-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "New Westminster",
+    "street": "1176 8th Avenue",
+    "locationId": "11DFACAB-A5B7-F111-8178-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00529",
+  "name": "Pacific Horticulture College",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "505 Quayle Road",
+    "locationId": "A82D294D-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03953",
+  "name": "Global College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "298 - 1199 West Pender Street",
+    "locationId": "468B8C39-98F9-E411-80BF-00155D643007",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02103",
+  "name": "United Pacific College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "#2380-#2385 8888 Odlin Crescent",
+    "locationId": "35BF595F-1862-EE11-813C-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Richmond",
+    "street": "2010 & 2015 8888 Odlin Crescent",
+    "locationId": "9A2E2335-1D51-EF11-8145-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04254",
+  "name": "Fraser Coastal International College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "2130 - 8580 Alexandra Road",
+    "locationId": "7BB8B83D-4030-E711-80D0-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03641",
+  "name": "Heritage Community College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "110 - 8166 128 Street",
+    "locationId": "54D458C0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "Unit 100 - 759 Courtney Street",
+    "locationId": "87B2AADE-DFEF-F011-8163-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "201 - 12732 80 Avenue,",
+    "locationId": "E16A93DE-A35F-F111-8168-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03987",
+  "name": "International House Vancouver",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "103 ‐ 960 Quayside Drive",
+    "locationId": "EEDEFA54-E8D8-EF11-8150-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03972",
+  "name": "Language Studies International",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "201 - 806 Homer Street",
+    "locationId": "19655A52-A8B4-E911-80E6-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04002",
+  "name": "Bayswater Vancouver",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "549 Howe st 9th floor",
+    "locationId": "392C4331-34DB-EE11-8141-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03883",
+  "name": "Island Coastal Aviation Inc.",
+  "campuses": [
+   {
+    "city": "Pitt Meadows",
+    "street": "1013 - 18799 Airport Way",
+    "locationId": "EB14A798-FC36-E911-80E3-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04255",
+  "name": "DEA Canadian College",
+  "campuses": [
+   {
+    "city": "North Vancouver",
+    "street": "160 - 700 Marine Drive",
+    "locationId": "9AB4E167-A18B-E911-80E5-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04464",
+  "name": "Eclipse College",
+  "campuses": [
+   {
+    "city": "Nanaimo",
+    "street": "2221C McGarrigle Road",
+    "locationId": "7AAA4A23-A84B-EB11-8113-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "North Vancouver",
+    "street": "3305 Garibaldi Drive",
+    "locationId": "4F707278-50B2-E911-80E6-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03721",
+  "name": "Infofit Educators",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "102 - 1687 West Broadway",
+    "locationId": "E8D458C0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04466",
+  "name": "Canadian Regal Medi-Aesthetics Institute",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "5090 - 4000 No. 3 Road",
+    "locationId": "EE590844-DD64-EC11-8127-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Richmond",
+    "street": "5080 - 4000 No. 3 Road",
+    "locationId": "23AE5A67-6FAD-E911-80E6-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04470",
+  "name": "Guildford College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "205 - 5460 152 Street",
+    "locationId": "B87EFD67-5F44-EF11-8144-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "431F14F6-3259-F011-815B-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-04476",
+  "name": "JoinAir Helicopters Inc.",
+  "campuses": [
+   {
+    "city": "Chilliwack",
+    "street": "1-8409 Lockheed Place",
+    "locationId": "0D993EA7-6414-E911-80E2-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04515",
+  "name": "Matterhorn Crane & Rigging Training",
+  "campuses": [
+   {
+    "city": "Fort St. John",
+    "street": "9815 77 Ave",
+    "locationId": "28D60A99-B08D-EB11-811A-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Prince George",
+    "street": "10490 Old Cariboo Highway",
+    "locationId": "6806D05C-6900-F111-8164-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Northern Region"
+   },
+   {
+    "city": "Prince George",
+    "street": "7677 Pacific Street",
+    "locationId": "7000E4FE-D5BD-E911-80E7-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Northern Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04534",
+  "name": "HBG Academy",
+  "campuses": [
+   {
+    "city": "Burnaby",
+    "street": "2655-4720 Kingsway Metrotown Tower II",
+    "locationId": "023C2D5C-E543-EC11-8126-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "6163 University Boulevard",
+    "locationId": "F7D6A789-1954-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "C671 - 800 Robson Street",
+    "locationId": "2C724805-1B54-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04081",
+  "name": "VanWest College (Kelowna)",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "104 - 532 Leon Avenue",
+    "locationId": "E34B88F5-F266-E511-80C3-00155D643007",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04408",
+  "name": "Canada YC Music Academy",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "2335 - 8888 Odlin Crescent",
+    "locationId": "37056A44-B642-EA11-80F9-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00045",
+  "name": "LaSalle College Vancouver",
+  "campuses": [
+   {
+    "city": "",
+    "street": "",
+    "locationId": "D8FA151E-2AFC-E911-80F5-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Vancouver",
+    "street": "2808 Bradfield Court",
+    "locationId": "EFD48B61-5172-F011-815D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04308",
+  "name": "Royal Bridge College",
+  "campuses": [
+   {
+    "city": "",
+    "street": "",
+    "locationId": "F284C9AF-7592-EB11-811C-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Port Coquitlam",
+    "street": "2567 Lougheed Highway",
+    "locationId": "7FFC0039-BD26-EC11-8125-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00657",
+  "name": "Academy of Excellence Hair Design & Aesthetics Ltd.",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "303 Goldstream Avenue",
+    "locationId": "1A772163-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02056",
+  "name": "York Community College Ltd",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "203, 205-14225 57 Ave",
+    "locationId": "DEB645F3-950B-EE11-8139-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "F6B77A99-E9B2-F111-8177-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03147",
+  "name": "Stenberg College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "750 - 13450 102Nd Avenue",
+    "locationId": "0DA89DAB-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Kamloops",
+    "street": "774 Victoria Street",
+    "locationId": "20555C4A-7B81-E411-9E7E-00155D643006",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Duncan",
+    "street": "202 - 138 Craig Street",
+    "locationId": "BFF4D65E-4357-E511-80C3-00155D643007",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Kelowna",
+    "street": "100 1632 Dickson Ave.",
+    "locationId": "731A2DD0-C721-EA11-80F6-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "10072 King George Blvd",
+    "locationId": "A2C2DF8E-853C-EA11-80F9-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "distance",
+    "locationId": "E7A0A67D-262B-EE11-813A-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Vancouver",
+    "street": "200 ‐ 1050 Alberni Street",
+    "locationId": "3C0B21BE-CA55-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Kelowna",
+    "street": "200 - 436 Bernard Avenue",
+    "locationId": "9CD38F44-07BC-F011-8162-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Prince George",
+    "street": "204 – 1157 5th Avenue",
+    "locationId": "846497A1-4E6B-F111-8168-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Northern Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "10060 King George Blvd.",
+    "locationId": "28ADF4B4-A057-E711-80D1-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03555",
+  "name": "Canadian College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "200 - 1050 Alberni Street",
+    "locationId": "CED358C0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03602",
+  "name": "Edison College Canada",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "14-3318 Oak Street",
+    "locationId": "FAD4AEC9-40CF-ED11-8137-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "800DC263-4679-F011-815D-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03921",
+  "name": "Acadia College",
+  "campuses": [
+   {
+    "city": "Langley",
+    "street": "5 - 5333 216th Street",
+    "locationId": "F61451C6-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "217 - 9801 King George Boulevard",
+    "locationId": "406DA19A-9EA4-EC11-812A-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04040",
+  "name": "ACE Community College (ACC)",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "Unit 101-102 9486 120th Street",
+    "locationId": "752D468F-308E-EA11-8106-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04079",
+  "name": "Canadian College of English Language",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "450 - 1050 Alberni Street",
+    "locationId": "93D4C2B0-6CF3-E411-80BF-00155D643007",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04242",
+  "name": "Urban Body Laser Training Academy",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "Suite 517 - 750 West Broadway",
+    "locationId": "31B1C8A4-CD81-F011-815E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "860 - 777 Hornby Street",
+    "locationId": "4C5E297B-FBF7-E811-80E2-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04582",
+  "name": "Vancouver Davis College Ltd.",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "2370 - 4000 No. 3 Road 2nd Floor",
+    "locationId": "DC4F2177-F4E2-EE11-8141-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04712",
+  "name": "Weston College",
+  "campuses": [
+   {
+    "city": "Burnaby",
+    "street": "603 - 5050 Kingsway",
+    "locationId": "267272AC-B899-EC11-812A-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "2CE24B4D-13ED-F111-817A-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-00165",
+  "name": "Academy of Learning College - Richmond",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "220-4351 No 3 Road",
+    "locationId": "9D2C7683-4832-EA11-80F8-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00285",
+  "name": "Tzu Chi International College of Traditional Chinese Medicine (TCICTCM)",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "200 - 1215 West Broadway",
+    "locationId": "7B276117-FAD4-E511-80C7-00155D643007",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00556",
+  "name": "Montessori Training Centre of British Columbia",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "1410 Nanton Avenue",
+    "locationId": "F96B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "North Vancouver",
+    "street": "1325 East Keith Road",
+    "locationId": "D8E14A1E-362E-E911-80E3-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00647",
+  "name": "New Image College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "2nd Floor - 987 Granville Street",
+    "locationId": "D9E2E9A7-2200-E611-80C7-00155D643007",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00702",
+  "name": "Sundance College",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "200-8 Bastion Square",
+    "locationId": "B4DBCD16-422A-ED11-812D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00714",
+  "name": "Coastal Pacific Aviation Ltd.",
+  "campuses": [
+   {
+    "city": "Abbotsford",
+    "street": "30575 Approach Drive",
+    "locationId": "AC762163-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00831",
+  "name": "West Coast College of Massage Therapy - New Westminster",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "613 Columbia Street",
+    "locationId": "B115336A-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "100 - 818 Broughton Street",
+    "locationId": "AB6A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00912",
+  "name": "Victoria Conservatory of Music",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "900 Johnson Street",
+    "locationId": "3F15336A-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "210 - 1314 Lakepoint Way",
+    "locationId": "133F3D10-C0AD-EB11-811E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01365",
+  "name": "Kootenay Columbia College",
+  "campuses": [
+   {
+    "city": "Burnaby",
+    "street": "306-4538 Kingsway",
+    "locationId": "92B2CAF4-38E2-EE11-8141-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Nelson",
+    "street": "402 West Richards",
+    "locationId": "3CFFFF12-0288-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "217-9801 King George Blvd",
+    "locationId": "A1A0E182-A88D-F011-815E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02360",
+  "name": "Oshio College of Acupuncture and Herbology",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "100 - 3491 Saanich Road",
+    "locationId": "451516D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02566",
+  "name": "Metropolitan Community College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "100-322 Water St",
+    "locationId": "F7894580-7524-F011-8158-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02677",
+  "name": "Dorset College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "205 - 10114 King George Boulevard",
+    "locationId": "E1B30448-350E-EB11-810E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02706",
+  "name": "Innerstart Training and Education",
+  "campuses": [
+   {
+    "city": "Port Coquitlam",
+    "street": "1937 Prairie Avenue",
+    "locationId": "449E819D-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   },
+   {
+    "city": "Maple Ridge",
+    "street": "11982 Laity Street",
+    "locationId": "E96B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02852",
+  "name": "Cambria College",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "210-702 Fort Street",
+    "locationId": "046F8EA4-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "10388 Whalley Boulevard",
+    "locationId": "0991AC80-BA13-EB11-810E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "DA69C8F6-2704-F011-8154-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Victoria",
+    "street": "220-702 Fort Street",
+    "locationId": "F9BB60F8-8513-E911-80E2-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02974",
+  "name": "Taylor Pro Training",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "2654 Norris Road",
+    "locationId": "8CA69DAB-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "305 - 333 Terminal Avenue",
+    "locationId": "D2405E5B-9825-ED11-812D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03010",
+  "name": "Multihexa College BC",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "305 - 333 Terminal Avenue,",
+    "locationId": "19BA0BDE-8728-ED11-812D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "6C8C10D1-9999-F011-815F-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03087",
+  "name": "Vancouver Beijing College of Chinese Medicine",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "3135 - 8888 Odlin Crescent",
+    "locationId": "94A79DAB-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03328",
+  "name": "Edenbrook College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "Unit 320, 10362 King George Blvd",
+    "locationId": "9FB015A1-5D6A-EC11-8127-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "899 West 12th Ave",
+    "locationId": "00DD3722-54A0-EE11-813F-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "13750 96 Ave",
+    "locationId": "6971C0D6-54A0-EE11-813F-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "New Westminster",
+    "street": "330 E Columbia St",
+    "locationId": "5145314D-55A0-EE11-813F-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Abbotsford",
+    "street": "32900 Marshall Road",
+    "locationId": "C2919EB1-55A0-EE11-813F-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "4500 Oak Street",
+    "locationId": "08D009D5-21AC-EF11-814D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "1081 Burrard Street",
+    "locationId": "4EA1235E-22AC-EF11-814D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03445",
+  "name": "Pacific Rim College",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "229 - 560 Johnson Street",
+    "locationId": "970B38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Saanichton",
+    "street": "6370 Old West Saanich Road",
+    "locationId": "1A205218-55BB-E711-80D9-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03468",
+  "name": "Insignia College",
+  "campuses": [
+   {
+    "city": "Delta",
+    "street": "101 - 7500 Ottawa St.",
+    "locationId": "FC88388D-62F7-E911-80F4-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "206 - 10252 City Parkway",
+    "locationId": "1A2BFF41-885F-EC11-8127-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03500",
+  "name": "Ascentia Career Institute",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "301 - 1680 Water St.",
+    "locationId": "5213E4D2-F5C9-EF11-8150-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03791",
+  "name": "Animal Haven Grooming",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "110 - 14620 64th Avenue",
+    "locationId": "7CD558C0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03834",
+  "name": "Canadian Vocational Training Centre",
+  "campuses": [
+   {
+    "city": "Vernon",
+    "street": "101 – 3306 32nd Avenue",
+    "locationId": "0949ABBD-FFCD-EB11-811F-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Langley",
+    "street": "203 - 5735 203rd. Street",
+    "locationId": "34B075F1-29C8-ED11-8135-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Kamloops",
+    "street": "305 - 153 Seymour Street",
+    "locationId": "51CEDF7F-2AC8-ED11-8135-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Prince George",
+    "street": "Unit 201 - 490 Quebec Street",
+    "locationId": "BC68F4EA-AEF8-F011-8163-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Northern Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03970",
+  "name": "SSLC College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "2nd and 3rd floor 549 Howe Street",
+    "locationId": "7966DE40-C459-EB11-8113-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "200 & 203 535 Howe Street,",
+    "locationId": "42333734-34AE-ED11-8135-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "103 - 31 Bastion Square",
+    "locationId": "DBFD5E5C-003C-E711-80D0-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03977",
+  "name": "Vancouver International College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "800 – 549 Howe Street",
+    "locationId": "67D7C9FA-D24D-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03981",
+  "name": "OIEG Oxford International Education Group",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "#250 - 815 West Hastings Street",
+    "locationId": "945A55AB-1AF4-E411-80BF-00155D643007",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "112E3D4A-1EBF-EF11-8150-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-04286",
+  "name": "Pacific Coastal College of Massage Therapy",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "430 - 1152 Mainland Street",
+    "locationId": "A9CCEDE4-7DDB-EB11-8120-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04313",
+  "name": "NPC College of Arts and Design",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "3260-8888 Odlin Crescent",
+    "locationId": "6029B0D0-0D23-ED11-812D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "300-2055 152 Street",
+    "locationId": "6F3E173E-41A6-F111-8176-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Richmond",
+    "street": "2110-8888 Odlin Crescent",
+    "locationId": "3C095E38-E2CC-E811-80E1-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04479",
+  "name": "Manual Osteopathic College of Canada",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "Suite 430, 1152 Mainland Street",
+    "locationId": "C624427C-A524-ED11-812D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vernon",
+    "street": "200-3400 30th Ave",
+    "locationId": "9A82DB3C-A132-F011-8158-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04600",
+  "name": "Metro Vancouver Community College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "2115 - 8766 McKim Way",
+    "locationId": "A318712E-4B08-ED11-812C-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00208",
+  "name": "Vancouver Career College",
+  "campuses": [
+   {
+    "city": "Coquitlam",
+    "street": "5 - 1180 Pinetree Way",
+    "locationId": "2F1616D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Burnaby",
+    "street": "509 - 5021 Kingsway",
+    "locationId": "401616D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "230 - 13401 108Th Avenue",
+    "locationId": "646A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "11125 124 Street",
+    "locationId": "776A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "5th Floor, 549 Howe Street",
+    "locationId": "B6F721BD-2B60-EB11-8113-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Abbotsford",
+    "street": "2121 Clearbrook Road",
+    "locationId": "D69E332A-7FF8-E611-80CF-2C44FD7CC789",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Agassiz",
+    "street": "2812 Chowat Road",
+    "locationId": "CE6D73CA-20AF-E911-80E6-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00677",
+  "name": "Operators Training School",
+  "campuses": [
+   {
+    "city": "Aldergrove",
+    "street": "26859 8th Avenue",
+    "locationId": "A914336A-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01422",
+  "name": "Rhodes Wellness College Ltd.",
+  "campuses": [
+   {
+    "city": "Abbotsford",
+    "street": "29592 Galahad Crescent Anam Cara Farm and Learning Centre",
+    "locationId": "F18236C7-809D-F011-815F-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "116 West 6th Avenue",
+    "locationId": "4FBF920B-FEC6-F011-8162-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01564",
+  "name": "Pacific Institute of Culinary Arts",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "101 - 1505 West 2nd Avenue",
+    "locationId": "54124771-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03117",
+  "name": "Drake International Healthcare Education",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "200 - 535 West 10th Avenue",
+    "locationId": "D6A79DAB-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "10590 King George Boulevard",
+    "locationId": "7B5A1468-ACEC-EA11-810C-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03162",
+  "name": "CDI College of Business, Technology & Health Care",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "100-11125 124Th Street",
+    "locationId": "131516D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Burnaby",
+    "street": "500-5021 Kingsway",
+    "locationId": "151516D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Richmond",
+    "street": "290 - 4351 No 3 Road",
+    "locationId": "1C1516D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "112-14928 56th Avenue",
+    "locationId": "5A8925B4-CD3B-EA11-80F9-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03473",
+  "name": "Academy of Learning College - Surrey",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "102 - 13753 72nd Avenue",
+    "locationId": "DD0B38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03556",
+  "name": "Hitek Computer School",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "8886 Hudson Street",
+    "locationId": "CD6A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "1100 ‐ 1200 West 73rd Avenue",
+    "locationId": "B3D90D59-E605-E811-80DC-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03588",
+  "name": "Madlab School of Fitness",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "1980 Clark Drive",
+    "locationId": "F1D358C0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "2473820B-7EDE-EB11-8120-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03876",
+  "name": "Columbia Paramedic Academy",
+  "campuses": [
+   {
+    "city": "Langley",
+    "street": "10-8948 202nd Street",
+    "locationId": "F01300D0-7F5D-EA11-80FF-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "Various Locations",
+    "locationId": "35DA2E38-815D-EA11-80FF-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Victoria",
+    "street": "20 Burnside Road W",
+    "locationId": "7F4D5F2D-9496-ED11-8131-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03954",
+  "name": "GEOS Languages Plus",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "Unit 405 – 568 Seymour Street",
+    "locationId": "91171603-38C1-EA11-810B-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03958",
+  "name": "EF International Language Campus",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "Unit 200 - 750 Cambie Street",
+    "locationId": "1938F83A-A8C4-E711-80D9-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "1952 Blanshard Street",
+    "locationId": "6B6ABFA9-846E-E811-80DE-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03984",
+  "name": "Cloud Nine College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "Unit 2370 - 4000 No.3 Rd",
+    "locationId": "54C5901B-8BB7-F111-8178-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Richmond",
+    "street": "Unit 2370 - 4000 No.3 Rd",
+    "locationId": "AF77447A-9C87-F111-816E-005056839366",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04243",
+  "name": "Davis Academy",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "400 - 1130 West Pender Street",
+    "locationId": "3D201E5D-11BC-F011-8162-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04475",
+  "name": "Vancouver Aviation College",
+  "campuses": [
+   {
+    "city": "Pitt Meadows",
+    "street": "120 - 18799 Airport Way",
+    "locationId": "86105041-C975-E911-80E4-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00209",
+  "name": "West Coast College of Health Care",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "204-9648 128 Street",
+    "locationId": "B05D9554-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00745",
+  "name": "Automotive Training Centre",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "12160 88th Avenue",
+    "locationId": "F2762163-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01524",
+  "name": "Canadian Sports Business Academy",
+  "campuses": [
+   {
+    "city": "Whistler",
+    "street": "202-4295 Blackcomb Way",
+    "locationId": "19C2607F-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03289",
+  "name": "Skyquest Aviation Ltd.",
+  "campuses": [
+   {
+    "city": "Langley",
+    "street": "5333 216 Street, Hangar 1",
+    "locationId": "A4EFDEB2-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03968",
+  "name": "Inlingua Victoria College of Languages",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "101-910 Government Street",
+    "locationId": "10856628-0703-E511-80BF-00155D643007",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04230",
+  "name": "Eureka College of Canada",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "202-889 Carnarvon Street",
+    "locationId": "1EBAE478-84C3-ED11-8135-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04471",
+  "name": "Canada Education Technology College",
+  "campuses": [
+   {
+    "city": "Kamloops",
+    "street": "348 Tranquille Road",
+    "locationId": "5F4CD128-736F-ED11-8131-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Richmond",
+    "street": "203 - 6151 Westminster Highway",
+    "locationId": "E0A8E50A-22C2-EF11-8150-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04489",
+  "name": "Beauty College of Canada",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "#101 – 8140 Cook road",
+    "locationId": "152D9C1D-E5C8-ED11-8135-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Richmond",
+    "street": "110-8311 Westminster hwy",
+    "locationId": "BA75D398-02C8-F111-8178-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00201",
+  "name": "Academy of Learning College - Vancouver - Broadway",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "302-2555 Commercial Drive",
+    "locationId": "AE5D9554-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "North Vancouver",
+    "street": "202-50 Lonsdale Avenue",
+    "locationId": "B213166C-A2D7-EC11-812B-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00202",
+  "name": "Academy of Learning College - Victoria",
+  "campuses": [
+   {
+    "city": "Nanaimo",
+    "street": "7-1551 Estevan Road",
+    "locationId": "086B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Kamloops",
+    "street": "699 Victoria Street",
+    "locationId": "0A1BA610-35E5-E411-91D2-00155D643006",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Langford",
+    "street": "200-754 Goldstream Ave",
+    "locationId": "D5525C44-760E-F011-8158-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Kelowna",
+    "street": "204 - 347 Leon Avenue,",
+    "locationId": "71AE29D1-E373-F011-815D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "6E4AA849-EAB2-F111-8177-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-01763",
+  "name": "BC Helicopters Ltd.",
+  "campuses": [
+   {
+    "city": "Abbotsford",
+    "street": "1404 Townline Road",
+    "locationId": "3E134771-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03574",
+  "name": "Neha Hair Dressing School",
+  "campuses": [
+   {
+    "city": "Delta",
+    "street": "9333-120th Street",
+    "locationId": "AED358C0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03763",
+  "name": "InFocus Film School Inc.",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "554 Seymour Street",
+    "locationId": "72E3BF28-834F-EB11-8113-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "55E6DEA8-8292-F011-815E-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03792",
+  "name": "Western British Columbia Polytechnic College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "202-5811 Cooney Road",
+    "locationId": "11FC7823-0804-EF11-8143-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04216",
+  "name": "NorthStar Community College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "Unit 204 14888 104th Avenue",
+    "locationId": "78155210-0EFC-EE11-8143-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04438",
+  "name": "Institute of Holistic Sexology",
+  "campuses": [
+   {
+    "city": "West Kelowna",
+    "street": "911 Guest Road",
+    "locationId": "D7F1C1A8-098C-EA11-8106-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "",
+    "street": "Various locations",
+    "locationId": "2833FF86-0A8C-EA11-8106-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-00193",
+  "name": "Discovery Community College",
+  "campuses": [
+   {
+    "city": "Campbell River",
+    "street": "1130 Shoppers Row",
+    "locationId": "556A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Maple Ridge",
+    "street": "22141 119 Avenue",
+    "locationId": "5B6A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   },
+   {
+    "city": "Nanaimo",
+    "street": "101 - 495 Dunsmuir Street",
+    "locationId": "616A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "10040 King George Boulevard",
+    "locationId": "666A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Courtenay",
+    "street": "4640 Headquarters Road",
+    "locationId": "6D6A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Nanaimo",
+    "street": "6085 Uplands Drive",
+    "locationId": "8C6A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Vancouver Island",
+    "street": "Various Location",
+    "locationId": "8F6A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Kelowna",
+    "street": "355 Terai Court",
+    "locationId": "C3AC3906-F4A9-EB11-811E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Nanaimo",
+    "street": "Kiwanis Lodge 1233 Kiwanis Crescent",
+    "locationId": "A33D3033-0BB8-EB11-811E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Ladysmith",
+    "street": "Oyster Harbour Seniors Community 1127 4th Avenue",
+    "locationId": "4EBDCEF8-10B8-EB11-811E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Merritt",
+    "street": "The Florentine 4100 Belshaw Street",
+    "locationId": "005CD79A-11B8-EB11-811E-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Nelson",
+    "street": "Mountain Lake Seniors Community 908 11th Street",
+    "locationId": "0D28230F-12B8-EB11-811E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Port Alberni",
+    "street": "Work BC Port Alberni Office 4805-B Mar St",
+    "locationId": "5C1B33B9-12B8-EB11-811E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Various",
+    "street": "TBA",
+    "locationId": "8802CC9F-32C2-EB11-811E-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Vernon",
+    "street": "3050 29 Avenue,",
+    "locationId": "30825744-1196-EF11-814C-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Kelowna",
+    "street": "150 - 1605 Sutherland Avenue",
+    "locationId": "263A41A6-07BC-F011-8162-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Langford",
+    "street": "117 – 777 Goldstream Avenue",
+    "locationId": "50D7B7E7-07BC-F011-8162-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Victoria",
+    "street": "231 Regina Avenue",
+    "locationId": "D7D1ACA1-2FD5-F011-8163-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Prince George",
+    "street": "203 – 1299 3rd Ave",
+    "locationId": "40F465D6-BDED-F011-8163-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Northern Region"
+   },
+   {
+    "city": "Chilliwack",
+    "street": "29 Landing Drive",
+    "locationId": "FD69AC4E-8EAC-F111-8176-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00340",
+  "name": "Focus College",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "9, 10 - 1753 Dolphin Avenue",
+    "locationId": "8B536E45-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "C72DF6D4-00DC-EE11-8141-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Abbotsford",
+    "street": "306 – 2777 Gladwin Road",
+    "locationId": "390C4AC9-C863-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "Units 105, 207, 208 - 13710 94A Ave",
+    "locationId": "2E17A4C3-A477-F011-815D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00545",
+  "name": "Vancouver Art Therapy Institute",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "1575 Johnston Street",
+    "locationId": "7C2D294D-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00638",
+  "name": "Kosmetae Academy",
+  "campuses": [
+   {
+    "city": "Abbotsford",
+    "street": "240-3720 Townline Road",
+    "locationId": "304A029C-533A-EF11-8144-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "A0AEB92B-E9B2-F111-8177-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-00659",
+  "name": "Blanche Macdonald Centre",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "100 - 555 West 12th Avenue",
+    "locationId": "26772163-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "460 Robson Street",
+    "locationId": "EA6B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "410 Robson Street",
+    "locationId": "EE6B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00724",
+  "name": "Southern Interior Flight Centre",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "6305 Airport Way",
+    "locationId": "B1762163-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00731",
+  "name": "Pacific Flying Club",
+  "campuses": [
+   {
+    "city": "Delta",
+    "street": "4 - 4335 Skeena Street",
+    "locationId": "98762163-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01529",
+  "name": "Orca Institute",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "1202 - 1255 Bidwell Street",
+    "locationId": "F6C1607F-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01682",
+  "name": "Cambridge College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "280-8128 128 St",
+    "locationId": "AD5D0F09-5A2B-F011-8158-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "109-8166 128 St",
+    "locationId": "96426063-5B2B-F011-8158-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "3241A3BF-5F2B-F011-8158-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-02275",
+  "name": "Ashton College",
+  "campuses": [
+   {
+    "city": "",
+    "street": "101-1678 West Broadway",
+    "locationId": "CD24B11D-56FF-EA11-810D-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Vancouver",
+    "street": "459-409 Granville Street",
+    "locationId": "7C03C113-C1F2-EE11-8143-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02684",
+  "name": "Central College",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "200 - 60 Eighth Street",
+    "locationId": "00532A7F-A248-E811-80DD-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03036",
+  "name": "Greystone College of Business and Technology",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "540 Seymour Street",
+    "locationId": "557C52FB-86D6-EE11-8141-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "BBE5C3B6-1397-EF11-814C-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Vancouver",
+    "street": "200-1205 Melville St",
+    "locationId": "741453F5-4D2F-F011-8158-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "100-1199 West Pender St",
+    "locationId": "A015F5F5-1CBC-F011-8162-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03154",
+  "name": "Principal Air",
+  "campuses": [
+   {
+    "city": "Abbotsford",
+    "street": "Unit D- 30460 Liberator Ave",
+    "locationId": "2CD98916-E151-E711-80D1-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03167",
+  "name": "Canscribe Career College",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "1226 Ellis Street",
+    "locationId": "A9510539-F622-EC11-8124-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Kelowna",
+    "street": "1226 Ellis Street",
+    "locationId": "242A3829-9C96-ED11-8131-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Bella Bella",
+    "street": "220 Woyala Avenue",
+    "locationId": "4F7F9C37-FFB8-F111-8178-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03387",
+  "name": "IH Career College",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "108 ‐ 960 Quayside Drive",
+    "locationId": "E2FCC1C6-5BDF-EF11-8151-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03397",
+  "name": "Think Tank Training Centre",
+  "campuses": [
+   {
+    "city": "North Vancouver",
+    "street": "107 West Esplanade",
+    "locationId": "420B38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   },
+   {
+    "city": "North Vancouver",
+    "street": "107 W. Esplanade",
+    "locationId": "C42983B5-1884-EE11-813C-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03467",
+  "name": "O'Brien Training",
+  "campuses": [
+   {
+    "city": "Prince George",
+    "street": "510 - 4330 Giscome Rd.",
+    "locationId": "2CB43E7F-FF88-F011-815E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Northern Region"
+   },
+   {
+    "city": "Vanderhoof",
+    "street": "Birky's Gravel Pit, Striegler Road,",
+    "locationId": "2DA834CD-0D4B-F111-8167-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Takla Landing",
+    "street": "Takla First Nation",
+    "locationId": "C5A972D9-6DD1-F111-8179-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Prince George",
+    "street": "Otway Road",
+    "locationId": "F867837F-2B58-E711-80D1-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Northern Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03515",
+  "name": "AET Paramedic Academy",
+  "campuses": [
+   {
+    "city": "North Vancouver",
+    "street": "14 - 1225 East Keith Road",
+    "locationId": "D1E9F058-9DE4-E911-80F4-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03563",
+  "name": "Mirage Spa Education Inc.",
+  "campuses": [
+   {
+    "city": "Cobble Hill",
+    "street": "10 - 1400 Cowichan Bay Road",
+    "locationId": "F2AAA530-1ED1-EA11-810B-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03936",
+  "name": "Kaplan International Languages",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "300 - 755 Burrard Street",
+    "locationId": "0A1551C6-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03952",
+  "name": "Can Quest International College Inc.",
+  "campuses": [
+   {
+    "city": "North Vancouver",
+    "street": "104 - 1975 Lonsdale Avenue",
+    "locationId": "756BED36-25F7-EC11-812C-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03999",
+  "name": "Montair",
+  "campuses": [
+   {
+    "city": "Pitt Meadows",
+    "street": "160-18799 Airport Way",
+    "locationId": "676A468F-D8E4-EF11-8152-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04003",
+  "name": "On The Mic Training",
+  "campuses": [
+   {
+    "city": "",
+    "street": "",
+    "locationId": "0B0CC0C0-04F0-F111-817A-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Vancouver",
+    "street": "101 Powell Street",
+    "locationId": "24811A98-6A4A-E811-80DD-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04191",
+  "name": "Vancouver Island College",
+  "campuses": [
+   {
+    "city": "",
+    "street": "",
+    "locationId": "AD9CFE79-DBD7-F111-817A-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Nanaimo",
+    "street": "102-6543 Portsmouth Road",
+    "locationId": "A4D19301-59A0-E611-80CC-2C44FD7CC78A",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04220",
+  "name": "RPI College",
+  "campuses": [
+   {
+    "city": "",
+    "street": "",
+    "locationId": "BE924A38-F891-ED11-8131-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "North Vancouver",
+    "street": "301 - 1221 Lonsdale Ave",
+    "locationId": "17A6DC54-07FD-EE11-8143-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04224",
+  "name": "Sunny International College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "238 1501 West Broadway",
+    "locationId": "8922EE32-9F59-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04275",
+  "name": "The Cut Fashion Design Academy",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "1886 West 1st Avenue",
+    "locationId": "9B527F0A-2054-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "1888 W 1st Ave.",
+    "locationId": "BE4D1384-CE1E-E711-80D0-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04276",
+  "name": "Vancouver Premier College of Business and Management Ltd",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "103 - 5300 No. 3 Road Lansdowne Centre",
+    "locationId": "A7F8C5E0-6D2E-EA11-80F8-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04310",
+  "name": "Beautywave School and Supply Inc.",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "13089 72 Avenue",
+    "locationId": "FDEF79DE-9064-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04315",
+  "name": "Royal Byng College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "309 – 6411 Buswell Street",
+    "locationId": "52069996-1B19-EF11-8143-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04356",
+  "name": "Glenn College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "298 - 1199 West Pender Street",
+    "locationId": "BB4788F5-AADD-EB11-8120-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "298 - 1199 West Pender Street",
+    "locationId": "8E27E822-2531-EC11-8125-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04375",
+  "name": "CMA College",
+  "campuses": [
+   {
+    "city": "Mayne Island",
+    "street": "742 Steward Drive",
+    "locationId": "E5F5B184-10FA-EB11-8121-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Victoria",
+    "street": "100 – 852 Fort Street",
+    "locationId": "85F6BE20-B8E4-EF11-8152-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04423",
+  "name": "Story Institute",
+  "campuses": [
+   {
+    "city": "Prince George",
+    "street": "2211 Nicholson Steet",
+    "locationId": "0D81CD8C-A606-ED11-812C-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Northern Region"
+   },
+   {
+    "city": "Prince George",
+    "street": "1773 Lyon Street South",
+    "locationId": "4DD30231-2651-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Northern Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "932 Balmoral Rd",
+    "locationId": "E0931314-0F27-F111-8166-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "320 - 640 West Broadway",
+    "locationId": "062AF0A5-B6A8-E911-80E6-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04528",
+  "name": "Vancoderm Academy",
+  "campuses": [
+   {
+    "city": "North Vancouver",
+    "street": "230 - 150 Esplanade West",
+    "locationId": "F9A6A583-7EC8-EB11-811F-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04652",
+  "name": "Fine Vintage Ltd.",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "39 Smithe Street",
+    "locationId": "6B9C2E05-FFD8-EB11-8120-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04675",
+  "name": "Ashford Career College",
+  "campuses": [
+   {
+    "city": "Coquitlam",
+    "street": "1214 - 2929 Barnet Highway",
+    "locationId": "BFBFD99B-05C3-EB11-811E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "West Vancouver",
+    "street": "1854 Marine Drive",
+    "locationId": "0D28D8F0-05C3-EB11-811E-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "Unit 107 - 5550 152 Street",
+    "locationId": "F71ADAB3-02B6-F111-8178-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "3B3D75B4-81B7-F111-8178-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-04735",
+  "name": "Ritz Training College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "2335 - 4000 Number 3 Road",
+    "locationId": "C9734FC0-9B64-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01829",
+  "name": "Nu-Way Hairdressing & Esthetics School (International)",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "116B - 9547 152nd Street",
+    "locationId": "D8124771-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03355",
+  "name": "Beauty Gateway Aesthetics & Aromatherapy School Inc.",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "200-8271 Westminster Highway",
+    "locationId": "FA0A38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03388",
+  "name": "Royal Metro College",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "323-800 Carnarvon Street",
+    "locationId": "02249DF4-E224-EF11-8144-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04064",
+  "name": "Gibson's Barber Shop and School",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "105 - 2355 Millstream Road",
+    "locationId": "6F20BDB7-1906-E511-80BF-00155D643007",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04231",
+  "name": "Walker Crane Group Ltd.",
+  "campuses": [
+   {
+    "city": "Abbotsford",
+    "street": "30746 South Fraser Way",
+    "locationId": "C58D3DDB-2887-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00473",
+  "name": "ISS Language and Career College of BC",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "2610 Victoria Drive",
+    "locationId": "AE692D24-E473-F011-815D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00542",
+  "name": "Living Systems: Family Systems Counselling, Education, Training and Research Society",
+  "campuses": [
+   {
+    "city": "North Vancouver",
+    "street": "133-901 3rd St W",
+    "locationId": "9A5784EA-D91A-EB11-810F-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00595",
+  "name": "En'owkin Centre",
+  "campuses": [
+   {
+    "city": "Penticton",
+    "street": "154 En'owkin Trail",
+    "locationId": "5FB8AA6E-DAD5-EB11-811F-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00597",
+  "name": "Native Education College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "237, 285 East 5th Avenue",
+    "locationId": "062D294D-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Smithers",
+    "street": "1188 Main Street",
+    "locationId": "AF48F40E-41A8-EB11-811E-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "E8F73E26-B8A0-F111-8176-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-02018",
+  "name": "College Educacentre College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "842 Thurlow St Unit 2nd/3rd Fl",
+    "locationId": "A2D31439-C87A-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "300-10183 152A Street",
+    "locationId": "E335597C-4D5C-F011-815B-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "842 Thurlow St Unit 2nd/3rd Fl",
+    "locationId": "DFC8BD3B-862C-E811-80DC-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03314",
+  "name": "Glacier Air",
+  "campuses": [
+   {
+    "city": "Squamish",
+    "street": "46001 Government Road, Squamish Municipal Airport",
+    "locationId": "D4EFDEB2-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03535",
+  "name": "Sea Land Air Flight Centre",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "2010 - 4151 Hazelbridge Way",
+    "locationId": "C96B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03550",
+  "name": "Seabird College",
+  "campuses": [
+   {
+    "city": "Agassiz",
+    "street": "2812 Chowat Road",
+    "locationId": "9DD358C0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03966",
+  "name": "Global Village Victoria",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "Suite 200 - 1290 Broad Street",
+    "locationId": "B8A00EA7-3CF4-E411-80BF-00155D643007",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "1939 Sooke Road",
+    "locationId": "54DD6EB6-2B35-F111-8166-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04412",
+  "name": "Centre for Indigenous Health Leadership",
+  "campuses": [
+   {
+    "city": "West Vancouver",
+    "street": "501-100 Park Royal South",
+    "locationId": "2F4042AE-07A7-E811-80DE-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04556",
+  "name": "I Lander College",
+  "campuses": [
+   {
+    "city": "Nanaimo",
+    "street": "G-1713 Bowen Road",
+    "locationId": "6726D4DB-474D-EC11-8127-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04693",
+  "name": "Vancouver Churchill College",
+  "campuses": [
+   {
+    "city": "Burnaby",
+    "street": "200-5000 Kingsway",
+    "locationId": "297E0740-4B45-F011-8159-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04749",
+  "name": "Aquila Aviation Ltd",
+  "campuses": [
+   {
+    "city": "Abbotsford",
+    "street": "3 - 1245 Tower Street",
+    "locationId": "4A8C0EB2-4B51-ED11-8130-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04767",
+  "name": "Future Link College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "112 - 12888 80 Ave",
+    "locationId": "36A761BE-A8D8-ED11-8137-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "1840B669-0169-F111-8168-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-00973",
+  "name": "Canadian Acupressure College",
+  "campuses": [
+   {
+    "city": "Nanaimo",
+    "street": "1046B Shelby Ann Avenue",
+    "locationId": "72A8E515-B864-EA11-8100-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02287",
+  "name": "West Coast Institute for Studies in Anthroposophy",
+  "campuses": [
+   {
+    "city": "Lumby",
+    "street": "730 Whitevale Road",
+    "locationId": "68FC9BC5-614D-EC11-8127-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Duncan",
+    "street": "2148 Lakeside Road",
+    "locationId": "9D5EE77C-C9F4-E711-80DB-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "North Vancouver",
+    "street": "2725 St. Christophers Road",
+    "locationId": "B1400DA6-CAF4-E711-80DB-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02629",
+  "name": "Electrical Joint Training Committee",
+  "campuses": [
+   {
+    "city": "Port Coquitlam",
+    "street": "100 - 1424 Broadway Street",
+    "locationId": "A29D819D-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   },
+   {
+    "city": "Port Coquitlam",
+    "street": "1405 Broadway Street",
+    "locationId": "F9BFF296-DAFD-E511-80C7-00155D643007",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03733",
+  "name": "Legends Academy",
+  "campuses": [
+   {
+    "city": "Abbotsford",
+    "street": "7 - 32700 George Ferguson Way",
+    "locationId": "05D558C0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Langley",
+    "street": "20585 Fraser Hwy",
+    "locationId": "AD7D4838-1A7D-EB11-811A-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01776",
+  "name": "M.C. College",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "610 - 620 1632 Dickson Avenue",
+    "locationId": "9815F67B-E473-F011-815D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04538",
+  "name": "Crescent Bay College Inc.",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "104 7485 130 Street",
+    "locationId": "3B58EB87-79F3-EE11-8143-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "FFFDB059-E9B2-F111-8177-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03857",
+  "name": "Wales Young Institute",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "203 - 604 Blackford St..",
+    "locationId": "0865A8FF-9118-EF11-8143-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "9520E7D3-57D9-F111-817A-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-00878",
+  "name": "Hair Art Academy",
+  "campuses": [
+   {
+    "city": "Langley",
+    "street": "104-20238 Fraser Highway",
+    "locationId": "426260DB-74F8-E611-80CF-2C44FD7CC789",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03285",
+  "name": "Kelowna College of Professional Counselling",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "2515 Pandosy Street",
+    "locationId": "868AE493-10F0-ED11-8137-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Kelowna",
+    "street": "103 - 251 Lawrence Avenue",
+    "locationId": "D7819E05-11F0-ED11-8137-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04217",
+  "name": "Maryland College Inc",
+  "campuses": [
+   {
+    "city": "Abbotsford",
+    "street": "210-34334 Forrest Terrace",
+    "locationId": "6DCE9BFD-962D-EF11-8144-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00267",
+  "name": "Gateway College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "702 - 333 Terminal Avenue",
+    "locationId": "E6B1ED18-1748-EE11-813A-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "300-1215 W. Broadway",
+    "locationId": "A675FF2C-DB63-EF11-8145-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02465",
+  "name": "UA Piping Industry College of BC",
+  "campuses": [
+   {
+    "city": "Delta",
+    "street": "101 - 1658 Fosters Way, Annacis Island",
+    "locationId": "79554B8F-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Fort St John",
+    "street": "7825 100th Avenue",
+    "locationId": "326B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Northern Region"
+   },
+   {
+    "city": "Thornhill",
+    "street": "3120 Highway 16 East",
+    "locationId": "D6C46806-5F38-E411-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Northern Region"
+   },
+   {
+    "city": "Houston",
+    "street": "1771 Hungerford Drive",
+    "locationId": "8BF0F865-4728-EB11-8110-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   },
+   {
+    "city": "Prince George",
+    "street": "198 Kingston Street",
+    "locationId": "FB925C6B-DE60-EB11-8113-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Northern Region"
+   },
+   {
+    "city": "Agassiz",
+    "street": "2812 Chowat Road",
+    "locationId": "E40908B2-DF60-EB11-8113-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03115",
+  "name": "Westcoast Adventure College",
+  "campuses": [
+   {
+    "city": "Sooke",
+    "street": "5449 Sooke Road",
+    "locationId": "CDA79DAB-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03402",
+  "name": "All Body Laser Corp. Training Institute",
+  "campuses": [
+   {
+    "city": "Port Coquitlam",
+    "street": "140 - 2627 Shaughnessy Street",
+    "locationId": "430B38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03432",
+  "name": "International Flight Centre Inc.",
+  "campuses": [
+   {
+    "city": "Delta",
+    "street": "1 - 7630 Montreal Street",
+    "locationId": "7D0B38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03455",
+  "name": "Divesafe International",
+  "campuses": [
+   {
+    "city": "Campbell River",
+    "street": "170 Dogwood Street",
+    "locationId": "0F649256-22A1-EA11-8106-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03758",
+  "name": "Western Community College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "9th floor - 13761 96 Ave",
+    "locationId": "F76BD6B1-0662-EE11-813C-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Abbotsford",
+    "street": "Hanger F, Unit 120 1185 Townline Road",
+    "locationId": "3863AC5F-66CB-EE11-8140-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Agassiz",
+    "street": "2812 Chowat Road",
+    "locationId": "3052ABCF-4311-EF11-8143-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "09B1B63E-A377-F011-815D-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   },
+   {
+    "city": "Surrey",
+    "street": "Unit 1129, 9686, 137 Street",
+    "locationId": "CA09184A-DA94-F011-815E-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Abbotsford",
+    "street": "Unit 201, 3670 Townline Road",
+    "locationId": "E4D29FBF-BCED-E811-80E1-2C44FD7CC78B",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "201-209 8318 120 Street",
+    "locationId": "534F44BC-5D73-E911-80E4-2C44FD7CC78B",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03784",
+  "name": "Victoria Academy of Dramatic Arts",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "805 Langham Court",
+    "locationId": "5547BF97-BB1C-EC11-8124-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "841 Fisgard St",
+    "locationId": "ED5CC1B9-630E-F011-8158-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03818",
+  "name": "ARV Canada College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "12631 Vickers Way",
+    "locationId": "5EDF3081-0EF7-EB11-8121-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "79B914ED-67EF-F111-817A-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-04452",
+  "name": "Refinery House Industry Commercial Arts Institute",
+  "campuses": [
+   {
+    "city": "Chilliwack",
+    "street": "201-46168 Yale Road",
+    "locationId": "ADA5134A-0064-EF11-8145-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Abbotsford",
+    "street": "33715 Essendene Avenue",
+    "locationId": "F74975AD-0064-EF11-8145-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Chilliwack",
+    "street": "5622 Vedder Road",
+    "locationId": "566694F5-0064-EF11-8145-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00027",
+  "name": "Vancouver Film School",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "200 - 198 West Hastings Street",
+    "locationId": "C55C9554-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "198 West Hastings Street",
+    "locationId": "1F1616D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "400 West Hastings Street",
+    "locationId": "211616D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "88 East Pender",
+    "locationId": "221616D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "1248 Franklin Street",
+    "locationId": "271616D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "151 West Cordova Street",
+    "locationId": "281616D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "392 West Hastings Street",
+    "locationId": "291616D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "420 Homer Street",
+    "locationId": "311616D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "142 Water Street",
+    "locationId": "55D2A978-61F6-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02902",
+  "name": "Canadian Outdoor Leadership Training - COLT",
+  "campuses": [
+   {
+    "city": "Campbell River",
+    "street": "41040 Gold River Highway PO Box 2160",
+    "locationId": "6E6F8EA4-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00221",
+  "name": "Excel Career College",
+  "campuses": [
+   {
+    "city": "Courtenay",
+    "street": "201, 205 - 841 Cliffe Avenue",
+    "locationId": "185E9554-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "202, 220 & 225 - 1207 Douglas Street",
+    "locationId": "81D59174-E982-EC11-8128-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Kelowna",
+    "street": "Unit 103 - 565 Bernard Avenue",
+    "locationId": "CBD563C1-DAB5-EC11-812B-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "130-9850 King George Blvd",
+    "locationId": "AD0B9A6E-E8DF-EE11-8141-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "300-15850 24th Ave",
+    "locationId": "6DB175DF-8F74-F011-815D-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01737",
+  "name": "Strava College",
+  "campuses": [
+   {
+    "city": "Delta",
+    "street": "245-7337 120 St",
+    "locationId": "361451EF-4316-F011-8158-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "Unit 200/02 - 8338 120th Street",
+    "locationId": "348A9CCA-39D2-F011-8163-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04225",
+  "name": "SBC College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "300 - 909 Burrard St.",
+    "locationId": "08A5DB57-2C13-E711-80CF-2C44FD7CC789",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04701",
+  "name": "True North International College",
+  "campuses": [
+   {
+    "city": "Burnaby",
+    "street": "6705 Randolf Ave",
+    "locationId": "BA346CC7-5CFC-EB11-8121-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02099",
+  "name": "Vancouver College of Massage Therapy (VCMT)",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "3rd Floor, 1050 West Pender Street",
+    "locationId": "EE6A2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "10060 King George Boulevard",
+    "locationId": "77C7B88B-61B3-F011-8160-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01007",
+  "name": "Interior Academy",
+  "campuses": [
+   {
+    "city": "Kamloops",
+    "street": "389 Tranquille Road",
+    "locationId": "FB8E0456-4AEF-ED11-8137-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Prince George",
+    "street": "193 Quebec Street",
+    "locationId": "AA947809-03B6-F111-8178-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Northern Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03469",
+  "name": "Dunsmuir College",
+  "campuses": [
+   {
+    "city": "",
+    "street": "",
+    "locationId": "23876E9F-E49F-F111-8176-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   },
+   {
+    "city": "Vancouver",
+    "street": "525 Dunsmuir Street",
+    "locationId": "DB0763C1-DE7F-F111-816E-005056839366",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04119",
+  "name": "Canadian College of Technology and Business",
+  "campuses": [
+   {
+    "city": "",
+    "street": "",
+    "locationId": "4957A16D-1973-F011-815D-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   },
+   {
+    "city": "Vancouver",
+    "street": "3rd and 4th Levels - 626 West Pender Street",
+    "locationId": "C0B400B4-98C5-F011-8162-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00989",
+  "name": "Okanagan Valley College of Massage Therapy Ltd.",
+  "campuses": [
+   {
+    "city": "Vernon",
+    "street": "200 - 3400 30th Avenue",
+    "locationId": "BA68FA5B-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03126",
+  "name": "Capital College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "540 - 4400 Hazelbridge Way",
+    "locationId": "E1A79DAB-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "AA4F2C4F-1ED5-EF11-8150-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03381",
+  "name": "SAE Institute",
+  "campuses": [
+   {
+    "city": "North Vancouver",
+    "street": "122-998 Harbourside Drive",
+    "locationId": "1C0B38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03642",
+  "name": "Vancouver Animation School",
+  "campuses": [
+   {
+    "city": "Burnaby",
+    "street": "270-5489 Byrne Road",
+    "locationId": "703E4B38-0F1A-EB11-810F-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Burnaby",
+    "street": "629 - 6378 Silver Avenue",
+    "locationId": "4E4949D3-18FE-F011-8164-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Burnaby",
+    "street": "270-5489 Byrne Road",
+    "locationId": "CEBB8936-26B4-E711-80D9-2C44FD7CC78B",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03762",
+  "name": "Victoria Academy of Ballet",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "2713 Quadra Street",
+    "locationId": "0B5DCC72-44EB-EB11-8120-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03938",
+  "name": "VanWest College (Vancouver)",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "200 - 1016 Nelson Street",
+    "locationId": "191551C6-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03959",
+  "name": "SELC Language College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "2nd Floor - 321 Water Street",
+    "locationId": "6A177E38-EFE2-E411-91D2-00155D643006",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "120-1155 West Pender St",
+    "locationId": "4677DC88-4FD0-EE11-8140-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "246B4760-8FDB-F011-8163-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03985",
+  "name": "LCI Language School",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "300-2808 Bradfield Court",
+    "locationId": "EA7183B4-5A78-F011-815D-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04136",
+  "name": "Canadian Khalsa College",
+  "campuses": [
+   {
+    "city": "Langley",
+    "street": "26345 62 Avenue",
+    "locationId": "79BBF531-61A9-EC11-812B-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Langley",
+    "street": "26345 62 Avenue",
+    "locationId": "D9F424B8-C7AA-EC11-812B-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04158",
+  "name": "Body Bar Laser Academy",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "Unit 101 ‐ 815 Vaughan Avenue",
+    "locationId": "62703CD8-D386-ED11-8131-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Coquitlam",
+    "street": "Unit 111 - 2957 Glen Drive",
+    "locationId": "2BBDD630-977F-F011-815D-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "123-3237 King George Blvd",
+    "locationId": "DEF2CC1A-03A2-E611-80CC-2C44FD7CC78A",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04210",
+  "name": "Canadian Community College Inc.",
+  "campuses": [
+   {
+    "city": "",
+    "street": "",
+    "locationId": "DAA85F51-449A-F011-815F-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   },
+   {
+    "city": "Vancouver",
+    "street": "525 Dunsmuir Street",
+    "locationId": "2EA3A709-D47F-F111-816E-005056839366",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00049",
+  "name": "Goh Ballet Academy",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "2345 Main Street",
+    "locationId": "642E294D-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01136",
+  "name": "Kutenai Art Therapy Institute",
+  "campuses": [
+   {
+    "city": "Nelson",
+    "street": "191 Baker Street",
+    "locationId": "23762163-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02149",
+  "name": "Canadian College of Performing Arts",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "1701 Elgin Road",
+    "locationId": "AEC2607F-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "625 Bank Street",
+    "locationId": "F1F12EB2-6F5B-E711-80D1-2C44FD7CC78B",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "1525 Begbie Street",
+    "locationId": "2133A579-715B-E711-80D1-2C44FD7CC78B",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00042",
+  "name": "Vancouver Academy of Music",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "1270 Chestnut Street",
+    "locationId": "582E294D-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00283",
+  "name": "Dominion Herbal College",
+  "campuses": [
+   {
+    "city": "Burnaby",
+    "street": "271 - 5489 Byrne Road",
+    "locationId": "115D9554-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00728",
+  "name": "Canadian Flight Centre",
+  "campuses": [
+   {
+    "city": "Pitt Meadows",
+    "street": "603, 604 - 11715 Baynes Road",
+    "locationId": "CA517778-24E9-E911-80F4-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Region"
+   },
+   {
+    "city": "Kamloops",
+    "street": "3073 Airport Road",
+    "locationId": "2B620E6A-4E46-E711-80D0-2C44FD7CC78B",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03166",
+  "name": "Okanagan Mountain Helicopters FTU Ltd.",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "5655 Airport Way",
+    "locationId": "BEEEDEB2-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03926",
+  "name": "Canadian National Institute of Business",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "203 - 10114 King George Blvd.",
+    "locationId": "524E3F70-A93A-F111-8166-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "AD7EC9BF-CF8A-F111-8175-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03974",
+  "name": "Pacific DanceArts",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "3626 East 4th Avenue",
+    "locationId": "F9966F77-1D23-E411-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04125",
+  "name": "D & H College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "Units 5005 and 5015 - 4000 No.3 Road",
+    "locationId": "A74019D6-8337-E811-80DD-2C44FD7CC78B",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04508",
+  "name": "Canadian Southwestern College",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "10011 Blundell Road",
+    "locationId": "00C3DC69-81AE-EB11-811E-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04587",
+  "name": "Princeton College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "516 Kingsway",
+    "locationId": "2E62531A-3835-F111-8166-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01258",
+  "name": "Senniyo Aesthetics International School of Canada Inc.",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "7300 Westminster Highway",
+    "locationId": "779A4578-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03232",
+  "name": "Northwest Culinary Academy of Vancouver",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "2725 Main Street",
+    "locationId": "34EFDEB2-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03266",
+  "name": "Pacific Rim Aviation Academy Inc.",
+  "campuses": [
+   {
+    "city": "Pitt Meadows",
+    "street": "393 - 18799 Airport Way",
+    "locationId": "7AEFDEB2-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02572",
+  "name": "Institute of Technology Development Canada",
+  "campuses": [
+   {
+    "city": "Vernon",
+    "street": "3104 30 Ave",
+    "locationId": "1ACC0A50-FDA1-EB11-811C-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   },
+   {
+    "city": "North Vancouver",
+    "street": "401 – 106 W 1st street",
+    "locationId": "8EB5BA79-8DF8-F011-8163-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03497",
+  "name": "Orane International College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "312-17750 65A Ave",
+    "locationId": "72F4B7DE-7C3A-F011-8159-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00705",
+  "name": "Diving Dynamics",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "1884 Ambrosi Road",
+    "locationId": "89762163-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03627",
+  "name": "Bob's Hair & Beauty Bar",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "50-9900 King George Blvd",
+    "locationId": "BA9866D7-42B1-F111-8176-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04137",
+  "name": "Avalon Community College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "201-13402 104 Ave",
+    "locationId": "71FD5615-9F1F-EF11-8143-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04461",
+  "name": "BV Conservatory",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "643 Broughton Street",
+    "locationId": "9C183DF9-607F-EA11-8102-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03294",
+  "name": "Vancouver College of Counsellor Training",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "#503 - 333 Terminal Avenue",
+    "locationId": "8850ED33-791E-E911-80E2-2C44FD7CC78B",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03539",
+  "name": "Canadian Aviation College",
+  "campuses": [
+   {
+    "city": "Pitt Meadows",
+    "street": "Hangar #72 - 18300 Ford Road",
+    "locationId": "6B7E4B7A-01AF-E911-80E6-2C44FD7CC78B",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03618",
+  "name": "SELC College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "321 Water Street 2nd Floor",
+    "locationId": "25D458C0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "100 & 120 - 1155 West Pender Street",
+    "locationId": "DD0A2B12-37FD-EC11-812C-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "AC30C172-8CAA-EE11-813F-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03662",
+  "name": "Western Maritime Institute",
+  "campuses": [
+   {
+    "city": "Ladysmith",
+    "street": "3519 Hallberg Road",
+    "locationId": "79D458C0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "",
+    "street": "Various Locations",
+    "locationId": "271516D0-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   },
+   {
+    "city": "Surrey",
+    "street": "603-13761 96 Ave",
+    "locationId": "3DDFBD9D-1C04-F011-8154-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03664",
+  "name": "Create Career College",
+  "campuses": [
+   {
+    "city": "Distance",
+    "street": "Distance",
+    "locationId": "1550A44A-D517-EB11-810F-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   },
+   {
+    "city": "Vancouver",
+    "street": "100 - 688 W Hastings St",
+    "locationId": "11148DEC-EFEC-F011-8163-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Burnaby",
+    "street": "650 - 4789 Kingsway",
+    "locationId": "B6AC9BCF-2551-E711-80D1-2C44FD7CC78B",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04763",
+  "name": "Sonu Beauty College Limited",
+  "campuses": [
+   {
+    "city": "Delta",
+    "street": "9257 120 St",
+    "locationId": "ACD47FE1-2482-ED11-8131-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01860",
+  "name": "Pacific Rim Early Childhood Institute Inc.",
+  "campuses": [
+   {
+    "city": "Cobble Hill",
+    "street": "Box 1086",
+    "locationId": "6E8B328A-835A-EB11-8113-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-04269",
+  "name": "CIRA Career College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "896 W 8th Ave -2nd Floor",
+    "locationId": "CE8F1BE6-DB30-EA11-80F8-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "250 - 815 W. Hastings St.",
+    "locationId": "D11BF445-9E03-F111-8164-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "B764CA3E-FDC7-F111-8178-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-04626",
+  "name": "Alison College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "206 - 7164 120 Street",
+    "locationId": "A04DA9C6-7866-EB11-8114-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04657",
+  "name": "ICCS College of Canada Ltd.",
+  "campuses": [
+   {
+    "city": "Distance",
+    "street": "",
+    "locationId": "2B770DAF-3D90-ED11-8131-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-02647",
+  "name": "Canadian College of Naturopathic Medicine - Boucher",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "200 - 435 Columbia Street",
+    "locationId": "CA9D819D-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03114",
+  "name": "Kitamaat Valley Education Society",
+  "campuses": [
+   {
+    "city": "Kitimat",
+    "street": "1352 Alexander Avenue",
+    "locationId": "D2A79DAB-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Northern Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03403",
+  "name": "Vancouver Island School of Art",
+  "campuses": [
+   {
+    "city": "Victoria",
+    "street": "302 - 733 Johnson St",
+    "locationId": "314F33E6-7CAF-EB11-811E-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Vancouver Island Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03501",
+  "name": "Elevare Career Institute",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "200 - 1690 Water Street",
+    "locationId": "E7D0D562-8C6C-EF11-8145-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03754",
+  "name": "Medical Reception College Ltd.",
+  "campuses": [
+   {
+    "city": "Burnaby",
+    "street": "272- 9600 Cameron Street",
+    "locationId": "9E03B7B0-07CA-EF11-8150-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04133",
+  "name": "Sena College of Massage Therapy",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "400 – 1632 Dickson Avenue",
+    "locationId": "91E67BE4-D799-EE11-813F-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00735",
+  "name": "Professional Flight Centre",
+  "campuses": [
+   {
+    "city": "Delta",
+    "street": "6 - 4340 King Street",
+    "locationId": "8F762163-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01540",
+  "name": "Langley Flying School Inc.",
+  "campuses": [
+   {
+    "city": "Langley",
+    "street": "110 - 5385 216 Street",
+    "locationId": "893942D6-F26D-EA11-8101-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-00181",
+  "name": "Granville College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "1411 Cartwright Street",
+    "locationId": "6BA74118-8F47-E611-80C7-00155D643007",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "201-13402 104 Ave",
+    "locationId": "BAC9F6D4-A41F-EF11-8143-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "6th and 7th Floor - 549 Howe Street",
+    "locationId": "468FB45F-E454-EF11-8145-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-01606",
+  "name": "Universal Learning Institute",
+  "campuses": [
+   {
+    "city": "Richmond",
+    "street": "240 - 8211 Ackroyd Road",
+    "locationId": "FCDEEC60-C432-E411-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02951",
+  "name": "CAT College for Arts and Technology",
+  "campuses": [
+   {
+    "city": "Kelowna",
+    "street": "100 - 1632 Dickson Avenue",
+    "locationId": "90A69DAB-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Interior Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "97A4CFF7-CFD6-F011-8163-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03498",
+  "name": "Westminster College",
+  "campuses": [
+   {
+    "city": "Surrey",
+    "street": "200 - 10252 City Parkway",
+    "locationId": "FB0B38BA-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "508 Kingsway",
+    "locationId": "9EF2B291-496B-F111-8168-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "",
+    "street": "",
+    "locationId": "C6E166FB-E6B2-F111-8177-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-00182",
+  "name": "Sprott Shaw College",
+  "campuses": [
+   {
+    "city": "New Westminster",
+    "street": "420 - 88 6th Street",
+    "locationId": "616B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Surrey",
+    "street": "3 - 13678 100th Avenue",
+    "locationId": "6B6B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Nanaimo",
+    "street": "6 - 140 Terminal Avenue",
+    "locationId": "746B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Penticton",
+    "street": "101 - 2603 Skaha Lake Road",
+    "locationId": "766B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Kelowna",
+    "street": "200 - 546 Leon Avenue",
+    "locationId": "796B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Abbotsford",
+    "street": "1 - 33655 Essendene Avenue",
+    "locationId": "7C6B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Kamloops",
+    "street": "301 - 340 Victoria Street",
+    "locationId": "856B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Maple Ridge",
+    "street": "204 - 20395 Lougheed Highway",
+    "locationId": "876B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Vancouver Region"
+   },
+   {
+    "city": "Osoyoos",
+    "street": "8816 97th Street",
+    "locationId": "AE6B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Richmond",
+    "street": "7920 Cambie Road",
+    "locationId": "BC6B2FD9-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Burnaby",
+    "street": "3216 Beta Avenue",
+    "locationId": "088B0C2F-35CF-E411-91D2-00155D643006",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Agassiz",
+    "street": "2812 Chowat Rd.",
+    "locationId": "11D84213-5CEE-EF11-8153-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Kamloops",
+    "street": "101-775 McGill Rd.",
+    "locationId": "1BF82699-4900-F011-8154-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Salmon Arm",
+    "street": "100 5 Avenue SE",
+    "locationId": "B9211427-E373-F011-815D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Interior Region"
+   },
+   {
+    "city": "Victoria",
+    "street": "101 – 1952 Blanshard Street",
+    "locationId": "D2CC3B50-0D74-F111-816E-005056839366",
+    "certStatus": "Certified",
+    "region": "Vancouver Island Region"
+   },
+   {
+    "city": "Chilliwack",
+    "street": "45860 Cheam Avenue",
+    "locationId": "36AEE0C6-BD0D-E711-80CF-2C44FD7CC789",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "200 - 789 West Pender Street",
+    "locationId": "591FBB77-780E-E711-80CF-2C44FD7CC789",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Vancouver",
+    "street": "501 - 333 Terminal Ave",
+    "locationId": "D6CE9B71-2F55-E711-80D1-2C44FD7CC78B",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-03111",
+  "name": "Eton College",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "305 - 333 Terminal Avenue",
+    "locationId": "15F1A0AC-8F25-ED11-812D-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04120",
+  "name": "Queenly College",
+  "campuses": [
+   {
+    "city": "",
+    "street": "",
+    "locationId": "2E7ED45C-2BD9-F111-817A-005056832D9E",
+    "certStatus": "Certified",
+    "region": ""
+   }
+  ]
+ },
+ {
+  "id": "ID-03581",
+  "name": "VCAD",
+  "campuses": [
+   {
+    "city": "Vancouver",
+    "street": "4th Floor, 549 Howe Street",
+    "locationId": "43D3C1E8-94F3-EE11-8143-005056832D9E",
+    "certStatus": "Certified",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-02105",
+  "name": "Chinook Helicopters (1982) Ltd.",
+  "campuses": [
+   {
+    "city": "Abbotsford",
+    "street": "30720 Rotor Drive",
+    "locationId": "09C3607F-D4D3-E311-A672-00155D640202",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ },
+ {
+  "id": "ID-04643",
+  "name": "Swenam College",
+  "campuses": [
+   {
+    "city": "Burnaby",
+    "street": "212-3787 Canada Way",
+    "locationId": "4A546295-333A-EF11-8144-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Burnaby",
+    "street": "210-6125 Sussex Avenue",
+    "locationId": "D6949E91-FE87-EF11-8145-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   },
+   {
+    "city": "Burnaby",
+    "street": "205-6125 Sussex Avenue",
+    "locationId": "F6238F7D-9D50-F111-8167-005056832D9E",
+    "certStatus": "Certified, renewing",
+    "region": "Fraser Region"
+   }
+  ]
+ }
+]

@@ -1,0 +1,365 @@
+PTI Tracker weekly run — snapshot '2026-10-05'
+
+============================================================
+▶ Load snapshot into Supabase
+============================================================
+Loading snapshot '2026-10-05' from D:\pti-tracker\snapshots\2026-10-05 into Supabase
+
+  (optional) *techstack-raw.json not found - skipping
+  (optional) *competitors-raw.json not found - skipping
+  (optional) *portal-full.json not found - skipping
+  institutions: 1898 rows
+  programs: 4032 rows
+  enforcement: 61 rows
+  tech_signals: 276 rows
+  program_locations: 10957 rows
+
+Done (276 active certified). Snapshot '2026-10-05' in Supabase.
+
+============================================================
+▶ Refresh segment links
+============================================================
+  segments: 24 | cip_segment_map: 293
+  institution_segments for '2026-10-05': 844 links
+Done.
+
+============================================================
+▶ Scan industry news
+============================================================
+  accounting_finance      0 fetched,  0 new
+  animals_environment    11 fetched, 11 new
+  aviation               15 fetched, 15 new
+  beauty                  0 fetched,  0 new
+  business_mgmt          15 fetched, 15 new
+  complementary_med       4 fetched,  4 new
+  counselling_social      3 fetched,  3 new
+  culinary                5 fetched,  5 new
+  digital_media_design    3 fetched,  3 new
+  education_childhood     7 fetched,  7 new
+  fashion                15 fetched, 15 new
+  fitness_recreation      8 fetched,  8 new
+  health_support         15 fetched, 15 new
+  hospitality_tourism    15 fetched, 15 new
+  hr                      5 fetched,  5 new
+  it_software             0 fetched,  0 new
+  languages               9 fetched,  9 new
+  legal_protective        0 fetched,  0 new
+  marketing_sales         6 fetched,  6 new
+  office_admin            4 fetched,  4 new
+  performing_arts_film    7 fetched,  7 new
+  supply_chain           15 fetched, 15 new
+  trades_construction    10 fetched, 10 new
+  transportation_marine   1 fetched,  1 new
+
+Done. 173 new article(s) stored for scan 2026-10-05.
+
+============================================================
+▶ Scan govt/PTIRU rule pages
+============================================================
+  loaded 9 rule sources from rule-sources.csv
+  application_orientation  200
+  complaints_refunds       200
+  form_library             200
+  inspections              200
+  institution_updates      200
+  institutions_hub         200
+  policy_manual            200
+  quality_standards        200
+  regulatory_amendments    200
+
+Scanned 9 rule pages for 2026-10-05 (9 OK).
+Next week: --diff <prev> 2026-10-05 to see what changed.
+
+Diffing against previous snapshot: 2026-09-17
+
+============================================================
+▶ Diff vs previous week
+============================================================
+  (diff: suppressed 2 implausible tuition change(s) >30%)
+
+PTI Tracker diff: 2026-09-17  ->  2026-10-05
+============================================================
+145 material change(s):
+    63  new_program
+    44  program_to_new_campus
+    14  tuition_change
+     8  cert_status_change
+     6  program_off_campus
+     4  new_campus
+     3  removed_program
+     2  enforcement_action
+     1  cert_type_change
+
+--- by institution ---
+
+* Ascentia Career Institute (ID-03500)
+    - New program: Community Support Worker with Addictions, ADHD, Autism, & Mental Health (Certificate)
+
+* Ashford Career College (ID-04675)
+    - Opened a new campus in Surrey
+    - New program: ECEA 101 - Health, Safety, and Nutrition (Certificate)
+
+* CAT College for Arts and Technology (ID-02951)
+    - New program: On Location Professional Filmmaking (Diploma)
+    - New program: VetEssentials: An Introduction to Animal Care (Other)
+
+* CDI College of Business, Technology & Health Care (ID-03162)
+    - Tuition for 'AI-Driven Graphic Design': domestic $14,964 -> $17,503, international $18,631 -> $17,503
+
+* CIRA Career College (ID-04269)
+    - New program: French as a Second Language (Approval not Required), (Other)
+
+* Cambria College (ID-02852)
+    - New program: AI for Programming (Other)
+
+* Canadian College of Performing Arts (ID-02149)
+    - Tuition for 'Performing Arts Certificate': domestic $10,000 -> $11,000, international $20,175 -> $22,000
+
+* Canscribe Career College (ID-03167)
+    - Opened a new campus in Bella Bella
+    - New program: Building Maintenance Technician Program – Level 1 (FUNDED) (Certificate)
+    - New program: Indigenous Engagement (Other)
+    - 'Clinical Documentation Improvement Specialist' now offered at the 220 Woyala Ave campus
+    - 'Cybersecurity Technician' now offered at the 220 Woyala Ave campus
+    - 'Microsoft Excel' now offered at the 220 Woyala Ave campus
+    - 'Microsoft Word' now offered at the 220 Woyala Ave campus
+    - 'Dental Administrative Assistant' now offered at the 220 Woyala Ave campus
+    - 'Microsoft OneNote 2016' now offered at the 220 Woyala Ave campus
+    - 'Computer Fundamentals' now offered at the 220 Woyala Ave campus
+    - 'Virtual Scribe' now offered at the 220 Woyala Ave campus
+    - 'Certificate in Digital and Strategic Marketing' now offered at the 220 Woyala Ave campus
+    - 'Virtual Assistant' now offered at the 220 Woyala Ave campus
+    - 'Personal Financial Planning' now offered at the 220 Woyala Ave campus
+    - 'Windows 10' now offered at the 220 Woyala Ave campus
+    - 'Medical Terminology' now offered at the 220 Woyala Ave campus
+    - 'Health Records and Registration Clerk' now offered at the 220 Woyala Ave campus
+    - 'Indigenous Engagement' now offered at the 220 Woyala Ave campus
+    - 'Microsoft Powerpoint 2010' now offered at the 220 Woyala Ave campus
+    - 'Microsoft Access 2010' now offered at the 220 Woyala Ave campus
+    - 'Medical Transcription - Healthcare Documentation Specialist' now offered at the 220 Woyala Ave campus
+    - 'Microsoft Outlook 2016' now offered at the 220 Woyala Ave campus
+    - 'Microsoft Outlook' now offered at the 220 Woyala Ave campus
+
+* Classic Aviation (ID-03490)
+    - Domestic tuition for 'Commercial Pilot Licence': $6,800 -> $7,500
+    - Domestic tuition for 'Instructor Rating': $6,500 -> $8,125
+    - Domestic tuition for 'Instrument Rating': $5,000 -> $6,250
+    - Domestic tuition for 'Private Pilot': $5,300 -> $5,625
+
+* Cloud Nine College (ID-03984)
+    - New program: French Language Tutoring (Other)
+    - 'General English (Approval Required)' now offered at the Vancouver campus
+    - 'Hotel and Restaurant Management Coop Certificate' now offered at the Vancouver campus
+    - 'International Business and Trade Management Coop' now offered at the Vancouver campus
+    - 'Professional Sales Coop Certificate' now offered at the Vancouver campus
+    - 'Hotel and Restaurant Management Co - op Diploma' now offered at the Vancouver campus
+
+* CodeCore College (ID-03906)  [not active-certified]
+    - No longer a certified BC private institution (was Designated)
+
+* Cornerstone International Community College of Canada (ID-00570)  [not active-certified]
+    - Certificate type: 'Designated' -> 'Suspended - Designated' (across 4 campuses)
+    - Status: 'Certified' -> 'Certification suspended' (across 4 campuses)
+    - Suspension (October 01, 2026)
+
+* Crescent Bay College Inc. (ID-04538)
+    - New program: Foundations in Community & Support Services (Certificate)
+    - New program: French as a Second Language (Approval Not Required) (Other)
+    - Program removed: French Program for Beginners (Level 1)
+
+* DEA Canadian College (ID-04255)
+    - New program: Foundation of Community Support Worker Certificate (Certificate)
+
+* Dunsmuir College (ID-03469)
+    - New program: Academic Skills and Introduction to International Academic Program I (Other)
+    - New program: Academic Skills and Introduction to International Academic Program II (Other)
+
+* EC Vancouver (ID-03980)  [not active-certified]
+    - No longer a certified BC private institution (was Designated)
+
+* Emerald College (ID-03760)
+    - New program: Early Childhood Educator Assistant Certificate – Guidance Child Behavior (Other)
+    - New program: Early Childhood Educator Assistant Certificate - Health Safety and Nutrition (Other)
+
+* Excel Career College (ID-00221)
+    - New program: Social Services Community Support Worker (EPP) (Diploma)
+    - Administrative Penalty (January 10, 2025)
+
+* Focus College (ID-00340)
+    - New program: Food Safety Training (Other)
+    - New program: French as a Second Language (Approval Not Required) (Other)
+    - New program: Medical Terminology (Certificate)
+
+* Gateway College (ID-00267)
+    - New program: Certificate in Community Family Support Studies (Certificate)
+
+* Greystone College of Business and Technology (ID-03036)
+    - Program removed: Interpreting and Translation - Korean
+
+* Guru Nanak Institute of Global Studies (ID-04766)
+    - New program: Digital Marketing Fundamentals & Strategy (Other)
+    - New program: Frontline Management (EPP)
+    - New program: Modern Leadership & Emotional Intelligence (Other)
+    - New program: Supply Chain Management Essentials (Other)
+
+* HBG Academy (ID-04534)
+    - New program: Certificate in Leadership (Other)
+
+* ILAC International College (ID-03843)  [not active-certified]
+    - No longer a certified BC private institution (was Designated) (across 2 campuses)
+
+* InFocus Film School Inc. (ID-03763)
+    - New program: 3D Animation Bootcamp (Diploma)
+
+* Insignia College (ID-03468)
+    - Tuition for 'Licence Conversion': $700 -> $850
+    - Tuition for 'Private Pilot Licence': $3,259 -> $2,570
+    - Tuition for 'Recreational Pilot Permit': $2,598 -> $2,400
+    - Tuition for 'VFR Over the Top Rating': $700 -> $850
+
+* Interior Academy (ID-01007)
+    - Opened a new campus in Prince George
+    - New program: Day Camps (Other)
+
+* International Language Academy of Canada (ILAC) (ID-03993)  [not active-certified]
+    - No longer a certified BC private institution (was Designated) (across 3 campuses)
+
+* Keystone College Ltd. (ID-03509)
+    - New program: Basics to Communication (Other)
+
+* Metropolitan Community College (ID-02566)
+    - New program: French as a Second Language
+
+* Pacific Rim Aviation Academy Inc. (ID-03266)
+    - Tuition for 'Commercial Pilot Licence': $4,639 -> $5,130
+    - Tuition for 'Instructor Rating': $8,489 -> $9,338
+
+* Pacific Rim Early Childhood Institute Inc. (ID-01860)
+    - New program: Supporting Children’s Grief - Healing Hearts for Caregivers (Other)
+
+* Ritz Training College (ID-04735)
+    - New program: Certificate Program in AI (Agent) Workspace Setup & Personal Automation (Certificate)
+
+* SELC College (ID-03618)
+    - New program: Cybersecurity & Intelligence Fundamentals (Other)
+    - New program: Foundations of Home & Community Care (Other)
+    - New program: PMP Exam Preparation (Other)
+    - New program: Red Seal Carpenter Exam Preparation (Other)
+    - New program: Red Seal Construction Electrician Exam Preparation (Other)
+    - New program: Red Seal Plumber Exam Preparation (Other)
+    - New program: Red Seal Steamfitter/Pipefitter Exam Preparation (Other)
+    - New program: Red Seal Welder Exam Preparation (Other)
+
+* Senniyo Aesthetics International School of Canada Inc. (ID-01258)
+    - New program: Semi Permanent Eyebrow Makeup Technician (Certificate)
+    - New program: Semi Permanent Eyeliner Makeup Technician (Certificate)
+    - New program: Semi Permanent Lip Makeup Technician (Certificate)
+
+* Stenberg College (ID-03147)
+    - New program: Practical Nursing Access (Diploma)
+    - New program: Practical Nursing Access (Funded) (Diploma)
+
+* Strava College (ID-01737)
+    - New program: Certificate in English Academic Prep (Other)
+
+* Sunny International College (ID-04224)
+    - New program: Professional Housekeeping Training (Certificate)
+
+* Tamwood Careers (ID-03898)  [not active-certified]
+    - No longer a certified BC private institution (was Designated) (across 2 campuses)
+
+* Tamwood Language Centres (ID-03960)  [not active-certified]
+    - No longer a certified BC private institution (was Designated) (across 3 campuses)
+
+* The Cut Fashion Design Academy (ID-04275)
+    - New program: Ai to rocket launch your business
+    - New program: Introduction to Ai (Other)
+
+* Vancouver Academy of Dramatic Arts (ID-02798)  [not active-certified]
+    - No longer a certified BC private institution (was Designated)
+
+* Vancouver Career College (ID-00208)
+    - Tuition for 'AI-Driven Graphic Design': domestic $14,964 -> $17,503, international $18,631 -> $21,807
+    - 'Graphic Design Technology' no longer offered at the Agassiz campus
+    - 'Graphic Design Technology' no longer offered at the Chilliwack campus
+
+* Vancouver Churchill College (ID-04693)
+    - Program removed: Home Support Worker Training
+    - 'Support Worker (Caregiver) Foundations' no longer offered at the distance campus
+    - 'Hospitality Management Diploma' no longer offered at the distance campus
+
+* Vancouver College of Dental Hygiene Inc. (ID-03368)
+    - Tuition for 'Dental Hygiene': $48,300 -> $49,050
+
+* Vancouver Film School (ID-00027)
+    - New program: Comedy Acting for Teens (Other)
+    - New program: Fundamentals of Make-up Design (Certificate)
+    - New program: Performance for Video Games (Other)
+
+* Western Community College (ID-03758)
+    - New program: Addictions Support Worker (EPP) (Diploma)
+    - New program: Dental Receptionist (EPP) (Certificate)
+    - New program: Education Pathway Program (Other)
+    - New program: Medical Device Reprocessing Technician Certificate (EPP) (Certificate)
+    - New program: Medical Laboratory Assistant (EPP) (Other)
+    - New program: Medical Office Assistant (EPP) (Diploma)
+    - New program: MOA Essentials Dual Credit Program (Other)
+    - 'Commercial Pilot License' now offered at the Agassiz campus
+    - 'Community Mental Health Certificate (EPP)' now offered at the Agassiz campus
+    - 'Community Support Worker (EPP)' now offered at the Agassiz campus
+    - 'Community Support Worker' now offered at the Agassiz campus
+    - 'Commercial Pilot Aviation Diploma' now offered at the Agassiz campus
+    - 'Certificate in International Trade' now offered at the Agassiz campus
+    - 'Certificate in Business Essentials' now offered at the Agassiz campus
+    - 'Canadian Taxation' now offered at the Agassiz campus
+    - 'Certificate in Community Mental Health (Funded)' now offered at the Agassiz campus
+    - 'Basics of Computers' now offered at the Agassiz campus
+    - 'Business Management' now offered at the Agassiz campus
+    - 'Bodywork Program' now offered at the Agassiz campus
+    - 'Cloud Computing Technology' now offered at the Agassiz campus
+    - 'Bookkeping and Accounting' now offered at the Agassiz campus
+    - 'Certificate in Community Mental Health' now offered at the Agassiz campus
+    - 'CLB Test Preparation' now offered at the Agassiz campus
+    - 'Community Support Worker (Funded)' now offered at the Agassiz campus
+    - 'Airline Cabin Crew Diploma' now offered at the Agassiz campus
+    - 'Certificate in Office Administration' now offered at the Agassiz campus
+
+* Westminster College (ID-03498)
+    - New program: QuickBooks for Accounting (Certificate)
+
+* Whistler Adventure School (ID-03879)
+    - Opened a new campus in Surrey
+    - 'Adventure Tourism - Winter' no longer offered at the Whistler campus
+    - 'Adventure Tourism Summer' no longer offered at the Whistler campus
+
+* Winston College (ID-03066)
+    - New program: English as a Second Language (Approval not Required) (Other)
+
+* York Community College Ltd (ID-02056)
+    - New program: Accelerated Pharmacy Assistant Certificate (Certificate)
+    - New program: ECEA 100 - Child Growth and Development (Other)
+
+Wrote 145 changes to data\diff-latest.json
+
+============================================================
+▶ Assemble per-recipient payloads
+============================================================
+  (diff: suppressed 2 implausible tuition change(s) >30%)
+  (draft: filtered 11 negative change(s) — not published per policy)
+Regulatory/PTIRU updates this period: 4
+Assembled 263 payload(s); 224 sendable, 39 too thin to send this week -> D:\pti-tracker\data\newsletter-payloads.json
+
+=== PREVIEW: Cornerstone International Community College of Canada <mena@ciccc.ca> ===
+Your school: 0 change(s) this period
+
+============================================================
+▶ Render briefs for review (dry run)
+============================================================
+  skipped 39 brief(s) below the change threshold (too thin to send)
+DRY RUN — 224 brief(s) rendered, nothing sent.
+  Review them: D:\pti-tracker\data\newsletters\2026-10-05\index.html
+
+============================================================
+✓ Weekly run complete for '2026-10-05'.
+  Briefs to review: data/newsletters/<today>/index.html
+  To send after review: run the 'Send Newsletter' workflow (or: python scripts/send.py --send)

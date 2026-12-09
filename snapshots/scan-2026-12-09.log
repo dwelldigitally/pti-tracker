@@ -1,0 +1,13 @@
+Scanning PTIRU -> D:\pti-tracker\snapshots\2026-12-09
+  registry: 1908 records
+  program-search: 4965 programs
+  enforcement feed: 51 actions
+  active institutions to enrich: 276
+  contacts+enforcement: 276 (0 detail errors)
+  program-locations: 4046 program rows with campus mapping
+  campuses: 517 across 276 institutions (119 multi-campus)
+  tuition: pricing 4112 programs (this is the slow part)...
+  tuition: 4112 program rows
+
+Done. Snapshot written to D:\pti-tracker\snapshots\2026-12-09
+Next: python scripts/load_supabase.py --source D:\pti-tracker\snapshots\2026-12-09 --date 2026-12-09

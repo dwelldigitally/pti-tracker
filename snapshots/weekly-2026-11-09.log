@@ -1,0 +1,9 @@
+Scanning PTIRU -> D:\pti-tracker\snapshots\2026-11-09
+  registry: 1904 records
+  program-search: 4953 programs
+  enforcement feed: 59 actions
+  active institutions to enrich: 276
+  contacts+enforcement: 276 (0 detail errors)
+  program-locations: 4093 program rows with campus mapping
+  campuses: 519 across 276 institutions (120 multi-campus)
+  tuition: pricing 4149 programs (this is the slow part)...
